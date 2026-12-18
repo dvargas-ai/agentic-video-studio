@@ -1,0 +1,5 @@
+platform,platform_family,platform_name,retention_metric,retention_meaning
+tiktok,tiktok,TikTok,tiktok_watched_full_video,% de vistas que llegan al final del video
+youtube_shorts,youtube,YouTube Shorts,youtube_shorts_stayed_to_watch,% de gente que se queda a mirar en vez de deslizar
+youtube,youtube,YouTube (largo),,
+instagram,instagram,Instagram Reels,,Instagram no da una retención comparable en el panel capturado

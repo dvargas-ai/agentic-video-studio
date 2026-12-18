@@ -6,6 +6,7 @@
   costs <fecha>       calcula agent_usage.csv y costs.csv a partir de ese corte y del catálogo
   validate            comprueba las reglas de calidad de los CSV
   build-db            crea data/hitl.sqlite con el esquema y las vistas
+  transform           fase 4: modelo estrella y tabla analítica → data/marts/ (necesita build-db)
   report              resumen rápido desde SQLite
 """
 from __future__ import annotations
@@ -53,6 +54,11 @@ def main(argv: list[str]) -> int:
     if cmd == "build-db":
         from .build_db import build
         for t, n in build().items():
+            print(f"{t:24s} {n:6d}")
+        return 0
+    if cmd == "transform":
+        from .transform import build as build_marts
+        for t, n in build_marts().items():
             print(f"{t:24s} {n:6d}")
         return 0
     if cmd == "report":

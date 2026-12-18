@@ -1,0 +1,270 @@
+run_id,video_id,stage,status,engine,device,res_x,res_y,started_at,duration_seconds,frames_processed,s_per_frame_total,s_per_frame_steady,overlapping_runs,date_key,is_render
+ING-RUN-001,ING-002,asr,,,,,,,,,,,,,False
+ING-RUN-002,ING-002,auditoria-escena,completado,,,,,,5.0,0.0,,,,,False
+ING-RUN-003,ING-002,build,completado,,,,,,11.5,0.0,,,,,False
+ING-RUN-004,ING-002,build2,completado,,,,,,10.0,0.0,,,,,False
+ING-RUN-005,ING-002,build3,completado,,,,,,10.9,0.0,,,,,False
+ING-RUN-006,ING-002,build4,completado,,,,,,11.1,0.0,,,,,False
+ING-RUN-007,ING-002,build5,completado,,,,,,11.6,0.0,,,,,False
+ING-RUN-008,ING-002,comparacion,,,,,,,,,,,,,False
+ING-RUN-009,ING-002,construccion,completado,,,,,,11.6,0.0,,,,,False
+ING-RUN-010,ING-002,estrutura,completado,,,,,,5.5,0.0,,,,,False
+ING-RUN-011,ING-002,final,completado,EEVEE,GPU,1080.0,1920.0,,2626.8,2102.0,1.25,1.241,,,False
+ING-RUN-012,ING-002,montar-final,completado,,,,,,284.9,0.0,,,,,False
+ING-RUN-013,ING-002,montar-preview,completado,,,,,,28.4,0.0,,,,,False
+ING-RUN-014,ING-002,muestras,completado,EEVEE,GPU,,,,98.5,74.0,1.331,0.885,,,False
+ING-RUN-015,ING-002,muestras2,completado,EEVEE,GPU,,,,86.4,74.0,1.168,0.841,,,False
+ING-RUN-016,ING-002,preview-final,completado,EEVEE,GPU,,,,369.8,2102.0,0.176,0.164,,,False
+ING-RUN-017,ING-002,preview,,EEVEE,GPU,,,,261.2,146.0,1.789,1.642,,,False
+ING-RUN-018,ING-002,qa-ep002,,,,,,,,,,,,,False
+ING-RUN-019,ING-002,qa-final,,,,,,,,,,,,,False
+ING-RUN-020,ING-002,qa-preview,,,,,,,,,,,,,False
+ING-RUN-021,ING-002,reproduccion,,,,,,,,,,,,,False
+ING-RUN-022,ING-002,rig-contact,completado,,,,,,4.6,0.0,,,,,False
+ING-RUN-023,ING-002,rig-final,completado,,,,,,5.0,0.0,,,,,False
+ING-RUN-024,ING-002,vlc,,,,,,,,0.0,,,,,False
+ING-RUN-025,ING-003,720p_montaje,completado,,,,,,87.5,0.0,,,,,False
+ING-RUN-026,ING-003,720p_render,completado,EEVEE,GPU,720.0,1280.0,,1794.0,2113.0,0.849,0.844,,,False
+ING-RUN-027,ING-003,720p_verificacion,,,,,,,,,,,,,False
+ING-RUN-028,ING-003,ab,completado,EEVEE,GPU,,,,17.4,2.0,8.7,9.172,,,False
+ING-RUN-029,ING-003,ajuste,completado,,,,,,5.0,0.0,,,,,False
+ING-RUN-030,ING-003,alineacion,,,,,,,,,,,,,False
+ING-RUN-031,ING-003,asr,,,,,,,,,,,,,False
+ING-RUN-032,ING-003,biblioteca,completado,,,,,,4.6,0.0,,,,,False
+ING-RUN-033,ING-003,construccion,completado,,,,,,26.8,0.0,,,,,False
+ING-RUN-034,ING-003,mezcla_fuente,,,,,,,,,,,,,False
+ING-RUN-035,ING-003,muestra_t24,completado,EEVEE,GPU,,,,28.4,1.0,28.4,,,,False
+ING-RUN-036,ING-003,muestras,completado,EEVEE,GPU,,,,69.2,52.0,1.331,0.938,,,False
+ING-RUN-037,ING-003,portabilidad,completado,,,,,,4.5,0.0,,,,,False
+ING-RUN-038,ING-003,preflight,completado,,,,,,4.2,0.0,,,,,False
+ING-RUN-039,ING-003,revision_t24,completado,EEVEE,GPU,,,,23.4,53.0,0.442,0.292,,,False
+ING-RUN-040,ING-004,alineacion,,,,,,,,,,,,,False
+ING-RUN-041,ING-004,asr,,,,,,,,,,,,,False
+ING-RUN-042,ING-004,preflight,completado,,,,,,5.7,0.0,,,,,False
+ING-RUN-043,ING-005,alineacion,,,,,,,,,,,,,False
+ING-RUN-044,ING-005,estructura,completado,,,,,,4.9,0.0,,,,,False
+ING-RUN-045,ING-005,medios,,,,,,,,,,,,,False
+ING-RUN-046,ING-006,alineacion,,,,,,,,,,,,,False
+ING-RUN-047,ING-006,estructura,completado,,,,,,5.6,0.0,,,,,False
+ING-RUN-048,ING-006,medios,,,,,,,,,,,,,False
+ING-RUN-049,ING-007,alineacion,,,,,,,,,,,,,False
+ING-RUN-050,ING-007,estructura,completado,,,,,,4.7,0.0,,,,,False
+ING-RUN-051,ING-007,medios,,,,,,,,,,,,,False
+ING-RUN-052,ING-007,mezcla,,,,,,,,,,,,,False
+ING-RUN-053,ING-007,pisadas,completado,,,,,,5.0,0.0,,,,,False
+ING-RUN-054,ING-007,estructura,completado,,,,,,6.3,0.0,,,,,False
+ING-RUN-055,ING-007,mezcla,,,,,,,,,,,,,False
+ING-RUN-056,ING-007,partitura,,,,,,,,,,,,,False
+ING-RUN-057,ING-007,estructura,completado,,,,,,5.6,0.0,,,,,False
+ING-RUN-058,ING-007,sonido,,,,,,,,,,,,,False
+ING-RUN-059,ING-007,estructura,completado,,,,,,4.9,0.0,,,,,False
+ING-RUN-060,ING-007,foley,,,,,,,,,,,,,False
+ING-RUN-061,ING-007,medios,,,,,,,,,,,,,False
+ING-RUN-062,ING-007,movimiento,completado,,,,,,5.0,0.0,,,,,False
+ING-RUN-063,ING-010,render_final,completado,CYCLES,OPTIX,720.0,1280.0,,7920.0,1355.0,5.6,,,,True
+ING-RUN-064,ING-011,render_final,completado,CYCLES,OPTIX,720.0,1280.0,,,1254.0,9.0,,,,True
+ING-RUN-065,ING-013,render_final,completado,CYCLES,OPTIX,720.0,1280.0,,,1816.0,,,,,True
+ING-RUN-066,ING-014,render_final,completado,CYCLES,OPTIX,720.0,1280.0,,,2275.0,3.4,,,,True
+ING-RUN-067,ING-015,render_final,completado,CYCLES,OPTIX,720.0,1280.0,,3300.0,712.0,4.6,,,,True
+ING-RUN-068,ING-015,prueba,completado,,,,,2026-12-06 21:53:22,26.8,3.0,8.933,0.328,ninguno_registrado,20261206,False
+ING-RUN-069,ING-015,cam,completado,,,,,2026-12-06 22:01:55,27.2,1.0,27.2,,ninguno_registrado,20261206,True
+ING-RUN-070,ING-015,fotos,completado,,,,,2026-12-06 22:08:57,58.1,5.0,11.62,7.981,ninguno_registrado,20261206,True
+ING-RUN-071,ING-015,luz,completado,,,,,2026-12-06 22:22:44,32.1,3.0,10.7,3.18,ninguno_registrado,20261206,False
+ING-RUN-072,ING-015,mini,completado,,,,,2026-12-06 22:31:31,304.0,811.0,0.375,0.341,ninguno_registrado,20261206,False
+ING-RUN-073,ING-015,tramo,completado,,,,,2026-12-06 22:38:42,38.5,92.0,0.418,0.217,ninguno_registrado,20261206,False
+ING-RUN-074,ING-016,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 14:16:21,1407.7,27.0,52.137,22.719,ninguno_registrado,20261207,True
+ING-RUN-075,ING-016,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 14:54:53,926.0,27.0,34.296,34.295,ING-RUN-098,20261207,True
+ING-RUN-076,ING-016,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 15:24:40,715.6,27.0,26.504,25.972,ninguno_registrado,20261207,True
+ING-RUN-077,ING-016,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-078,ING-016,laminas,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 16:17:45,256.9,8.0,32.112,31.103,ninguno_registrado,20261207,False
+ING-RUN-079,ING-016,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 16:55:59,5063.2,766.0,6.61,6.562,ING-RUN-096 ING-RUN-101,20261207,True
+ING-RUN-080,ING-017,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 15:36:42,211.2,23.0,9.183,8.514,ninguno_registrado,20261207,True
+ING-RUN-081,ING-017,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-082,ING-017,laminas,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 16:44:22,166.5,23.0,7.239,6.735,ninguno_registrado,20261207,False
+ING-RUN-083,ING-017,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 18:31:10,611.9,751.0,0.815,0.794,ninguno_registrado,20261207,True
+ING-RUN-084,ING-018,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-085,ING-018,laminas,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 18:20:46,613.8,26.0,23.608,22.85,ninguno_registrado,20261207,False
+ING-RUN-086,ING-018,build3,completado,,,,,,,0.0,,,,,False
+ING-RUN-087,ING-018,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 19:00:34,691.3,26.0,26.588,25.895,ninguno_registrado,20261207,True
+ING-RUN-088,ING-018,build4,completado,,,,,,,0.0,,,,,False
+ING-RUN-089,ING-018,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 19:55:24,295.7,10.0,29.57,27.493,ninguno_registrado,20261207,True
+ING-RUN-090,ING-018,build5,completado,,,,,,,0.0,,,,,False
+ING-RUN-091,ING-018,fotos5,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 20:10:56,122.6,4.0,30.65,26.62,ninguno_registrado,20261207,True
+ING-RUN-092,ING-018,build6,completado,,,,,,,0.0,,,,,False
+ING-RUN-093,ING-018,fotos6,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 20:19:10,145.1,6.0,24.183,22.069,ninguno_registrado,20261207,True
+ING-RUN-094,ING-018,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 20:22:02,2323.8,919.0,2.529,2.491,ninguno_registrado,20261207,True
+ING-RUN-095,ING-019,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-096,ING-019,laminas,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 17:15:14,603.5,20.0,30.175,29.625,ING-RUN-079 ING-RUN-101,20261207,False
+ING-RUN-097,ING-019,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 18:41:35,1128.0,679.0,1.661,1.633,ninguno_registrado,20261207,True
+ING-RUN-098,ING-020,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 14:40:01,1569.2,22.0,71.327,21.965,ING-RUN-075,20261207,True
+ING-RUN-099,ING-020,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 15:40:28,612.3,23.0,26.622,26.709,ninguno_registrado,20261207,True
+ING-RUN-100,ING-020,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-101,ING-020,laminas,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 17:13:57,824.0,23.0,35.826,36.007,ING-RUN-079 ING-RUN-096,20261207,False
+ING-RUN-102,ING-020,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-07 19:12:36,2554.4,703.0,3.634,3.607,ninguno_registrado,20261207,True
+ING-RUN-103,ING-021,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-104,ING-021,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 01:47:49,239.1,36.0,6.642,6.141,ninguno_registrado,20261208,True
+ING-RUN-105,ING-021,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 01:53:28,290.9,36.0,8.081,6.018,ninguno_registrado,20261208,True
+ING-RUN-106,ING-021,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 01:59:08,184.5,15.0,12.3,6.262,ninguno_registrado,20261208,True
+ING-RUN-107,ING-021,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:02:30,114.2,5.0,22.84,6.582,ninguno_registrado,20261208,True
+ING-RUN-108,ING-021,fotos5,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:04:43,93.9,2.0,46.95,6.985,ninguno_registrado,20261208,True
+ING-RUN-109,ING-021,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:06:27,1101.4,991.0,1.111,1.104,ninguno_registrado,20261208,True
+ING-RUN-110,ING-022,guardar,completado,,,,,,,0.0,,,,,False
+ING-RUN-111,ING-022,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:27:34,315.4,35.0,9.011,7.065,ninguno_registrado,20261208,True
+ING-RUN-112,ING-022,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:35:09,198.8,21.0,9.467,6.715,ninguno_registrado,20261208,True
+ING-RUN-113,ING-022,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:42:24,142.2,12.0,11.85,6.028,ninguno_registrado,20261208,True
+ING-RUN-114,ING-022,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 03:42:45,70.4,4.0,17.6,5.734,ninguno_registrado,20261208,True
+ING-RUN-115,ING-022,fotos5,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 03:48:12,88.3,7.0,12.614,5.982,ninguno_registrado,20261208,True
+ING-RUN-116,ING-022,fotos6,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 03:50:06,138.9,16.0,8.681,5.843,ninguno_registrado,20261208,True
+ING-RUN-117,ING-022,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 03:52:35,950.9,961.0,0.989,0.977,ninguno_registrado,20261208,True
+ING-RUN-118,ING-022,fotos2,completado,,,,,,,0.0,,,,,True
+ING-RUN-119,ING-022,fotos7,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:11:03,56.3,2.0,28.15,5.329,ninguno_registrado,20261208,True
+ING-RUN-120,ING-022,fotos8,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:12:21,69.8,4.0,17.45,5.385,ninguno_registrado,20261208,True
+ING-RUN-121,ING-022,fotos9,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:14:19,71.3,5.0,14.26,4.578,ninguno_registrado,20261208,True
+ING-RUN-122,ING-022,render_parche2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:33:04,12.1,1.0,12.1,,ninguno_registrado,20261208,True
+ING-RUN-123,ING-022,build_p19,completado,,,,,,,0.0,,,,,False
+ING-RUN-124,ING-022,render_parche,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:38:08,35.0,27.0,1.296,0.885,ninguno_registrado,20261208,True
+ING-RUN-125,ING-023,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 02:38:40,142.9,30.0,4.763,3.74,ninguno_registrado,20261208,True
+ING-RUN-126,ING-023,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:08:59,114.4,30.0,3.813,2.775,ninguno_registrado,20261208,True
+ING-RUN-127,ING-023,build,completado,,,,,,,0.0,,,,,False
+ING-RUN-128,ING-023,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:22:39,519.4,814.0,0.638,0.624,ninguno_registrado,20261208,True
+ING-RUN-129,ING-023,render_parche,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:31:30,25.5,27.0,0.944,0.668,ninguno_registrado,20261208,True
+ING-RUN-130,ING-023,render_parche2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:32:09,7.7,1.0,7.7,,ninguno_registrado,20261208,True
+ING-RUN-131,ING-024,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:46:28,186.7,32.0,5.834,4.424,ninguno_registrado,20261208,True
+ING-RUN-132,ING-024,build,completado,,,,,,,0.0,,,,,False
+ING-RUN-133,ING-024,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 04:50:28,525.0,748.0,0.702,0.686,ninguno_registrado,20261208,True
+ING-RUN-134,ING-025,build,completado,,,,,,,0.0,,,,,False
+ING-RUN-135,ING-025,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 05:09:01,323.5,14.0,23.107,10.56,ninguno_registrado,20261208,True
+ING-RUN-136,ING-025,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 05:14:45,1400.6,913.0,1.534,1.52,ninguno_registrado,20261208,True
+ING-RUN-137,ING-026,guardar,completado,,,,,,,,,,,,False
+ING-RUN-138,ING-026,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 12:32:27,235.4,34.0,6.924,6.142,ninguno_registrado,20261208,True
+ING-RUN-139,ING-026,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 12:53:15,60.6,6.0,10.1,5.719,ninguno_registrado,20261208,True
+ING-RUN-140,ING-026,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 14:21:02,1269.8,883.0,1.438,1.406,ninguno_registrado,20261208,True
+ING-RUN-141,ING-027,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 13:10:09,794.2,35.0,22.691,13.765,ninguno_registrado,20261208,True
+ING-RUN-142,ING-027,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 15:35:22,2871.4,1216.0,2.361,2.085,ninguno_registrado,20261208,True
+ING-RUN-143,ING-028,guardar,,,,,,,,,,,,,False
+ING-RUN-144,ING-028,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 12:55:23,880.7,26.0,33.873,7.375,ninguno_registrado,20261208,True
+ING-RUN-145,ING-028,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 19:28:19,1877.7,751.0,2.5,1.565,ninguno_registrado,20261208,True
+ING-RUN-146,ING-029,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 12:41:33,336.1,31.0,10.842,8.716,ninguno_registrado,20261208,True
+ING-RUN-147,ING-029,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 14:42:14,802.4,829.0,0.968,0.905,ninguno_registrado,20261208,True
+ING-RUN-148,ING-030,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 13:23:26,234.1,33.0,7.094,6.192,ninguno_registrado,20261208,True
+ING-RUN-149,ING-030,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-08 14:55:38,955.8,871.0,1.097,1.062,ninguno_registrado,20261208,True
+ING-RUN-150,ING-031,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 19:06:40,604.9,6.0,100.817,26.634,ninguno_registrado,20261209,True
+ING-RUN-151,ING-031,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:55:23,487.1,7.0,69.586,20.495,ninguno_registrado,20261209,True
+ING-RUN-152,ING-031,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:04:44,2330.8,718.0,3.246,2.694,ING-RUN-159 ING-RUN-164 ING-RUN-171,20261209,True
+ING-RUN-153,ING-032,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 19:29:17,1818.8,26.0,69.954,26.809,ninguno_registrado,20261209,True
+ING-RUN-154,ING-032,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:34:21,1289.3,3.0,429.767,30.024,ninguno_registrado,20261209,True
+ING-RUN-155,ING-032,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:32:23,1374.7,5.0,274.94,24.871,ninguno_registrado,20261209,True
+ING-RUN-156,ING-032,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:43:43,2775.7,835.0,3.324,2.132,ninguno_registrado,20261209,True
+ING-RUN-157,ING-033,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:31:09,51.2,2.0,25.6,5.875,ninguno_registrado,20261209,True
+ING-RUN-158,ING-033,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:30:28,108.5,11.0,9.864,6.233,ninguno_registrado,20261209,True
+ING-RUN-159,ING-033,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:05:36,73.9,8.0,9.238,5.011,ING-RUN-152,20261209,True
+ING-RUN-160,ING-033,render_final,,EEVEE,GPU,720.0,1280.0,2026-12-10 00:21:48,543.7,554.0,0.981,0.892,ING-RUN-166,20261210,True
+ING-RUN-161,ING-033,render_final2,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 17:23:41,165.8,91.0,1.822,0.982,ninguno_registrado,20261210,True
+ING-RUN-162,ING-034,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:29:17,108.9,14.0,7.779,6.017,ninguno_registrado,20261209,True
+ING-RUN-163,ING-034,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:29:37,47.0,4.0,11.75,5.807,ninguno_registrado,20261209,True
+ING-RUN-164,ING-034,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:04:57,35.3,4.0,8.825,4.599,ING-RUN-152,20261209,True
+ING-RUN-165,ING-034,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 00:12:37,549.3,562.0,0.977,0.924,ninguno_registrado,20261210,True
+ING-RUN-166,ING-034,fotos_p03,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 00:23:24,44.9,3.0,14.967,6.68,ING-RUN-160,20261210,True
+ING-RUN-167,ING-034,render_fix,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 17:26:30,121.8,99.0,1.23,0.926,ninguno_registrado,20261210,True
+ING-RUN-168,ING-035,fotos,,EEVEE,GPU,720.0,1280.0,2026-12-09 19:59:40,1519.0,23.0,66.043,20.143,ninguno_registrado,20261209,True
+ING-RUN-169,ING-035,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:32:15,118.1,5.0,23.62,12.367,ninguno_registrado,20261209,True
+ING-RUN-170,ING-035,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:27:24,129.9,5.0,25.98,13.32,ninguno_registrado,20261209,True
+ING-RUN-171,ING-035,fotos4,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:03:35,78.9,3.0,26.3,10.555,ING-RUN-152 ING-RUN-178,20261209,True
+ING-RUN-172,ING-035,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 23:41:32,1862.0,889.0,2.094,2.015,ninguno_registrado,20261209,True
+ING-RUN-173,ING-036,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:27:11,122.8,11.0,11.164,9.395,ninguno_registrado,20261209,True
+ING-RUN-174,ING-036,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 21:26:10,69.8,4.0,17.45,10.938,ninguno_registrado,20261209,True
+ING-RUN-175,ING-036,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 23:30:03,262.5,229.0,1.146,0.951,ninguno_registrado,20261209,True
+ING-RUN-176,ING-036,render_fix,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 23:40:16,72.2,28.0,2.579,1.385,ninguno_registrado,20261209,True
+ING-RUN-177,ING-037,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 20:25:13,114.3,3.0,38.1,10.992,ninguno_registrado,20261209,True
+ING-RUN-178,ING-037,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 22:03:34,23.8,3.0,7.933,5.165,ING-RUN-171,20261209,True
+ING-RUN-179,ING-037,fotos5,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 23:37:40,36.1,3.0,12.033,6.86,ninguno_registrado,20261209,True
+ING-RUN-180,ING-037,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-09 23:38:19,114.2,88.0,1.298,1.091,ninguno_registrado,20261209,True
+ING-RUN-181,ING-038,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 21:53:38,63.5,2.0,31.75,7.094,ninguno_registrado,20261210,True
+ING-RUN-182,ING-038,cam,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 21:55:01,57.8,1.0,57.8,,ninguno_registrado,20261210,True
+ING-RUN-183,ING-038,fotos_todo,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:52:03,153.4,13.0,11.8,7.191,ninguno_registrado,20261210,True
+ING-RUN-184,ING-038,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 23:48:17,762.4,613.0,1.244,1.143,ninguno_registrado,20261210,True
+ING-RUN-185,ING-038,reparar_16.33,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:55:41,81.0,2.0,40.5,6.641,ninguno_registrado,20261211,True
+ING-RUN-186,ING-038,reparar_19.97,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:57:06,89.3,14.0,6.379,1.538,ninguno_registrado,20261211,True
+ING-RUN-187,ING-038,montaje_final,completado,,,,,,,613.0,,,,,False
+ING-RUN-188,ING-039,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:11:28,63.9,3.0,21.3,9.961,ninguno_registrado,20261210,True
+ING-RUN-189,ING-039,fotos_todo,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:54:42,218.6,20.0,10.93,8.309,ninguno_registrado,20261210,True
+ING-RUN-190,ING-039,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:03:28,631.4,649.0,0.973,0.899,ninguno_registrado,20261211,True
+ING-RUN-191,ING-039,montaje_final,completado,,,,,,,649.0,,,,,False
+ING-RUN-192,ING-040,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:22:45,130.8,7.0,18.686,12.503,ninguno_registrado,20261210,True
+ING-RUN-193,ING-040,fotos_todo,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:58:27,238.5,17.0,14.029,11.319,ninguno_registrado,20261210,True
+ING-RUN-194,ING-040,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:16:49,597.8,601.0,0.995,0.902,ninguno_registrado,20261211,True
+ING-RUN-195,ING-040,reparar_8.75,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:58:37,104.7,28.0,3.739,1.416,ninguno_registrado,20261211,True
+ING-RUN-196,ING-040,montaje_final,completado,,,,,,,601.0,,,,,False
+ING-RUN-197,ING-040,fotos_traje2,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 10:31:20,228.6,17.0,13.447,10.776,ninguno_registrado,20261211,True
+ING-RUN-198,ING-040,render_final_traje2,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 10:39:08,593.5,601.0,0.988,0.891,ninguno_registrado,20261211,True
+ING-RUN-199,ING-041,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:37:09,47.4,1.0,47.4,,ninguno_registrado,20261210,True
+ING-RUN-200,ING-041,fotos_todo,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 23:02:31,219.1,17.0,12.888,10.499,ninguno_registrado,20261210,True
+ING-RUN-201,ING-041,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:29:13,623.1,649.0,0.96,0.886,ninguno_registrado,20261211,True
+ING-RUN-202,ING-041,reparar_21.0,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:11:24,79.5,19.0,4.184,1.577,ninguno_registrado,20261211,True
+ING-RUN-203,ING-041,foto_luz,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:17:14,49.5,1.0,49.5,,ninguno_registrado,20261211,True
+ING-RUN-204,ING-041,reparar_16.6,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:18:14,130.1,93.0,1.399,0.852,ninguno_registrado,20261211,True
+ING-RUN-205,ING-041,montaje_final,completado,,,,,,,649.0,,,,,False
+ING-RUN-206,ING-042,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 22:51:00,45.6,2.0,22.8,0.891,ninguno_registrado,20261210,True
+ING-RUN-207,ING-042,fotos_todo,completado,EEVEE,GPU,720.0,1280.0,2026-12-10 23:06:15,137.0,16.0,8.562,5.394,ninguno_registrado,20261210,True
+ING-RUN-208,ING-042,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 00:42:45,589.8,577.0,1.022,0.919,ninguno_registrado,20261211,True
+ING-RUN-209,ING-042,reparar_4.17,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:01:47,95.8,42.0,2.281,0.841,ninguno_registrado,20261211,True
+ING-RUN-210,ING-042,reparar_11.53,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:03:25,91.2,49.0,1.861,0.668,ninguno_registrado,20261211,True
+ING-RUN-211,ING-042,reparar_17.5,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 01:04:59,75.0,7.0,10.714,2.555,ninguno_registrado,20261211,True
+ING-RUN-212,ING-042,montaje_final,completado,,,,,,,577.0,,,,,False
+ING-RUN-213,ING-043,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 13:53:48,2991.3,19.0,157.437,30.986,ninguno_registrado,20261211,True
+ING-RUN-214,ING-043,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 14:44:53,2281.5,5.0,456.3,28.179,ninguno_registrado,20261211,True
+ING-RUN-215,ING-043,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 17:30:15,5491.5,814.0,6.746,3.904,ninguno_registrado,20261211,True
+ING-RUN-216,ING-043,montaje_final,completado,,,,,,,813.0,,,,,False
+ING-RUN-217,ING-044,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 15:25:10,2530.9,16.0,158.181,26.254,ninguno_registrado,20261211,True
+ING-RUN-218,ING-044,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 19:01:58,8419.0,610.0,13.802,3.07,ninguno_registrado,20261211,True
+ING-RUN-219,ING-044,arreglo_guardar,completado,,,,,,,,,,,,False
+ING-RUN-220,ING-044,arreglo_render,completado,,,,,,672.0,194.0,3.464,3.072,,,False
+ING-RUN-221,ING-044,montaje_final,completado,,,,,,,610.0,,,,,False
+ING-RUN-222,ING-045,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 16:33:06,938.9,19.0,49.416,26.648,ninguno_registrado,20261211,True
+ING-RUN-223,ING-045,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 22:11:39,2482.6,670.0,3.705,2.818,ninguno_registrado,20261211,True
+ING-RUN-224,ING-045,arreglo_guardar,completado,,,,,,,,,,,,False
+ING-RUN-225,ING-045,arreglo_render,completado,,,,,2026-12-12 03:14:48,1940.6,670.0,2.896,2.826,ninguno_registrado,20261212,False
+ING-RUN-226,ING-045,arreglo_p09,completado,,,,,2026-12-12 04:31:43,216.5,48.0,4.51,3.464,ninguno_registrado,20261212,False
+ING-RUN-227,ING-045,montaje_final,completado,,,,,,,670.0,,,,,False
+ING-RUN-228,ING-046,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 16:48:51,1544.0,24.0,64.333,26.154,ninguno_registrado,20261211,True
+ING-RUN-229,ING-046,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 22:53:11,3705.7,970.0,3.82,2.698,ninguno_registrado,20261211,True
+ING-RUN-230,ING-046,arreglo_guardar,completado,,,,,,,,,,,,False
+ING-RUN-231,ING-046,arreglo_render,completado,,,,,2026-12-12 04:08:11,416.3,112.0,3.717,3.356,ninguno_registrado,20261212,False
+ING-RUN-232,ING-046,arreglo_render2,completado,,,,,2026-12-12 04:15:15,630.4,242.0,2.605,2.422,ninguno_registrado,20261212,False
+ING-RUN-233,ING-046,arreglo_guardar2,completado,,,,,,,,,,,,False
+ING-RUN-234,ING-046,arreglo_p09,completado,,,,,2026-12-12 06:47:35,258.6,53.0,4.879,3.18,ninguno_registrado,20261212,False
+ING-RUN-235,ING-046,montaje_final,completado,,,,,,,969.0,,,,,False
+ING-RUN-236,ING-047,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 16:07:26,1533.3,22.0,69.695,23.43,ninguno_registrado,20261211,True
+ING-RUN-237,ING-047,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 21:22:30,2939.8,850.0,3.459,2.602,ninguno_registrado,20261211,True
+ING-RUN-238,ING-047,arreglo_guardar,completado,,,,,,,,,,,,False
+ING-RUN-239,ING-047,arreglo_render,completado,,,,,2026-12-12 02:22:39,2365.2,850.0,2.783,2.737,ninguno_registrado,20261212,False
+ING-RUN-240,ING-047,montaje_final,completado,,,,,,,850.0,,,,,False
+ING-RUN-241,ING-048,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 13:02:54,336.7,18.0,18.706,12.102,ninguno_registrado,20261211,True
+ING-RUN-242,ING-048,fotos2,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 13:49:14,253.9,12.0,21.158,11.317,ninguno_registrado,20261211,True
+ING-RUN-243,ING-048,fotos3,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 15:22:58,126.9,2.0,63.45,10.406,ninguno_registrado,20261211,True
+ING-RUN-244,ING-048,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-11 17:15:09,879.1,724.0,1.214,1.185,ninguno_registrado,20261211,True
+ING-RUN-245,ING-048,montaje_final,completado,,,,,,,724.0,,,,,False
+ING-RUN-246,ING-049,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 11:20:50,398.0,3.0,132.667,16.594,ninguno_registrado,20261213,True
+ING-RUN-247,ING-049,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 13:39:50,1409.9,769.0,1.833,1.306,ninguno_registrado,20261213,True
+ING-RUN-248,ING-049,montaje_final,completado,,,,,,,769.0,,,,,False
+ING-RUN-249,ING-050,construir,completado,,,,,,,,,,,,False
+ING-RUN-250,ING-050,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 11:42:12,4130.7,1.0,4130.7,,ninguno_registrado,20261213,True
+ING-RUN-251,ING-050,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 15:19:46,7823.2,853.0,9.171,3.904,ninguno_registrado,20261213,True
+ING-RUN-252,ING-050,montaje_final,completado,,,,,,,853.0,,,,,False
+ING-RUN-253,ING-051,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 12:51:11,356.0,2.0,178.0,15.141,ninguno_registrado,20261213,True
+ING-RUN-254,ING-051,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 14:03:29,1462.8,760.0,1.925,1.375,ninguno_registrado,20261213,True
+ING-RUN-255,ING-051,render_pelo,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 20:32:26,569.3,83.0,6.859,1.333,ninguno_registrado,20261213,True
+ING-RUN-256,ING-051,render_sienes,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 20:55:24,459.0,83.0,5.53,1.298,ninguno_registrado,20261213,True
+ING-RUN-257,ING-051,montaje_final,completado,,,,,,,760.0,,,,,False
+ING-RUN-258,ING-052,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 08:55:42,8291.8,22.0,376.9,40.077,ninguno_registrado,20261213,True
+ING-RUN-259,ING-052,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 17:30:22,10898.6,724.0,15.053,4.24,ninguno_registrado,20261213,True
+ING-RUN-260,ING-052,montaje_final,completado,,,,,,,724.0,,,,,False
+ING-RUN-261,ING-053,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 13:21:38,192.2,1.0,192.2,,ninguno_registrado,20261213,True
+ING-RUN-262,ING-053,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 14:28:00,1033.5,760.0,1.36,1.124,ninguno_registrado,20261213,True
+ING-RUN-263,ING-053,render_copos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 20:42:00,301.6,92.0,3.278,1.321,ninguno_registrado,20261213,True
+ING-RUN-264,ING-053,montaje_final,completado,,,,,,,760.0,,,,,False
+ING-RUN-265,ING-054,fotos,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 13:05:54,318.1,2.0,159.05,17.954,ninguno_registrado,20261213,True
+ING-RUN-266,ING-054,render_final,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 14:45:25,2043.8,703.0,2.907,2.385,ninguno_registrado,20261213,True
+ING-RUN-267,ING-054,render_p14,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 20:47:08,490.8,58.0,8.462,2.6,ninguno_registrado,20261213,True
+ING-RUN-268,ING-054,render_p14b,completado,EEVEE,GPU,720.0,1280.0,2026-12-13 21:03:11,539.7,58.0,9.305,3.036,ninguno_registrado,20261213,True
+ING-RUN-269,ING-054,montaje_final,completado,,,,,,,703.0,,,,,False

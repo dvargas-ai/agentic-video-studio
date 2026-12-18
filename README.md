@@ -23,7 +23,7 @@
 | Coste pagado por video | **~$0,70** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
 | Mismo trabajo pagando la API | **~$16 por video**: unas 22 veces más |
 | Supervisión humana | ~20 mensajes del director por video |
-| Calidad de datos | 2 808 lecturas de métricas con procedencia · 31 tests · validación en CI |
+| Calidad de datos | 2 808 lecturas de métricas con procedencia · 36 tests · validación en CI |
 
 ## Cómo funciona
 
@@ -62,6 +62,9 @@ registros locales de los agentes (solo contadores) ─────────�
                                                     │  validate.py (CI)
                                                     ▼
                                          data/hitl.sqlite (esquema, vistas y consultas)
+                                                    │  transform.py (pandas)
+                                                    ▼
+                                         data/marts/ (modelo estrella + tabla por video)
                                                     │
                                          Power BI · análisis · predicción
 ```
@@ -98,6 +101,7 @@ python -m hitl_analytics usage 2026-12-17      # uso de los agentes desde sus re
 python -m hitl_analytics costs 2026-12-17      # → agent_usage.csv y costs.csv
 python -m hitl_analytics validate              # reglas de calidad
 python -m hitl_analytics build-db              # → data/hitl.sqlite
+python -m hitl_analytics transform             # → data/marts/ (modelo estrella para Power BI)
 python -m hitl_analytics report                # top 10 videos
 pytest -q
 ```
@@ -111,7 +115,7 @@ pytest -q
 | 1. Auditoría y recuperación | Historial reconstruido desde logs, MP4 y paneles | Python, CSV | ✅ |
 | 2. Automatización de la recolección | Parsers por red, catálogo, ingesta idempotente, uso de los agentes | Python | 🟡 la captura de paneles sigue siendo semimanual |
 | 3. Base de datos | Esquema, restricciones, vistas y consultas | SQL, SQLite | ✅ base · 🟡 más consultas |
-| 4. Limpieza y transformación | Tabla analítica por video y ventana; modelo estrella | pandas, Power Query | ⏳ |
+| 4. Limpieza y transformación | [Modelo estrella](docs/modelo_estrella.md) (3 dimensiones, 7 hechos) y tabla analítica por video | pandas | ✅ |
 | 5. Dashboard | Audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX | ⏳ |
 | 6. Análisis de rendimiento | Retención por formato, efecto plataforma, coste frente a resultado | estadística | ⏳ |
 | 7. Predicción experimental | Vistas a 7 días desde las primeras horas y los atributos del video | scikit-learn | ⏳ |
@@ -124,8 +128,8 @@ pytest -q
 production/      personajes (director, acciones, caras, agarres), pipeline (ASR, lip-sync, render, montaje), episodio de ejemplo
 quality/         auditorías automáticas
 gpu/             protocolo de GPU compartida y progreso de render
-src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db
-data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo)
+src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform
+data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI)
 sql/             schema.sql + consultas
 tests/           pruebas con textos reales de los paneles
 docs/            orquestación, decisiones, costes, metodología, diccionario, ética y licencias

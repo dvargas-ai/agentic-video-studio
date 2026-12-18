@@ -12,10 +12,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -e ".[dev]"
+      - run: pip install -e ".[dev]" "pandas>=2.2"
       - name: Tests
         run: pytest -q
       - name: Calidad de datos
         run: python -m hitl_analytics validate
       - name: Base de datos
         run: python -m hitl_analytics build-db && python -m hitl_analytics report
+      - name: Modelo estrella (fase 4)
+        run: python -m hitl_analytics transform && git diff --stat --exit-code data/marts
