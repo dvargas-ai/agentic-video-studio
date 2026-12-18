@@ -4,7 +4,13 @@
 
 > *English abstract.* A human-in-the-loop, multi-agent production system for short-form 3D animated videos. Two AI coding agents split the work: **Codex** (GPT-6.2 Sol) develops the script and **Claude Code** (Opus 5.5) builds every scene in Blender **as Python code**. That code covers characters driven by a command-level director, a 360-entry action catalogue, rule-based Spanish lip-sync, automated QA audits, rendering and editing. A human director approves every episode at fixed checkpoints. The repo also ships a data pipeline: audience metrics from TikTok, YouTube Shorts and Instagram, production logs, and per-video cost computed from the agents' real token usage. Every number in it is traceable to its source. Results: 54 videos and ~700K views in under three weeks, at ~$0.70 of paid cost per video.
 
-![Láminas de un episodio](production/example_episode/laminas/P01_00.70.jpg)
+<p align="center">
+  <img src="production/example_episode/laminas/P01_00.70.jpg" width="190" alt="Lámina P01">
+  <img src="production/example_episode/laminas/P04_04.40.jpg" width="190" alt="Lámina P04">
+  <img src="production/example_episode/laminas/P07_08.30.jpg" width="190" alt="Lámina P07">
+  <img src="production/example_episode/laminas/P10_13.70.jpg" width="190" alt="Lámina P10">
+</p>
+<p align="center"><sub>Cuatro planos de un episodio: escenas, personajes y luz generados por código en Blender.</sub></p>
 
 ## Resultados (28-nov → 17-dic-2026)
 
