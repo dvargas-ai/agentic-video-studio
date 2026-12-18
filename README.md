@@ -12,6 +12,8 @@
 </p>
 <p align="center"><sub>Cuatro planos de un episodio: escenas, personajes y luz generados por código en Blender.</sub></p>
 
+El director humano soy yo, Damián Vargas: propongo las ideas, reviso cada episodio y decido qué se publica. Los agentes escriben el guion y el código.
+
 ## Resultados (28-nov → 17-dic-2026)
 
 | | |

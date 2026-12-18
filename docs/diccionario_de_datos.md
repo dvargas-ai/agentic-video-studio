@@ -26,7 +26,7 @@ Convenciones comunes a todas las tablas:
 | `hook_format` | `si_situacion` («Si te pasa X…»), `cuando_situacion` («Cuando…»), `sabias_que` («¿Sabías que…?»), `falso_consejo` («Deja de hacer X así»), `invento` («Así inventas X»), `micro_sketch` (menos de 10 s) |
 | `theme` | `familia`, `amigos`, `relaciones`, `verguenza`, `cotidiano`, `objeto`, `invento`, `dato` |
 | `sabias_que` | 1 si el texto abre con «¿Sabías que…?» |
-| `theme_source` | `clasificacion_2026-12-12` (revisión conjunta con el propietario) o `anotacion_2026-12-17` |
+| `theme_source` | `clasificacion_2026-12-12` (revisión hecha conmigo) o `anotacion_2026-12-17` |
 
 ## publications
 

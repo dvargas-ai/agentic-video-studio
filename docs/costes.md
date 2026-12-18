@@ -14,7 +14,7 @@ Los dos agentes se pagan con **tarifa fija**: un video más no cuesta un dólar 
 
 ## Tres cifras
 
-1. **Coste pagado (`prorrateo_suscripcion`).** Cada plan se reparte entre todo lo que se hizo con él en su periodo (este canal, la otra marca y los demás proyectos del propietario), en proporción al uso. El uso se pondera por su **equivalente en API** y no por tokens en bruto, porque un token leído de la caché cuesta 1/20 de uno nuevo.
+1. **Coste pagado (`prorrateo_suscripcion`).** Cada plan se reparte entre todo lo que se hizo con él en su periodo (este canal, la otra marca y mis demás proyectos), en proporción al uso. El uso se pondera por su **equivalente en API** y no por tokens en bruto, porque un token leído de la caché cuesta 1/20 de uno nuevo.
 2. **Equivalente en API (`equivalente_api`).** Lo que costaría el mismo uso pagando por token, con los precios oficiales del día de la consulta (`data/catalog/assumptions.csv`). Es una referencia: no es dinero pagado.
 3. **Electricidad (`estimado_supuesto`).** Horas de Blender registradas × 80 W supuestos × 0,1061 USD/kWh (precio medio de facturación de ARCONEL para 2026). Es un orden de magnitud: no hay medidor en el enchufe.
 

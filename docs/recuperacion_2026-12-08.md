@@ -29,7 +29,7 @@ $env:PYTHONPATH = 'Herramientas\Entorno_ASR\speech'
 | `publications.csv` | 59 | 18 en TikTok, 20 en YouTube Shorts, 1 video normal en YouTube y 20 en Instagram |
 | `performance_snapshots.csv` | 796 | Acumulado de cada publicación en la madrugada del 2026-12-08, 59 cortes con ventana y las series diarias u horarias de TikTok |
 | `production_runs.csv` | 136 | 131 logs de Blender (hasta U2_EP016) y 5 renders finales anotados a mano. Ver «Motor, resolución y rendimiento» |
-| `quality_audits.csv` | 10 | Aprobaciones del propietario y controles con resultado escrito (ASR, mezcla y revisión de render) |
+| `quality_audits.csv` | 10 | Mis aprobaciones y controles con resultado escrito (ASR, mezcla y revisión de render) |
 | `costs.csv` | 0 | No se encontró ningún costo con importe documentado |
 
 ### Los 20 originales
@@ -112,7 +112,7 @@ Publicada la mañana del 2026-12-08: TikTok 07:30–07:34, Instagram 07:35–07:
 | ING-024 Wifi | 2 | 951 | 172 |
 | ING-025 Sopa | 1 | 1300 | 269 |
 
-- En TikTok, solo el primero recibió alcance. Los cinco se subieron en 3 minutos; EP013 y EP014 además pasaron por «Contenido en revisión». Los cinco están en «Todo el mundo». Decisión del propietario: espaciar las subidas a TikTok en las próximas tandas y decidir con el corte de 24 h si se resube algo.
+- En TikTok, solo el primero recibió alcance. Los cinco se subieron en 3 minutos; EP013 y EP014 además pasaron por «Contenido en revisión». Los cinco están en «Todo el mundo». Decidí espaciar las subidas a TikTok en las próximas tandas y esperar al corte de 24 h para ver si se resube algo.
 - Los comentarios cuentan el de la propia cuenta (pregunta al público), publicado hacia las 07:55–08:00 en las tres redes.
 - La «Fuente de tráfico» de TikTok no se muestra por debajo de 100 vistas (`fyp_pct` nulo).
 

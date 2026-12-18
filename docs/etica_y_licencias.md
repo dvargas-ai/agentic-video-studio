@@ -10,7 +10,7 @@
 ## Datos
 
 - Solo se guardan **agregados** de los paneles de cada red: nada que identifique al público.
-- Del uso de los agentes se leen **contadores** de tokens. El texto de las conversaciones nunca se lee ni se guarda, y los demás proyectos del autor aparecen anonimizados como `otros_proyectos`.
+- Del uso de los agentes se leen **contadores** de tokens. El texto de las conversaciones nunca se lee ni se guarda, y mis demás proyectos aparecen anonimizados como `otros_proyectos`.
 - Credenciales, cookies y tokens nunca entran en el repositorio. La captura de datos se hace en modo lectura, sin cambiar nada en las cuentas.
 
 ## Qué no se publica y por qué
@@ -21,4 +21,4 @@
 | Locuciones completas | Generadas con servicios de voz bajo sus propios términos. |
 | MP4 completos | Ya están publicados en las redes del canal. Aquí solo hay láminas de ejemplo. |
 
-El código de este repositorio es del autor. Las láminas de ejemplo son renders propios del proyecto, incluidas a modo de ilustración.
+El código de este repositorio es mío. Las láminas de ejemplo son renders propios del proyecto, incluidas a modo de ilustración.

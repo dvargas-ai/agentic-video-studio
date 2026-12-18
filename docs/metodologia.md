@@ -2,7 +2,7 @@
 
 ## Captura
 
-Los datos salen de los paneles nativos con la sesión del propietario, **solo en modo lectura**: no se cambia nada en las cuentas ni se usan credenciales en el código. Se guarda el texto visible de cada panel tal cual (`data/raw/<fecha>/`) y los parsers lo convierten en métricas. Así cualquier cifra se puede volver a comprobar contra su texto original.
+Los datos salen de los paneles nativos con mi sesión, **solo en modo lectura**: no se cambia nada en las cuentas ni se usan credenciales en el código. Se guarda el texto visible de cada panel tal cual (`data/raw/<fecha>/`) y los parsers lo convierten en métricas. Así cualquier cifra se puede volver a comprobar contra su texto original.
 
 | Fuente | Qué se guarda |
 |---|---|
