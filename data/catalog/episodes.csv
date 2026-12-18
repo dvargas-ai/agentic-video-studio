@@ -1,0 +1,40 @@
+video_id,episode_number,tanda,hook_format,theme,sabias_que,theme_source,match_pattern
+ING-016,U2_EP007,1,falso_consejo,objeto,1,clasificacion_2026-12-12,mosquito
+ING-017,U2_EP008,1,falso_consejo,objeto,1,clasificacion_2026-12-12,atasca la tostada|tostada atascada
+ING-018,U2_EP009,1,falso_consejo,relaciones,0,clasificacion_2026-12-12,en visto
+ING-019,U2_EP010,1,falso_consejo,amigos,1,clasificacion_2026-12-12,7 minutos|siete minutos
+ING-020,U2_EP011,1,falso_consejo,objeto,1,clasificacion_2026-12-12,frasco
+ING-021,U2_EP012,2,invento,invento,0,clasificacion_2026-12-12,inventas el ascensor
+ING-022,U2_EP013,2,falso_consejo,amigos,0,clasificacion_2026-12-12,yogur de danilo|se come tu yogur
+ING-023,U2_EP014,2,si_situacion,familia,0,clasificacion_2026-12-12,contestas «ok
+ING-024,U2_EP015,2,falso_consejo,objeto,0,clasificacion_2026-12-12,wifi
+ING-025,U2_EP016,2,falso_consejo,objeto,0,clasificacion_2026-12-12,sopa
+ING-026,U2_EP017,3,falso_consejo,objeto,0,clasificacion_2026-12-12,apagar así el despertador|despertarte|alarmas
+ING-027,U2_EP018,3,invento,invento,0,clasificacion_2026-12-12,aire acondicionado
+ING-028,U2_EP019,3,si_situacion,familia,0,clasificacion_2026-12-12,no tienes hambre
+ING-029,U2_EP020,3,falso_consejo,amigos,0,clasificacion_2026-12-12,echar a danilo|no se quiere ir de tu casa|danilo sigue en tu sof
+ING-030,U2_EP021,3,falso_consejo,objeto,0,clasificacion_2026-12-12,aparcamiento
+ING-031,U2_EP022,4,si_situacion,verguenza,0,clasificacion_2026-12-12,te saluda
+ING-032,U2_EP023,4,falso_consejo,cotidiano,0,clasificacion_2026-12-12,estornudo
+ING-033,U2_EP024,4,si_situacion,familia,1,clasificacion_2026-12-12,ahora hablamos
+ING-034,U2_EP025,4,si_situacion,cotidiano,0,clasificacion_2026-12-12,tu planta
+ING-035,U2_EP026,4,invento,invento,0,clasificacion_2026-12-12,lavadora
+ING-036,U2_EP027,4,micro_sketch,cotidiano,0,clasificacion_2026-12-12,cinco segundos
+ING-037,U2_EP028,4,micro_sketch,cotidiano,0,clasificacion_2026-12-12,cinco minutitos|5minutosm|todas las mañanas
+ING-038,U2_EP029,5,sabias_que,dato,1,clasificacion_2026-12-12,te llamas josu
+ING-039,U2_EP030,5,si_situacion,verguenza,0,clasificacion_2026-12-12,te despides
+ING-040,U2_EP031,5,si_situacion,verguenza,0,clasificacion_2026-12-12,camarero
+ING-041,U2_EP032,5,si_situacion,amigos,0,clasificacion_2026-12-12,cosita r[aá]pida
+ING-042,U2_EP033,5,sabias_que,dato,1,clasificacion_2026-12-12,en febrero
+ING-043,U2_EP034,6,si_situacion,familia,1,clasificacion_2026-12-12,la novia|ylanovia
+ING-044,U2_EP035,6,si_situacion,familia,0,anotacion_2026-12-17,t[aá]per|me lo devuelves
+ING-045,U2_EP036,6,si_situacion,relaciones,0,anotacion_2026-12-17,lo que quieras
+ING-046,U2_EP037,6,si_situacion,verguenza,0,anotacion_2026-12-17,«me gusta»|dedo se me resbal
+ING-047,U2_EP038,6,si_situacion,verguenza,0,anotacion_2026-12-17,amigo secreto|mari carmen
+ING-048,U2_EP039,6,sabias_que,dato,1,anotacion_2026-12-17,escorpio
+ING-049,U2_EP040,7,cuando_situacion,familia,0,anotacion_2026-12-17,billete|nietos en fila|no le digas a nadie
+ING-050,U2_EP041,7,si_situacion,familia,0,anotacion_2026-12-17,ahorita vengo
+ING-051,U2_EP042,7,cuando_situacion,familia,0,anotacion_2026-12-17,y si voy yo|encontrándolo
+ING-052,U2_EP043,7,cuando_situacion,verguenza,0,anotacion_2026-12-17,cumpleaños|me cantan
+ING-053,U2_EP044,7,cuando_situacion,familia,0,anotacion_2026-12-17,ya casi|cuánto falta
+ING-054,U2_EP045,7,sabias_que,familia,1,anotacion_2026-12-17,hermano del medio|el del medio

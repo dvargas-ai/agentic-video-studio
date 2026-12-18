@@ -1,0 +1,5 @@
+agent,session_prefix,activity,notes
+claude_code,6662a222,mantenimiento,mover el proyecto de Descargas al Escritorio y ajustes de rutas
+claude_code,169a83a7,analitica,primera recolección de datos para los CSV (2026-12-08)
+claude_code,ba2ac3af,coordinacion,acuerdo con Codex sobre la GPU compartida y la telemetría
+claude_code,d805b446,analitica,resumen de redes y construcción de este repositorio (2026-12-17)

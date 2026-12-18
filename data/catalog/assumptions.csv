@@ -1,0 +1,19 @@
+name,value,unit,source_type,source_ref,notes
+electricity_price,0.1061,USD/kWh,documento_publico,"ARCONEL, pliego tarifario 2026: precio medio de facturación estimado 10,61 ¢/kWh (eldiario.ec y El Comercio, dic-2025)","supuesto: no hay planilla del propietario; el primer bloque residencial ronda los 9,1 ¢/kWh según fuentes no oficiales"
+render_system_power,80,W,supuesto,"laptop con RTX 2050 (4 GB) renderizando con EEVEE: GPU de portátil de 30–45 W más CPU, pantalla y resto del equipo","sin medidor en el enchufe: el coste eléctrico es un orden de magnitud, no una medida; production_runs.energy_wh sigue en NULL"
+claude_opus_5_5_input,4.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_opus_5_5_cache_write_1h,8.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),Claude Code escribe la caché con TTL de 1 h (ephemeral_1h_input_tokens en los registros)
+claude_opus_5_5_cache_write_5m,5.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_opus_5_5_cache_read,0.20,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_opus_5_5_output,20.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_fable_5_2_input,8.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_fable_5_2_cache_write_1h,16.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_fable_5_2_cache_write_5m,10.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_fable_5_2_cache_read,0.20,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_fable_5_2_output,40.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+gpt_6_2_sol_input,2.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),hasta 272 000 tokens de entrada por petición
+gpt_6_2_sol_cached_input,0.10,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),
+gpt_6_2_sol_output,10.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),
+gpt_6_2_sol_long_input,4.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),más de 272 000 tokens de entrada
+gpt_6_2_sol_long_cached_input,0.20,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),
+gpt_6_2_sol_long_output,15.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),

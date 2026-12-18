@@ -1,0 +1,11 @@
+audit_id,video_id,run_id,audited_at,criterion,result,reviewer_role,notes,source_type,source_ref
+ING-AUD-001,ING-010,,,aprobacion_final_propietario,aprobado,propietario,,documento_proyecto,CLAUDE.md: 'Aprobado por el propietario el 2026-12-02' (solo día)
+ING-AUD-002,ING-011,,,aprobacion_final_propietario,aprobado,propietario,,documento_proyecto,CLAUDE.md: 'Aprobado y publicado por orden del propietario el 2026-12-03' (solo día)
+ING-AUD-003,ING-018,,,asr_cobertura_guion_mp4_final,100% (61/61 palabras),claude,,documento_proyecto,"U2_EP009/PUBLICACION.md (2026-12-07, solo día)"
+ING-AUD-004,ING-018,,,margen_mediano_voz_sobre_fondo_db,20.9,claude,,documento_proyecto,"U2_EP009/PUBLICACION.md; voz -16,2 dB, peor 5 % +4,4 dB"
+ING-AUD-005,ING-019,,,asr_cobertura_guion_mp4_final,93%,claude,,documento_proyecto,U2_EP010/PUBLICACION.md; el resto son cifras escritas como números
+ING-AUD-006,ING-019,,,margen_mediano_voz_sobre_fondo_db,27,claude,,documento_proyecto,"U2_EP010/PUBLICACION.md; voz -16,6 dB"
+ING-AUD-007,ING-020,,,asr_cobertura_guion_mp4_final,90%,claude,,documento_proyecto,U2_EP011/PUBLICACION.md
+ING-AUD-008,ING-020,,,margen_mediano_voz_sobre_fondo_db,23.7,claude,,documento_proyecto,"U2_EP011/PUBLICACION.md; voz -16,4 dB"
+ING-AUD-009,ING-014,,,revision_fotogramas_cada_10pct_render_final,aprobado_con_tramos_rehechos,claude,,documento_proyecto,"U2_EP005/PUBLICACION.md, sección Render"
+ING-AUD-010,ING-015,,,revision_fotogramas_cada_10pct_render_final,sin_negros_no_intencionados,claude,,documento_proyecto,"U2_EP006/PUBLICACION.md, sección Render"

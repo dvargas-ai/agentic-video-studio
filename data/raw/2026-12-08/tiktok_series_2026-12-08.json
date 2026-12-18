@@ -1,0 +1,29 @@
+{
+  "source": "TikTok Studio > Estadísticas de la publicación > Resumen > gráfico 'Visualizaciones del vídeo' (ECharts). Datos leídos de la configuración del gráfico (option.series), sin pasar el ratón.",
+  "consulted": "2026-12-08: series diarias entre 01:03 y 01:06; series horarias a las 01:05–01:07 (-05:00). Hora exacta de las horarias: 'consulted_utc'.",
+  "daily_note": "En publicaciones de más de ~2 días el gráfico muestra 'los primeros 7 días' por DÍA DEL CALENDARIO (se supone zona del navegador, -05:00). El primer día es parcial: empieza a la hora de publicación. No son ventanas de 24 h.",
+  "hourly_note": "En publicaciones recientes el eje es '0h, 1h, …'. Comprobado en las 8: el número de casillas = techo(horas transcurridas) + 1, así que 'Nh' son las vistas entre la hora N-1 y la N desde la publicación, y '0h' es el instante de publicación (siempre 0). La última casilla puede estar incompleta.",
+  "discrepancy_note": "La suma de la serie del gráfico es MAYOR que el total 'Visualizaciones' de la cabecera en todas las publicaciones (p. ej. carrito 9049 frente a 7750; visto 268 frente a 191). Se guarda como métrica aparte (tiktok_views_chart) y no se mezcla con tiktok_views.",
+  "daily": {
+    "7713399497350548754": {"days": ["2026-11-28","2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04"], "views": [8394,583,30,15,15,8,4]},
+    "7713586595269528840": {"days": ["2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05"], "views": [12115,470,189,65,81,68,40]},
+    "7713697613849185544": {"days": ["2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05"], "views": [3142,210,93,22,32,11,11]},
+    "7713745827214282002": {"days": ["2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05"], "views": [1119,6,2,6,3,0,3]},
+    "7714125696271928582": {"days": ["2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06"], "views": [995,8,11,0,2,3,0]},
+    "7714919086760660276": {"days": ["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07"], "views": [919,16,4,1,3,0]},
+    "7715138709930233094": {"days": ["2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07"], "views": [1911,23,11,10,3]},
+    "7715189419363323156": {"days": ["2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07"], "views": [1159,18,7,6,4]},
+    "7715331307370237205": {"days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07"], "views": [226,6,2,1]},
+    "7715901281826557204": {"days": ["2026-12-05","2026-12-06","2026-12-07"], "views": [4186,33,10]}
+  },
+  "hourly": {
+    "7716094691992734997": {"consulted_utc": "2026-12-08T06:05:00Z", "views": [0,42,35,73,28,4,7,2,8,13,6,3,1,0,0,2,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0]},
+    "7716334216191020308": {"consulted_utc": "2026-12-08T06:05:30Z", "views": [0,202,17,6,8,5,4,0,1,0,1,0,0,0,1,2,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0]},
+    "7716441442138311956": {"consulted_utc": "2026-12-08T06:07:16Z", "views": [0,82,51,28,14,2,10,7,0,0,0,1,1,2,0,2,0,0,0,1,0,0,0,0,0]},
+    "7716707811081637172": {"consulted_utc": "2026-12-08T06:07:21Z", "views": [0,225,35,30,32,35,27,14]},
+    "7716713334707342613": {"consulted_utc": "2026-12-08T06:07:27Z", "views": [0,185,32,13,3,7,2,7]},
+    "7716730689470729478": {"consulted_utc": "2026-12-08T06:07:32Z", "views": [0,27,258,203,92,40,21]},
+    "7716740922712591622": {"consulted_utc": "2026-12-08T06:07:38Z", "views": [0,193,9,1,7,0]},
+    "7716748154254757141": {"consulted_utc": "2026-12-08T06:07:43Z", "views": [0,243,21,4,0,0]}
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "source": "YouTube Studio > Estadísticas del video > Desde que se publicó > gráfico 'Vistas' (acumulado). Valores de la tarjeta flotante de cada punto (fecha, 'Primeros N minutos', vistas).",
+ "consulted": "2026-12-08, poco después del corte de 1 h. La hora exacta de cada consulta es el último punto ('last').",
+ "method": "Ratón sobre el punto de la curva (un punto por minuto en videos recientes); se toma el punto cuyo tiempo transcurrido coincide con la ventana.",
+ "metric": "vistas acumuladas (incluye visualizaciones en compañía en TV, según aviso del panel)",
+ "videos": {
+  "U__9HzSYSbw": {
+   "pub": "2026-12-08 07:45",
+   "step_min": 1,
+   "last": [
+    "2026-12-08 08:53",
+    393
+   ],
+   "cuts": {
+    "1h": [
+     "2026-12-08 08:45",
+     228
+    ]
+   }
+  },
+  "M658T0gsyiQ": {
+   "pub": "2026-12-08 07:46",
+   "step_min": 1,
+   "last": [
+    "2026-12-08 08:54",
+    486
+   ],
+   "cuts": {
+    "1h": [
+     "2026-12-08 08:46",
+     348
+    ]
+   }
+  },
+  "73AT9zqKUTU": {
+   "pub": "2026-12-08 07:47",
+   "step_min": 1,
+   "last": [
+    "2026-12-08 08:54",
+    430
+   ],
+   "cuts": {
+    "1h": [
+     "2026-12-08 08:47",
+     235
+    ]
+   }
+  },
+  "jdiIspgpF6k": {
+   "pub": "2026-12-08 07:48",
+   "step_min": 1,
+   "last": [
+    "2026-12-08 08:54",
+    250
+   ],
+   "cuts": {
+    "1h": [
+     "2026-12-08 08:48",
+     172
+    ]
+   }
+  },
+  "3Bp5ce14IXU": {
+   "pub": "2026-12-08 07:50",
+   "step_min": 1,
+   "last": [
+    "2026-12-08 08:54",
+    314
+   ],
+   "cuts": {
+    "1h": [
+     "2026-12-08 08:50",
+     269
+    ]
+   }
+  }
+ }
+}

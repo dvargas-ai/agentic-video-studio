@@ -1,0 +1,133 @@
+# agentic-video-studio
+
+**Sistema multiagente de producción audiovisual con supervisión humana: de una idea a un video 3D publicado en tres redes, medido de punta a punta.**
+
+> *English abstract.* A human-in-the-loop, multi-agent production system for short-form 3D animated videos. Two AI coding agents split the work: **Codex** (GPT-6.2 Sol) develops the script and **Claude Code** (Opus 5.5) builds every scene in Blender **as Python code**. That code covers characters driven by a command-level director, a 360-entry action catalogue, rule-based Spanish lip-sync, automated QA audits, rendering and editing. A human director approves every episode at fixed checkpoints. The repo also ships a data pipeline: audience metrics from TikTok, YouTube Shorts and Instagram, production logs, and per-video cost computed from the agents' real token usage. Every number in it is traceable to its source. Results: 54 videos and ~700K views in under three weeks, at ~$0.70 of paid cost per video.
+
+![Láminas de un episodio](production/example_episode/laminas/P01_00.70.jpg)
+
+## Resultados (28-nov → 17-dic-2026)
+
+| | |
+|---|---|
+| Videos producidos | **54** (36,5 min de contenido), 45 de ellos con el sistema de personajes |
+| Publicaciones | **156** en TikTok, YouTube Shorts e Instagram |
+| Vistas | **~704 000** acumuladas · 410 suscriptores en YouTube en 28 días |
+| Render | 45 h de GPU registradas, 48 888 fotogramas · de ~105 min por video con Cycles a una media de 11–69 min por tanda con EEVEE |
+| Coste pagado por video | **~$0,70** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
+| Mismo trabajo pagando la API | **~$16 por video**: unas 22 veces más |
+| Supervisión humana | ~20 mensajes del director por video |
+| Calidad de datos | 2 808 lecturas de métricas con procedencia · 31 tests · validación en CI |
+
+## Cómo funciona
+
+```
+ idea del director ─► Codex: guion ─► voz (ElevenLabs) ─► Claude Code: escena por código en Blender
+                                                              │  personajes · cámara · luz · lip-sync
+                                                              ▼
+                                                     auditorías automáticas ─► láminas ─► ✔ director
+                                                              │
+                                                              ▼
+                                                     render EEVEE (GPU compartida) ─► montaje ─► ✔ director
+                                                              │
+                                                              ▼
+                                          publicación programada en 3 redes ─► paneles ─► datos
+                                                                                            │
+                         ingesta · validación · SQLite · costes · análisis  ◄───────────────┘
+```
+
+| Módulo | Qué contiene |
+|---|---|
+| [**Orquestación**](docs/orquestacion.md) | Flujo entre los dos agentes y el director, el contrato por carpeta de episodio y la evolución del proceso |
+| [**Producción**](production/) | Director de personajes por órdenes, catálogo de 360 acciones y expresiones, agarres, lip-sync por reglas, render y montaje automático, y un episodio completo de ejemplo |
+| [**Calidad**](quality/) | Auditorías automáticas: colisiones entre cuerpos, brazos, parpadeos, invariantes, contraste y MP4 final. Más la revisión humana |
+| [**GPU**](gpu/) | Protocolo para compartir una RTX 2050 de 4 GB entre dos agentes y telemetría de render |
+| [**Datos**](#datos) | Pipeline de métricas de las tres redes, logs de producción y costes, con SQLite |
+| [**Costes**](docs/costes.md) | Coste por video a partir del uso real de tokens de cada agente, los planes contratados, las voces y la luz |
+
+## Datos
+
+```
+paneles nativos (solo lectura) ─► data/raw/<fecha>/ (inmutable) ─► parsers por red ─┐
+logs de Blender + MP4 máster ──────────────────────────────────► inventory.py ─────┤
+registros locales de los agentes (solo contadores) ────────────► usage.py ─────────┤
+                                                                                    ▼
+                                         data/processed/*.csv (modelo con procedencia)
+                                                    │  validate.py (CI)
+                                                    ▼
+                                         data/hitl.sqlite (esquema, vistas y consultas)
+                                                    │
+                                         Power BI · análisis · predicción
+```
+
+| Tabla | Grano |
+|---|---|
+| `videos` · `episode_catalog` | un máster · su formato de gancho, tema y tanda |
+| `publications` | un video en una red |
+| `performance_snapshots` · `account_snapshots` | una métrica en un instante (por publicación o por cuenta) |
+| `production_runs` | una ejecución de Blender o de montaje |
+| `quality_audits` | un criterio de revisión |
+| `agent_usage` | uso de un agente por día, actividad y video (solo contadores de tokens) |
+| `costs` | un importe por video y concepto: pagado, estimado o equivalente en API |
+
+Vistas: `v_publication_latest` (métricas comparables entre redes), `v_video_summary`, `v_production_summary`, `v_video_cost` y `v_video_hitl`. Detalle en el [diccionario de datos](docs/diccionario_de_datos.md).
+
+**Principios:**
+- Cada cifra lleva su fuente (`source_type` + `source_ref`).
+- NULL no es cero.
+- Nada se interpola: una lectura a las 30 h no se registra como «24 h».
+- Las cifras redondeadas se marcan como tales.
+- La importación es idempotente.
+
+Más detalle en [metodología](docs/metodologia.md).
+
+### Uso
+
+```bash
+python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -e ".[dev]"
+
+python -m hitl_analytics ingest 2026-12-17     # captura cruda → CSV (idempotente)
+python -m hitl_analytics usage 2026-12-17      # uso de los agentes desde sus registros locales
+python -m hitl_analytics costs 2026-12-17      # → agent_usage.csv y costs.csv
+python -m hitl_analytics validate              # reglas de calidad
+python -m hitl_analytics build-db              # → data/hitl.sqlite
+python -m hitl_analytics report                # top 10 videos
+pytest -q
+```
+
+`inventory` y `usage` leen el equipo de producción (proyecto de Blender y registros de los agentes). El resto funciona solo con este repositorio.
+
+## Hoja de ruta
+
+| Fase | Contenido | Herramientas | Estado |
+|---|---|---|---|
+| 1. Auditoría y recuperación | Historial reconstruido desde logs, MP4 y paneles | Python, CSV | ✅ |
+| 2. Automatización de la recolección | Parsers por red, catálogo, ingesta idempotente, uso de los agentes | Python | 🟡 la captura de paneles sigue siendo semimanual |
+| 3. Base de datos | Esquema, restricciones, vistas y consultas | SQL, SQLite | ✅ base · 🟡 más consultas |
+| 4. Limpieza y transformación | Tabla analítica por video y ventana; modelo estrella | pandas, Power Query | ⏳ |
+| 5. Dashboard | Audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX | ⏳ |
+| 6. Análisis de rendimiento | Retención por formato, efecto plataforma, coste frente a resultado | estadística | ⏳ |
+| 7. Predicción experimental | Vistas a 7 días desde las primeras horas y los atributos del video | scikit-learn | ⏳ |
+| 8. Portafolio | Caso de estudio, documentación, CI | GitHub | 🟡 |
+| — Producción | Exclusión automática de la GPU, telemetría de energía con `nvidia-smi` | PowerShell, Windows API | ⏳ diseñado |
+
+## Estructura
+
+```
+production/      personajes (director, acciones, caras, agarres), pipeline (ASR, lip-sync, render, montaje), episodio de ejemplo
+quality/         auditorías automáticas
+gpu/             protocolo de GPU compartida y progreso de render
+src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db
+data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo)
+sql/             schema.sql + consultas
+tests/           pruebas con textos reales de los paneles
+docs/            orquestación, decisiones, costes, metodología, diccionario, ética y licencias
+legacy/          script de recuperación original (2026-12-08)
+```
+
+## Decisiones y límites
+
+- [Registro de decisiones](docs/decisiones.md): escenas por código, puntos de control humanos, EEVEE frente a Cycles, coordinación por archivos y reparto del coste.
+- [Uso responsable y licencias](docs/etica_y_licencias.md): qué no se publica (modelos de personajes, voces) y por qué.
+- Las limitaciones de los datos y de los costes están en sus documentos.

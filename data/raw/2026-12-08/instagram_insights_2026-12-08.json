@@ -1,0 +1,29 @@
+{
+  "source": "Instagram > Estadísticas del reel (instagram.com/insights/media/<media_id>/), cuenta profesional ingenieria.innecesaria",
+  "observed_window": "2026-12-08 entre ~00:34 y 00:38 (-05:00); se usa 00:38 como cota superior",
+  "media_id_note": "media_id obtenido decodificando el shortcode (base64 de Instagram). La hora de publicación se deriva de media_id >> 23 + 1314220021721 ms (época de Instagram); comprobado contra las fechas de PUBLICACION.md.",
+  "header_note": "La cabecera muestra 'Me gusta', 'Comentarios' y un tiempo m:ss sin etiqueta (probablemente tiempo medio de reproducción). No se usa en los CSV hasta confirmar qué es.",
+  "fields": ["shortcode", "media_id", "views", "views_followers_pct", "viewers", "interactions", "likes", "comments", "saves", "shares", "accounts_engaged", "profile_activity", "follows", "header_time_unlabeled"],
+  "reels": [
+    ["DgT0xayRtmi", "4040805385115195810", 2628, 2.9, 2165, 202, 160, 0, 7, 31, 178, 1, 1, "0:02"],
+    ["DgU82GnR5cg", "4041122366402041632", 99398, 0.2, 70289, 10394, 6931, 17, 433, 2811, 8401, 213, 213, "0:01"],
+    ["DgVuR-sOlrt", "4041339786319518445", 2037, 3.8, 1478, 129, 109, 0, 6, 13, 121, 2, 2, "0:02"],
+    ["DgWDwU_xRfm", "4041434230830733286", 2207, 3.0, 1584, 110, 88, 1, 15, 4, 104, 18, 18, "0:02"],
+    ["DgYsZBIRecs", "4042175898810967852", 6819, 4.5, 5300, 613, 345, 1, 42, 216, 474, 15, 15, "0:02"],
+    ["DgeMutOuxwc", "4043725501644872732", 2326, 3.1, 1480, 140, 102, 0, 8, 26, 117, 2, 2, "0:03"],
+    ["DgfuRA0OnJ3", "4044154469648855671", 1906, 2.9, 1333, 67, 63, 0, 1, 0, 67, 1, 1, "0:01"],
+    ["DggE4tvuZhc", "4044253954974521436", 2030, 1.6, 1266, 53, 52, 0, 0, 0, 54, 1, 1, "0:03"],
+    ["DghD-rAOpKK", "4044531441277244042", 1543, 3.9, 1223, 68, 59, 0, 2, 5, 68, 0, 0, "0:03"],
+    ["DglA9n4uVns", "4045644074977941996", 2278, 3.0, 1597, 55, 47, 0, 4, 3, 62, 2, 2, "0:02"],
+    ["DgmXCOmOIWU", "4046022623421302164", 1721, 4.4, 1460, 48, 38, 0, 6, 3, 45, 1, 1, "0:02"],
+    ["DgoCsYWO_IA", "4046496111085220352", 2096, 1.4, 1452, 79, 57, 0, 7, 13, 66, 1, 1, "0:03"],
+    ["DgoDBINuWfF", "4046497536871589829", 2982, 0.8, 2131, 128, 106, 0, 10, 10, 121, 4, 4, "0:02"],
+    ["DgoDWRYOGA-", "4046498989820371006", 1559, 1.8, 1262, 73, 66, 2, 3, 1, 76, 2, 2, "0:03"],
+    ["Dgow0YjOsKX", "4046698971198571159", 2432, 1.8, 2018, 179, 103, 0, 6, 63, 126, 0, 0, "0:03"],
+    ["DgqnIuAOI7c", "4047219338111389404", 1609, 1.0, 1236, 52, 33, 1, 1, 17, 42, 0, 0, "0:03"],
+    ["Dgqpkn_O5xG", "4047230051890732102", 1479, 1.0, 1231, 52, 43, 1, 0, 8, 49, 0, 0, "0:02"],
+    ["DgqxVwqum5z", "4047264214790336115", 1789, 0.4, 1076, 57, 48, 1, 1, 7, 56, 1, 1, "0:03"],
+    ["Dgq1-_8uudx", "4047284640883074929", 1559, 0.6, 1184, 64, 35, 1, 2, 26, 42, 1, 1, "0:02"],
+    ["Dgq5B6-Oph3", "4047298035837474935", 1563, 0.6, 1245, 66, 47, 1, 1, 17, 61, 1, 1, "0:03"]
+  ]
+}

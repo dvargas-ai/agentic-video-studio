@@ -1,0 +1,91 @@
+{
+ "source_analytics": "YouTube Studio > Estadísticas del video > Desde que se publicó (hub_overview), leída por video",
+ "source_list": "YouTube Studio > Contenido > Shorts (lista): vistas y comentarios",
+ "channel": "UCJ4Rrgp75_UseDEn48qcoag",
+ "notes": [
+  "Tanda 2 (ING-021..025). chart_start = 'Publicación del video' en la curva (al minuto); chart_end = último punto de la curva en la lectura.",
+  "Los comentarios incluyen el comentario de la propia cuenta (pregunta al público), publicado hacia las 08:00."
+ ],
+ "videos": [
+  {
+   "id": "U__9HzSYSbw",
+   "title": "Así inventas el ascensor (con un piano de cola de 480 kg)",
+   "type": "short",
+   "date_list": "2026-12-08",
+   "list_views": 369,
+   "list_comments": 1,
+   "observed_list": "2026-12-08T08:55:30-05:00",
+   "an_views": "393",
+   "chart_start": "2026-12-08 07:45",
+   "chart_end": "2026-12-08 08:53",
+   "watch_hours": 0.9,
+   "subs": 0,
+   "stayed_pct": 36.1,
+   "likes": 7
+  },
+  {
+   "id": "M658T0gsyiQ",
+   "title": "Danilo se come tu yogur (y la cámara acorazada no sirvió de nada)",
+   "type": "short",
+   "date_list": "2026-12-08",
+   "list_views": 373,
+   "list_comments": 1,
+   "observed_list": "2026-12-08T08:55:30-05:00",
+   "an_views": "486",
+   "chart_start": "2026-12-08 07:46",
+   "chart_end": "2026-12-08 08:54",
+   "watch_hours": 1.6,
+   "subs": 1,
+   "stayed_pct": 52.7,
+   "likes": 10
+  },
+  {
+   "id": "73AT9zqKUTU",
+   "title": "Si contestas «ok.» a tu madre (acabas movilizando a la OTAN)",
+   "type": "short",
+   "date_list": "2026-12-08",
+   "list_views": 380,
+   "list_comments": 1,
+   "observed_list": "2026-12-08T08:55:30-05:00",
+   "an_views": "430",
+   "chart_start": "2026-12-08 07:47",
+   "chart_end": "2026-12-08 08:54",
+   "watch_hours": 1.3,
+   "subs": 0,
+   "stayed_pct": 58.6,
+   "likes": 5
+  },
+  {
+   "id": "jdiIspgpF6k",
+   "title": "Para que el wifi llegue a tu cuarto (consejo real + una antena de 70 m)",
+   "type": "short",
+   "date_list": "2026-12-08",
+   "list_views": 240,
+   "list_comments": 1,
+   "observed_list": "2026-12-08T08:55:30-05:00",
+   "an_views": "250",
+   "chart_start": "2026-12-08 07:48",
+   "chart_end": "2026-12-08 08:54",
+   "watch_hours": 0.6,
+   "subs": 0,
+   "stayed_pct": 50.2,
+   "likes": 4
+  },
+  {
+   "id": "3Bp5ce14IXU",
+   "title": "Deja de enfriar así la sopa (acabas inventando el gazpacho)",
+   "type": "short",
+   "date_list": "2026-12-08",
+   "list_views": 271,
+   "list_comments": 1,
+   "observed_list": "2026-12-08T08:55:30-05:00",
+   "an_views": "314",
+   "chart_start": "2026-12-08 07:50",
+   "chart_end": "2026-12-08 08:54",
+   "watch_hours": 0.7,
+   "subs": 0,
+   "stayed_pct": 32.1,
+   "likes": 2
+  }
+ ]
+}

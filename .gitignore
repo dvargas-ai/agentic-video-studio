@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/hitl.sqlite
+.env
+*.secret*
+# Exportaciones de paneles con datos personales del público, si alguna vez se descargan
+data/raw/**/private_*
+*.blend
+*.blend1
+*.mp4
+*.wav
+*.mp3

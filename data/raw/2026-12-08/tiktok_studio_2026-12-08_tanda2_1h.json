@@ -1,0 +1,159 @@
+{
+ "source": "TikTok Studio > Estadísticas de cada publicación (tiktok.com/tiktokstudio/analytics/<id>), pestaña Resumen",
+ "account": "@ingeniera.innecesaria",
+ "captured_by": "Claude (lectura en Chrome, sin modificar nada)",
+ "observed_window": "2026-12-08, a la hora del corte de 1 h de cada video; hora exacta por video en 'observed' (reloj del navegador, -05:00)",
+ "header_icons_order": [
+  "views",
+  "likes",
+  "comments",
+  "shares",
+  "saves"
+ ],
+ "notes": [
+  "Tanda 2 (ING-021..025). 'target_window' = 1h: la lectura se hizo a la hora del corte; el script solo le asigna la ventana si la diferencia es <= 15 min.",
+  "Los comentarios incluyen el comentario de la propia cuenta (pregunta al público), publicado hacia las 07:55.",
+  "'Fuente de tráfico' no se muestra hasta las 100 visualizaciones: fyp_pct nulo en ese caso."
+ ],
+ "videos": [
+  {
+   "id": "7716909595360251156",
+   "created_list": "8 dic, 07:30",
+   "observed": "2026-12-08T08:31:33-05:00",
+   "consulted_utc": "2026-12-08T13:31:33Z",
+   "target_window": "1h",
+   "header": [
+    "94",
+    "3",
+    "1",
+    "0",
+    "0"
+   ],
+   "total_watch": "0h:17m:38s",
+   "avg_watch_s": 11.63,
+   "full_watch_pct": 17.6,
+   "new_followers": 0,
+   "fyp_pct": null,
+   "x": [
+    "0h",
+    "1h",
+    "2h"
+   ],
+   "chart": [
+    0,
+    67,
+    24
+   ]
+  },
+  {
+   "id": "7716909830388075782",
+   "created_list": "8 dic, 07:31",
+   "observed": "2026-12-08T08:31:41-05:00",
+   "consulted_utc": "2026-12-08T13:31:41Z",
+   "target_window": "1h",
+   "header": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "total_watch": "0h:00m:05s",
+   "avg_watch_s": 6,
+   "full_watch_pct": 0,
+   "new_followers": 0,
+   "fyp_pct": null,
+   "x": [
+    "0h",
+    "1h",
+    "2h"
+   ],
+   "chart": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "7716910018850753793",
+   "created_list": "8 dic, 07:32",
+   "observed": "2026-12-08T08:31:48-05:00",
+   "consulted_utc": "2026-12-08T13:31:48Z",
+   "target_window": "1h",
+   "header": [
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "total_watch": "0h:00m:03s",
+   "avg_watch_s": 3.39,
+   "full_watch_pct": 0,
+   "new_followers": 0,
+   "fyp_pct": null,
+   "x": [
+    "0h",
+    "1h"
+   ],
+   "chart": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "7716910241186663686",
+   "created_list": "8 dic, 07:33",
+   "observed": "2026-12-08T08:32:13-05:00",
+   "consulted_utc": "2026-12-08T13:32:13Z",
+   "target_window": "1h",
+   "header": [
+    "2",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   "total_watch": "0h:00m:03s",
+   "avg_watch_s": 1.95,
+   "full_watch_pct": 0,
+   "new_followers": 0,
+   "fyp_pct": null,
+   "x": [
+    "0h",
+    "1h"
+   ],
+   "chart": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "7716910447194066197",
+   "created_list": "8 dic, 07:33",
+   "observed": "2026-12-08T08:32:24-05:00",
+   "consulted_utc": "2026-12-08T13:32:24Z",
+   "target_window": "1h",
+   "header": [
+    "1",
+    "1",
+    "1",
+    "0",
+    "0"
+   ],
+   "total_watch": "0h:00m:33s",
+   "avg_watch_s": 16.79,
+   "full_watch_pct": 50,
+   "new_followers": 0,
+   "fyp_pct": null,
+   "x": [
+    "0h",
+    "1h"
+   ],
+   "chart": [
+    0,
+    2
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "source": "TikTok Studio > Estadísticas de la publicación > Resumen > gráfico 'Visualizaciones del vídeo' (ECharts). Datos leídos de la configuración del gráfico (option.series), sin pasar el ratón.",
+ "consulted": "2026-12-08, a la hora del corte de 1 h; hora exacta por video en 'consulted_utc'.",
+ "hourly_note": "Eje '0h, 1h, …': 'Nh' son las vistas entre la hora N-1 y la N desde la publicación; '0h' es el instante de publicación.",
+ "daily": {},
+ "hourly": {
+  "7716909595360251156": {
+   "consulted_utc": "2026-12-08T13:31:33Z",
+   "views": [
+    0,
+    67,
+    24
+   ]
+  },
+  "7716909830388075782": {
+   "consulted_utc": "2026-12-08T13:31:41Z",
+   "views": [
+    0,
+    1,
+    0
+   ]
+  },
+  "7716910018850753793": {
+   "consulted_utc": "2026-12-08T13:31:48Z",
+   "views": [
+    0,
+    1
+   ]
+  },
+  "7716910241186663686": {
+   "consulted_utc": "2026-12-08T13:32:13Z",
+   "views": [
+    0,
+    2
+   ]
+  },
+  "7716910447194066197": {
+   "consulted_utc": "2026-12-08T13:32:24Z",
+   "views": [
+    0,
+    2
+   ]
+  }
+ }
+}
