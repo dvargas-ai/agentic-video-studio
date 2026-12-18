@@ -85,18 +85,26 @@ def build(snapshot: str) -> tuple[list[dict], list[dict]]:
     # ---------------------------------------------------------------- voces
     videos = {v["episode_number"]: v["video_id"] for v in tables.read("videos")}
     voices = [v for v in _csv(CATALOG / "voices.csv") if v["episode_number"] in videos]
-    el_paid = sum(float(s["paid_usd"]) for s in subs if s["service"] == "elevenlabs")
-    el = [v for v in voices if v["voice_provider"] == "elevenlabs"]
-    chars = sum(int(v["script_chars"]) for v in el)
+    # Cada pago se reparte solo entre las voces generadas dentro de su periodo, por caracteres del guion.
+    for s in (s for s in subs if s["service"] == "elevenlabs"):
+        el = [v for v in voices if v["voice_provider"] == "elevenlabs"
+              and s["period_start"] <= v["voice_date"] <= s["period_end"]]
+        chars = sum(int(v["script_chars"]) for v in el)
+        provisional = s["period_end"] >= snapshot
+        for v in el:
+            costs.append(dict(video_id=videos[v["episode_number"]], incurred_at=_day(s["paid_at"] or s["period_start"]),
+                              category="voz_elevenlabs",
+                              amount=round(float(s["paid_usd"]) * int(v["script_chars"]) / chars, 4), currency="USD",
+                              amount_type="prorrateo_suscripcion", source_type="derivado_de_registros",
+                              source_ref=f"ElevenLabs {s['plan']} (${float(s['paid_usd']):g}, {s['period_start']} → "
+                                         f"{s['period_end']}) repartido por caracteres del guion entre las voces del "
+                                         f"periodo ({v['script_chars']} de {chars}); las tomas repetidas no se cuentan"
+                                         + ("; PROVISIONAL: el periodo sigue abierto" if provisional else "")
+                                         + "; data/catalog/voices.csv"))
     for v in voices:
         vid = videos[v["episode_number"]]
         if v["voice_provider"] == "elevenlabs":
-            costs.append(dict(video_id=vid, incurred_at=_day("2026-12-01"), category="voz_elevenlabs",
-                              amount=round(el_paid * int(v["script_chars"]) / chars, 4), currency="USD",
-                              amount_type="prorrateo_suscripcion", source_type="derivado_de_registros",
-                              source_ref=f"pagos de ElevenLabs (${el_paid:g}: oferta de $1 + Creator a $11) repartidos "
-                                         f"por caracteres del guion ({v['script_chars']} de {chars}); las tomas "
-                                         "repetidas no se cuentan; data/catalog/voices.csv"))
+            continue
         else:
             costs.append(dict(video_id=vid, incurred_at=None, category="voz_gemini", amount=0, currency="USD",
                               amount_type="pago_real", source_type="anotacion_manual",
