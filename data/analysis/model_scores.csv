@@ -1,0 +1,13 @@
+sample,model,label,n,mae_log10,error_factor,within_x2,spearman,gain_vs_median,gain_low,gain_high
+4 días o más,mediana,Referencia: la mediana de lo anterior,29,0.5112,3.245,0.3448,,0.0,0.0,0.0
+4 días o más,mediana_reciente,Referencia: la mediana de la tanda anterior,29,0.4456,2.79,0.4828,0.1396,0.0656,0.0116,0.1224
+4 días o más,ridge_simple,"Ridge: situación, tema social y duración",29,0.3736,2.3637,0.5862,0.485,0.1376,-0.0324,0.3055
+4 días o más,ridge_categorias,"Ridge: todos los formatos y temas, y duración",29,0.3643,2.3138,0.5862,0.489,0.1469,-0.0019,0.293
+4 días o más,bosque,Bosque aleatorio: lo mismo que el anterior,29,0.5307,3.3935,0.3448,-0.0096,-0.0194,-0.1225,0.09
+4 días o más,ridge_retencion,Diagnóstico: el primero más la retención (no se conoce antes de publicar),29,0.362,2.3013,0.5517,0.5842,0.1492,-0.0034,0.2943
+7 días o más,mediana,Referencia: la mediana de lo anterior,18,0.6062,4.0383,0.2222,,0.0,0.0,0.0
+7 días o más,mediana_reciente,Referencia: la mediana de la tanda anterior,18,0.5024,3.1798,0.4444,0.3273,0.1038,0.0304,0.1791
+7 días o más,ridge_simple,"Ridge: situación, tema social y duración",18,0.3823,2.4116,0.6111,0.5831,0.2239,-0.0193,0.452
+7 días o más,ridge_categorias,"Ridge: todos los formatos y temas, y duración",18,0.3715,2.3521,0.6667,0.7028,0.2347,0.0347,0.4309
+7 días o más,bosque,Bosque aleatorio: lo mismo que el anterior,18,0.5225,3.3302,0.4444,0.3255,0.0837,-0.042,0.2059
+7 días o más,ridge_retencion,Diagnóstico: el primero más la retención (no se conoce antes de publicar),18,0.3772,2.3833,0.6111,0.709,0.229,0.0119,0.431

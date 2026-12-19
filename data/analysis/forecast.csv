@@ -1,0 +1,15 @@
+written_on,video_id,episode_number,tanda,hook_format,theme,model,n_train,views_pred,views_low,views_high,baseline_pred
+2026-12-19,ING-055,U2_EP046,8,cuando_situacion,familia,ridge_simple,39,15087,4125,55178,6156
+2026-12-19,ING-056,U2_EP047,8,cuando_situacion,familia,ridge_simple,39,15402,4211,56328,6156
+2026-12-19,ING-057,U2_EP048,8,falso_consejo,familia,ridge_simple,39,9245,2528,33810,6156
+2026-12-19,ING-058,U2_EP049,8,falso_consejo,verguenza,ridge_simple,39,9451,2584,34564,6156
+2026-12-19,ING-059,U2_EP050,8,sabias_que,familia,ridge_simple,39,7993,2186,29233,6156
+2026-12-19,ING-060,U2_EP051,8,cuando_situacion,amigos,ridge_simple,39,4969,1359,18174,6156
+2026-12-19,ING-061,U2_EP052,9,micro_sketch,cotidiano,ridge_simple,39,2799,765,10237,6156
+2026-12-19,ING-062,U2_EP053,9,micro_sketch,cotidiano,ridge_simple,39,3034,830,11097,6156
+2026-12-19,ING-063,U2_EP054,9,sabias_que,dato,ridge_simple,39,2391,654,8746,6156
+2026-12-19,ING-064,U2_EP055,9,cuando_situacion,familia,ridge_simple,39,16482,4507,60279,6156
+2026-12-19,ING-065,U2_EP056,9,cuando_situacion,verguenza,ridge_simple,39,16459,4500,60194,6156
+2026-12-19,ING-066,U2_EP057,9,sabias_que,familia,ridge_simple,39,7946,2173,29059,6156
+2026-12-19,ING-067,U2_EP058,8,micro_sketch,cotidiano,ridge_simple,39,3356,917,12272,6156
+2026-12-19,ING-068,U2_EP059,9,micro_sketch,cotidiano,ridge_simple,39,3265,893,11941,6156

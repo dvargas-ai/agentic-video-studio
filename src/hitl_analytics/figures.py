@@ -1,4 +1,4 @@
-"""Gráficas de la fase 6 → docs/img/ (necesita matplotlib: pip install -e ".[analysis]")."""
+"""Gráficas de las fases 6 y 7 → docs/img/ (necesita matplotlib: pip install -e ".[analysis]")."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -8,9 +8,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+import pandas as pd
 
 from .config import DATA
-from .stats import WIDE_H, load, sample
+from .stats import OUT, WIDE_H, load, sample
 
 IMG = DATA.parent / "docs" / "img"
 BLUE, GRAY, INK, INK2, GRID = "#257de0", "#a3a3a3", "#191919", "#666666", "#e7e7e7"
@@ -67,12 +68,37 @@ def networks(p, out: Path) -> None:
     plt.close(fig)
 
 
+def backtest(out: Path) -> None:
+    """Predicho frente a real en la validación temporal, con la banda de «el doble o la mitad»."""
+    b = pd.read_csv(OUT / "model_backtest.csv")
+    b = b[b["model"] == "ridge_simple"]
+    fig, ax = plt.subplots(figsize=(6.8, 6), dpi=150)
+    _axes(ax, "Lo que dijo el modelo y lo que pasó (YouTube)")
+    ax.set_xscale("log")
+    ax.xaxis.set_major_formatter(ax.yaxis.get_major_formatter())
+    ax.minorticks_off()
+    lim = np.array([10, 60_000])
+    ax.fill_between(lim, lim / 2, lim * 2, color=GRID, lw=0, zorder=1)
+    ax.plot(lim, lim, color=INK2, lw=1.2, zorder=2)
+    ax.scatter(10 ** b["log_pred"], 10 ** b["log_views"], s=62, color=BLUE, edgecolor="white", lw=1.2, zorder=3)
+    ax.set_xlim(*lim), ax.set_ylim(*lim)
+    ax.text(14, 15, "acierto exacto", rotation=45, fontsize=8, color=INK2, va="bottom", rotation_mode="anchor")
+    ax.set_xlabel("Vistas predichas (escala logarítmica)", color=INK2, fontsize=10)
+    ax.set_ylabel("Vistas reales (escala logarítmica)", color=INK2, fontsize=10)
+    fig.text(0.01, 0.01, f"{len(b)} videos de las tandas 3 a 7, predichos solo con tandas anteriores. Banda: entre la mitad y el doble.",
+             fontsize=8, color=INK2)
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.savefig(out / "fase7_validacion.png")
+    plt.close(fig)
+
+
 def build(out: Path = IMG) -> list[str]:
     plt.rcParams["font.family"] = ["Segoe UI", "DejaVu Sans"]
     _, p = load()
     retention(p, out)
     networks(p, out)
-    return ["fase6_retencion.png", "fase6_redes.png"]
+    backtest(out)
+    return ["fase6_retencion.png", "fase6_redes.png", "fase7_validacion.png"]
 
 
 if __name__ == "__main__":

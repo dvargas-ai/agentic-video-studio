@@ -25,7 +25,7 @@ El director humano soy yo, Damián Vargas: propongo las ideas, reviso cada episo
 | Coste pagado por video | **~$0,53** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
 | Mismo trabajo pagando la API | **~$13 por video**: unas 25 veces más |
 | Supervisión humana | ~16 mensajes del director por video |
-| Calidad de datos | 4 731 lecturas de métricas con procedencia · 50 tests · validación en CI |
+| Calidad de datos | 4 731 lecturas de métricas con procedencia · 55 tests · validación en CI |
 
 ## Cómo funciona
 
@@ -105,6 +105,7 @@ python -m hitl_analytics validate              # reglas de calidad
 python -m hitl_analytics build-db              # → data/hitl.sqlite
 python -m hitl_analytics transform             # → data/marts/ (modelo estrella para Power BI)
 python -m hitl_analytics stats                 # → data/analysis/ (contrastes; pide .[analysis])
+python -m hitl_analytics predict               # → data/analysis/ (modelo y pronóstico; pide .[analysis])
 python -m hitl_analytics report                # top 10 videos
 pytest -q
 ```
@@ -124,8 +125,9 @@ Cuatro páginas en Power BI, guardadas como código (TMDL y PBIR) y conectadas a
 - En YouTube, lo que más va con las vistas es **la gente que se queda a mirar** (Spearman 0,82, IC 95 % 0,60 a 0,92).
 - «Si te pasa…/Cuando…» y los temas de familia tienen muchas más vistas **en YouTube**. En Instagram y TikTok no se detecta diferencia.
 - No se detecta relación entre gastar más y tener más vistas.
+- Un [modelo experimental](docs/prediccion.md) que solo usa lo que se sabe antes de publicar falla de media en un factor de 2,4, frente a 3,2 de la mediana. La mejora aún puede ser casualidad.
 
-Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escritas de antemano** para las dos tandas siguientes. Método, controles y límites en el [análisis](docs/analisis.md).
+Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escritas de antemano** y un pronóstico congelado para las dos tandas siguientes. Método, controles y límites en el [análisis](docs/analisis.md).
 
 ## Hoja de ruta
 
@@ -137,7 +139,7 @@ Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escri
 | 4. Limpieza y transformación | [Modelo estrella](docs/modelo_estrella.md) (3 dimensiones, 8 hechos) y tabla analítica por video | pandas | ✅ |
 | 5. Dashboard | [Informe como código](docs/dashboard.md): audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX, TMDL | ✅ |
 | 6. Análisis de rendimiento | [Contrastes](docs/analisis.md) de retención, formato, tema, plataforma y coste | NumPy, permutación, bootstrap | ✅ primer corte · 🟡 predicciones por evaluar |
-| 7. Predicción experimental | Vistas a 7 días desde las primeras horas y los atributos del video | scikit-learn | ⏳ |
+| 7. Predicción experimental | [Vistas en YouTube](docs/prediccion.md) desde los atributos del video, con validación temporal y pronóstico congelado | scikit-learn | ✅ primer modelo · 🟡 pronóstico por evaluar |
 | 8. Portafolio | Caso de estudio, documentación, CI | GitHub | 🟡 |
 | — Producción | Exclusión automática de la GPU, telemetría de energía con `nvidia-smi` | PowerShell, Windows API | ⏳ diseñado |
 
@@ -147,12 +149,12 @@ Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escri
 production/      personajes (director, acciones, caras, agarres), pipeline (ASR, lip-sync, render, montaje), episodio de ejemplo
 quality/         auditorías automáticas
 gpu/             protocolo de GPU compartida y progreso de render
-src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform, stats, figures
-data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI) · analysis/ (contrastes)
+src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform, stats, predict, figures
+data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI) · analysis/ (contrastes y modelo)
 sql/             schema.sql + consultas
 dashboard/       proyecto de Power BI (modelo TMDL + informe PBIR) y su generador
 tests/           pruebas con textos reales de los paneles
-docs/            orquestación, decisiones, costes, análisis, metodología, diccionario, ética y licencias
+docs/            orquestación, decisiones, costes, análisis, predicción, metodología, diccionario, ética y licencias
 legacy/          script de recuperación original (2026-12-08)
 ```
 

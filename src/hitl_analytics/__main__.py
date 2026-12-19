@@ -8,6 +8,7 @@
   build-db            crea data/hitl.sqlite con el esquema y las vistas
   transform           fase 4: modelo estrella y tabla analítica → data/marts/ (necesita build-db)
   stats               fase 6: contrastes estadísticos → data/analysis/ (necesita transform)
+  predict             fase 7: modelos, validación y pronóstico → data/analysis/ (necesita scikit-learn)
   report              resumen rápido desde SQLite
 """
 from __future__ import annotations
@@ -65,6 +66,11 @@ def main(argv: list[str]) -> int:
     if cmd == "stats":
         from .stats import build as build_stats
         for t, n in build_stats().items():
+            print(f"{t:24s} {n:6d}")
+        return 0
+    if cmd == "predict":
+        from .predict import build as build_predict
+        for t, n in build_predict().items():
             print(f"{t:24s} {n:6d}")
         return 0
     if cmd == "report":
