@@ -38,11 +38,11 @@
                       "Entity": "dim_video"
                     }
                   },
-                  "Property": "title"
+                  "Property": "display_title"
                 }
               },
-              "queryRef": "dim_video.title",
-              "nativeQueryRef": "title",
+              "queryRef": "dim_video.display_title",
+              "nativeQueryRef": "display_title",
               "displayName": "Título"
             },
             {
@@ -74,6 +74,21 @@
               "queryRef": "dim_video.tanda_nombre",
               "nativeQueryRef": "tanda_nombre",
               "displayName": "Tanda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "estado"
+                }
+              },
+              "queryRef": "dim_video.estado",
+              "nativeQueryRef": "estado",
+              "displayName": "Estado"
             },
             {
               "field": {

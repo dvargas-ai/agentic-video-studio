@@ -37,13 +37,49 @@ DATES = {"date": "date", "first_published_at": "datetime", "published_at": "date
 INTEGERS = {"tanda", "publish_hour", "publish_weekday", "script_chars", "sabias_que"}
 
 # Columnas legibles que se añaden en Power Query: (nombre, tipo, expresión M).
-_LEGIBLE = 'if [{0}] = null then "sin clasificar" else Text.Replace([{0}], "_", " ")'
+# Los datos guardan claves sin tildes; aquí se traducen a lo que se lee en pantalla.
+FORMATOS = {
+    "si_situacion": "Si te pasa…",
+    "cuando_situacion": "Cuando…",
+    "sabias_que": "¿Sabías que…?",
+    "falso_consejo": "Falso consejo",
+    "invento": "Invento",
+    "micro_sketch": "Microescena",
+    "comedia_absurda": "Comedia absurda",
+    "historia_real": "Historia real",
+    "terror": "Terror",
+}
+TEMAS = {
+    "familia": "Familia",
+    "amigos": "Amigos",
+    "relaciones": "Relaciones",
+    "verguenza": "Vergüenza",
+    "cotidiano": "Vida cotidiana",
+    "objeto": "Objetos",
+    "invento": "Inventos",
+    "dato": "Nombres y signos",
+}
+ESTADOS = {
+    "publicado": "Publicado",
+    "programado": "Programado",
+    "exportado_sin_publicacion_encontrada": "Sin publicar",
+    "animatic_sin_master": "Sin terminar",
+}
+
+
+def _legible(col: str, names: dict[str, str]) -> str:
+    """Expresión M que traduce una clave; una clave sin traducir se muestra tal cual, no se esconde."""
+    pairs = ", ".join(f'#"{k}" = "{v}"' for k, v in names.items())
+    return f'if [{col}] = null then "Sin clasificar" else Record.FieldOrDefault([{pairs}], [{col}], [{col}])'
+
+
 EXTRA = {
     "dim_video": [
-        ("formato", "string", _LEGIBLE.format("format")),
-        ("tema", "string", _LEGIBLE.format("theme")),
+        ("formato", "string", _legible("format", FORMATOS)),
+        ("tema", "string", _legible("theme", TEMAS)),
         ("tanda_nombre", "string", 'if [tanda] = null then "Previos" else "T" & Number.ToText([tanda])'),
-        ("video", "string", '[episode_number] & " · " & [title]'),
+        ("estado", "string", _legible("status", ESTADOS)),
+        ("video", "string", '[episode_number] & " · " & [display_title]'),
         ("tramo_orden", "int64", 'if [duration_seconds] = null then 5 else if [duration_seconds] < 20 then 1 '
                                  'else if [duration_seconds] < 30 then 2 else if [duration_seconds] < 45 then 3 else 4'),
     ],
@@ -60,6 +96,16 @@ EXTRA = {
         ("destino", "string", 'if [video_id] = null then "Gasto general" else "Un video concreto"'),
     ],
 }
+
+
+def _con_muestra(col: str) -> str:
+    """DAX: «Familia (9)», con los videos de 7 días o más que hay detrás de la barra."""
+    n = f"CALCULATE ( COUNTROWS ( dim_video ), ALLEXCEPT ( dim_video, dim_video[{col}] ), dim_video[is_mature_7d] = TRUE () )"
+    return f'dim_video[{col}] & " (" & COALESCE ( {n}, 0 ) & ")"'
+
+
+# Columnas calculadas en DAX (necesitan mirar otras filas): nombre -> expresión.
+CALCULATED = {"dim_video": {"formato_n": _con_muestra("formato"), "tema_n": _con_muestra("tema")}}
 SORT_BY = {("dim_video", "duration_bucket"): "tramo_orden", ("dim_date", "weekday_name"): "weekday"}
 
 RELATIONSHIPS = (
@@ -151,6 +197,8 @@ def table_tmdl(name: str) -> str:
         if (name, col) in SORT_BY:
             out.append(f"\t\tsortByColumn: {SORT_BY[name, col]}")
         out.append("")
+    for col, expr in CALCULATED.get(name, {}).items():
+        out += [f"\tcolumn {col} = {expr}", "\t\tdataType: string", "\t\tsummarizeBy: none", ""]
     types = ", ".join(f'{{"{c}", {M_TYPES[t]}}}' for c, t in cols)
     steps, prev = [f'Datos = LeerTabla("{name}", {{{types}}})'], "Datos"
     for i, (c, t, expr) in enumerate(extra, 1):
@@ -347,11 +395,11 @@ def pages(cut: str) -> list[tuple[str, str, list]]:
         ]),
         ("contenido", "Contenido", [
             header("Qué contenido funciona", "Vistas: solo videos con 7 días o más. Con pocos videos por grupo son pistas, "
-                   "no conclusiones: mira la columna «Videos»."), net,
-            chart("por_formato", "clusteredBarChart", (24, 84, 404, 300), "dim_video.formato", median,
-                  "Mediana de vistas por video, según formato", sort=(median, desc)),
-            chart("por_tema", "clusteredBarChart", (440, 84, 404, 300), "dim_video.tema", median,
-                  "Mediana de vistas por video, según tema", sort=(median, desc)),
+                   "no conclusiones: el número entre paréntesis dice cuántos hay."), net,
+            chart("por_formato", "clusteredBarChart", (24, 84, 404, 300), "dim_video.formato_n", median,
+                  "Mediana de vistas por video, según formato (n.º de videos)", sort=(median, desc)),
+            chart("por_tema", "clusteredBarChart", (440, 84, 404, 300), "dim_video.tema_n", median,
+                  "Mediana de vistas por video, según tema (n.º de videos)", sort=(median, desc)),
             table("muestra", (856, 84, 400, 300), [
                 ("dim_video.formato", "Formato"), ("[Videos maduros]", "Videos"), (median, "Mediana")],
                 "Cuántos videos hay detrás de cada formato", ("[Videos maduros]", desc)),
@@ -383,14 +431,14 @@ def pages(cut: str) -> list[tuple[str, str, list]]:
                   "Supervisión humana: mensajes del director por video", sort=("dim_video.tanda_nombre", "Ascending")),
         ]),
         ("detalle", "Detalle por video", [
-            header("Detalle por video", "Una fila por video. Coste vacío = desconocido, no cero.", 560),
+            header("Detalle por video", "Vacío = aún sin dato, no cero. Algunos títulos van en versión neutra.", 560),
             slicer("filtro_universo", (596, 12, 156, 62), "dim_video.universe", "Universo"),
             slicer("filtro_tanda", (764, 12, 156, 62), "dim_video.tanda_nombre", "Tanda"),
             slicer("filtro_formato", (932, 12, 156, 62), "dim_video.formato", "Formato"),
             slicer("filtro_red", (1100, 12, 156, 62), "dim_platform.red", "Red"),
             table("detalle", (24, 84, 1232, 616), [
-                ("dim_video.episode_number", "Episodio"), ("dim_video.title", "Título"), ("dim_video.formato", "Formato"),
-                ("dim_video.tanda_nombre", "Tanda"), ("dim_video.first_published_at", "Publicado"), ("[Vistas]", "Vistas"),
+                ("dim_video.episode_number", "Episodio"), ("dim_video.display_title", "Título"), ("dim_video.formato", "Formato"),
+                ("dim_video.tanda_nombre", "Tanda"), ("dim_video.estado", "Estado"), ("dim_video.first_published_at", "Publicado"), ("[Vistas]", "Vistas"),
                 ("[Interacción]", "Interacción"), ("[Seguidores ganados]", "Seguidores"),
                 ("[YouTube: se quedó a mirar %]", "YT se queda %"), ("[TikTok: vio el video completo %]", "TT completo %"),
                 ("[Coste medio por video]", "Coste (media)"), ("[Mensajes del director]", "Mensajes"),

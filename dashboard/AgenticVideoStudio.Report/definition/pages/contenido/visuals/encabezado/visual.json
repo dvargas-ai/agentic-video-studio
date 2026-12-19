@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Vistas: solo videos con 7 días o más. Con pocos videos por grupo son pistas, no conclusiones: mira la columna «Videos».",
+                    "value": "Vistas: solo videos con 7 días o más. Con pocos videos por grupo son pistas, no conclusiones: el número entre paréntesis dice cuántos hay.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#666666"

@@ -56,6 +56,7 @@ class Ingestor:
         self.date = date
         self.dir = raw_root / date
         self.pubs = tables.read("publications")
+        self.videos = tables.read("videos")
         self.snaps = tables.read("performance_snapshots")
         self.acc = tables.read("account_snapshots")
         self.index = {(p["platform"], p["platform_post_id"]): p for p in self.pubs}
@@ -259,7 +260,12 @@ class Ingestor:
         self.youtube()
         self.tiktok()
         self.instagram()
+        live = {p["video_id"] for p in self.pubs}
+        for v in self.videos:                       # un video programado pasa a publicado con su primera publicación
+            if v["status"] == "programado" and v["video_id"] in live:
+                v["status"] = "publicado"
         if write and not self.report.unmatched:
+            tables.write("videos", self.videos)
             tables.write("publications", self.pubs)
             tables.write("performance_snapshots", self.snaps)
             tables.write("account_snapshots", self.acc)

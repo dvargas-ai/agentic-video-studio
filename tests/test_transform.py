@@ -63,3 +63,11 @@ def test_resumen_por_video_cuadra(marts):
     assert fs["paid_total"].sum() == pytest.approx(va["paid_total"].sum())
     assert (dv["cost_covered"] == va["cost_covered"].reindex(dv.index)).all()
     assert (dv["is_mature_7d"] == va["is_mature_7d"].reindex(dv.index)).all()
+
+
+def test_programado_no_tiene_vistas(marts):
+    """Un video programado existe en el catálogo, pero sus vistas están vacías: no son cero."""
+    va = marts["video_analytics"]
+    prog = va[va["status"] == "programado"]
+    assert prog["views_total"].isna().all() and prog["first_published_at"].isna().all()
+    assert not prog["is_mature_7d"].any()

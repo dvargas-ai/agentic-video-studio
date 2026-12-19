@@ -22,7 +22,7 @@ def test_window_assignment():
     assert w == "7d" and target == "2026-12-21T17:00:00-05:00"
 
 
-@pytest.mark.parametrize("date", ["2026-12-17"])
+@pytest.mark.parametrize("date", ["2026-12-17", "2026-12-19"])
 def test_ingest_is_idempotent(date):
     report = Ingestor(date).run(write=False)
     assert report.unmatched == []

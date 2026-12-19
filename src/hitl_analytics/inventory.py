@@ -118,7 +118,7 @@ def update(inventory_json: Path, root: Path = II_ROOT) -> dict:
         if ep.video_id not in have_v:
             videos.append(dict(video_id=ep.video_id, channel=CHANNEL, title=item["title"], format=ep.hook_format,
                                universe="Universo 2", episode_number=item["ep"], duration_seconds=item["dur"],
-                               status="publicado", source_type="archivo_local",
+                               status=item.get("status", "publicado"), source_type="archivo_local",
                                source_ref=item["file"].replace("\\", "/") + f" · Tanda {ep.tanda}.",
                                master_width=item["w"], master_height=item["h"], master_fps=item["fps"],
                                master_frames=item["frames"], **CORTO))
@@ -145,4 +145,7 @@ def update(inventory_json: Path, root: Path = II_ROOT) -> dict:
 
 
 def default_inventory(date: str) -> Path:
-    return RAW / date / "inventario_local_ep017_ep045.json"
+    found = sorted((RAW / date).glob("inventario_local_*.json"))
+    if len(found) != 1:
+        raise FileNotFoundError(f"se esperaba un inventario_local_*.json en data/raw/{date}/ y hay {len(found)}")
+    return found[0]

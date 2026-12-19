@@ -4,7 +4,7 @@
 
 | Servicio | Agente | Plan | Pagado | Periodo |
 |---|---|---|---|---|
-| Claude | Claude Code (Opus 5.5, esfuerzo medio) | Pro | $20 | 1–31 dic 2026 |
+| Claude | Claude Code (Opus 5.5, esfuerzo medio; Sonnet 5.5, esfuerzo extra, en las tandas 8 y 9) | Pro | $20 | 1–31 dic 2026 |
 | ChatGPT | Codex (GPT-6.2 Sol, esfuerzo medio) | Plus | $20 | 10 dic 2026 (tras una prórroga); se toma desde el 1 dic |
 | ElevenLabs | voces | oferta de $1 (28-nov) + Creator a $11 (7-dic; precio normal $22) | $12 | 28-nov → 6-dic y 7-dic → 6-ene |
 | Gemini | voces de EP007, EP008, EP010 y EP011 | gratis | $0 | — |
@@ -33,10 +33,22 @@ Los gastos generales (sesiones sin episodio, consultas a episodios ya publicados
 - Las sesiones que no son de producción tienen su actividad fija en `data/catalog/agent_sessions.csv`.
 - **Voces:** cada pago a ElevenLabs se reparte por los caracteres del guion entre los episodios cuya voz se generó en su periodo (`data/catalog/voices.csv`).
 
+## Opus 5.5 frente a Sonnet 5.5
+
+Las tandas 8 y 9 (14 videos, U2_EP046–EP059) las hizo Sonnet 5.5 en esfuerzo extra (`xhigh`), con un arranque corto en Opus. Los registros locales lo confirman: 715 de las 727 respuestas asignadas a esos videos son de Sonnet.
+
+| | Tanda 7 (Opus 5.5, medio) | Tandas 8 y 9 (Sonnet 5.5, extra) |
+|---|---|---|
+| Equivalente API por video | $10,86 | $4,23 |
+| Tokens de salida por video | ~66 000 | ~55 000 |
+| Mensajes del director por video | 19 | 6 |
+
+Cuesta un 61 % menos, pero **la mayor parte es la tarifa**: Sonnet 5.5 vale la mitad por token. Con los precios de Opus, el mismo trabajo habría costado unos $8,40 por video. No es un experimento controlado: cambiaron también los guiones, las herramientas ya hechas y el número de revisiones. Todavía no se sabe si funcionan igual de bien con el público.
+
 ## Limitaciones
 
 - **Provisional:** el periodo de Claude termina el 31 de diciembre. Hasta entonces, el reparto cambia con cada corte.
 - **Parte de Codex que no se ve:** el trabajo de guion que se hizo en el chat de ChatGPT no deja registro local. Codex aparece con poco peso en Ingeniería Innecesaria porque en diciembre su uso principal fue otro proyecto.
 - **Tomas repetidas de voz:** ElevenLabs cobra cada generación y aquí solo se cuenta el guion final, así que el reparto entre episodios es aproximado (el total pagado sí es exacto).
-- **Fechas de ElevenLabs:** el pago de $1 fue con el primer video (28-nov, día aproximado) y cubre las voces hasta el 6-dic; el Creator de $11 se pagó el 7-dic. Cada pago se reparte solo entre las voces de su periodo, fechadas por el archivo de audio de cada episodio. Los videos del Universo 1 también usaron el plan de $1, pero no tienen guion contado, así que ese dólar recae entero en U2_EP001–EP006. El 7-dic por la mañana, sin créditos, tres episodios salieron con Gemini (gratis).
+- **Fechas de ElevenLabs:** el pago de $1 fue con el primer video (28-nov, día aproximado) y cubre las voces hasta el 6-dic; el Creator de $11 se pagó el 7-dic. Cada pago se reparte solo entre las voces de su periodo, fechadas por el archivo de audio de cada episodio. Los videos del Universo 1 también usaron el plan de $1, pero no tienen guion contado, así que ese dólar recae entero en U2_EP001–EP006. Cuatro episodios del 7-dic llevan voz de Gemini (gratis).
 - **La heurística del último episodio mencionado** se equivoca cuando una sesión trabaja varios episodios a la vez (tandas). Por tanda es más fiable que por video.

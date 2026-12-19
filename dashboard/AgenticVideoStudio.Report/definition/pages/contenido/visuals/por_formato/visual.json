@@ -23,11 +23,11 @@
                       "Entity": "dim_video"
                     }
                   },
-                  "Property": "formato"
+                  "Property": "formato_n"
                 }
               },
-              "queryRef": "dim_video.formato",
-              "nativeQueryRef": "formato",
+              "queryRef": "dim_video.formato_n",
+              "nativeQueryRef": "formato_n",
               "active": true
             }
           ]
@@ -189,7 +189,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mediana de vistas por video, según formato'"
+                  "Value": "'Mediana de vistas por video, según formato (n.º de videos)'"
                 }
               }
             },
@@ -227,7 +227,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mediana de vistas por video, según formato'"
+                  "Value": "'Mediana de vistas por video, según formato (n.º de videos)'"
                 }
               }
             }

@@ -38,7 +38,8 @@ def load_prices() -> dict[str, float]:
 
 
 def claude_cost(model: str, u: dict, p: dict) -> float:
-    key = {"claude-opus-5-5": "claude_opus_5_5", "claude-fable-5-2": "claude_fable_5_2"}.get(model)
+    key = {"claude-opus-5-5": "claude_opus_5_5", "claude-fable-5-2": "claude_fable_5_2",
+           "claude-sonnet-5-5": "claude_sonnet_5_5"}.get(model)
     if not key:
         return 0.0
     cc = u.get("cache_creation") or {}

@@ -1,0 +1,290 @@
+[
+ {
+  "ep": "U2_EP046",
+  "title": "El retrato de tu tía",
+  "file": "Universo 2\\Episodios\\U2_EP046\\Video\\U2_EP046 - El retrato de tu tía.mp4",
+  "mtime": 1797656817.4323814,
+  "yt": [
+   "GxBvE6mFyek"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 21.53,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 646,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP047",
+  "title": "Limpia, que viene visita",
+  "file": "Universo 2\\Episodios\\U2_EP047\\Video\\U2_EP047 - Limpia, que viene visita.mp4",
+  "mtime": 1797657905.6160657,
+  "yt": [
+   "z_U8x4FhZxM"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 22.3,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 669,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP048",
+  "title": "Bueno, ya nos vamos",
+  "file": "Universo 2\\Episodios\\U2_EP048\\Video\\U2_EP048 - Bueno, ya nos vamos.mp4",
+  "mtime": 1797649929.759257,
+  "yt": [
+   "xkMHLFySvr4"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 25.33,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 760,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP049",
+  "title": "Le dije «te amo» a mi jefe",
+  "file": "Universo 2\\Episodios\\U2_EP049\\Video\\U2_EP049 - Le dije «te amo» a mi jefe.mp4",
+  "mtime": 1797659425.443782,
+  "yt": [
+   "DnD7tkaGFkk"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 26.3,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 789,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP050",
+  "title": "La mesa de los niños",
+  "file": "Universo 2\\Episodios\\U2_EP050\\Video\\U2_EP050 - La mesa de los niños.mp4",
+  "mtime": 1797655375.4332793,
+  "yt": [
+   "Oeeq9f2I1FM"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 19.77,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 593,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP051",
+  "title": "Mañana te pago",
+  "file": "Universo 2\\Episodios\\U2_EP051\\Video\\U2_EP051 - Mañana te pago.mp4",
+  "mtime": 1797659662.01512,
+  "yt": [
+   "43JDha0VCqg"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 23.77,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 713,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP052",
+  "title": "Las doce uvas",
+  "file": "Universo 2\\Episodios\\U2_EP052\\Video\\U2_EP052 - Las doce uvas.mp4",
+  "mtime": 1797666051.7450268,
+  "yt": [],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 24.23,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 727,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP053",
+  "title": "Este año sí",
+  "file": "Universo 2\\Episodios\\U2_EP053\\Video\\U2_EP053 - Este año sí.mp4",
+  "mtime": 1797668576.9679847,
+  "yt": [],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log",
+   "render_parche.log"
+  ],
+  "dur": 27.8,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 834,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP054",
+  "title": "Si te llamas María",
+  "file": "Universo 2\\Episodios\\U2_EP054\\Video\\U2_EP054 - Si te llamas María.mp4",
+  "mtime": 1797650189.7030694,
+  "yt": [
+   "PzKzqilaZ3o"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 18.53,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 556,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP055",
+  "title": "Estoy viendo",
+  "file": "Universo 2\\Episodios\\U2_EP055\\Video\\U2_EP055 - Estoy viendo.mp4",
+  "mtime": 1797668653.163853,
+  "yt": [],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 25.03,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 751,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP056",
+  "title": "No le entendiste",
+  "file": "Universo 2\\Episodios\\U2_EP056\\Video\\U2_EP056 - No le entendiste.mp4",
+  "mtime": 1797661859.197815,
+  "yt": [
+   "yK1KddN84Sk"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 24.97,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 749,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP057",
+  "title": "El hermano mayor",
+  "file": "Universo 2\\Episodios\\U2_EP057\\Video\\U2_EP057 - El hermano mayor.mp4",
+  "mtime": 1797662670.9728487,
+  "yt": [
+   "rmUujJhnlSU"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 19.57,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 587,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP058",
+  "title": "Lo que se oye al lado",
+  "file": "Universo 2\\Episodios\\U2_EP058\\Video\\U2_EP058 - Lo que se oye al lado.mp4",
+  "mtime": 1797650528.993726,
+  "yt": [
+   "eJLB79TJrwc"
+  ],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log"
+  ],
+  "dur": 33.0,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 990,
+  "status": "programado"
+ },
+ {
+  "ep": "U2_EP059",
+  "title": "Después de los 30",
+  "file": "Universo 2\\Episodios\\U2_EP059\\Video\\U2_EP059 - Después de los 30.mp4",
+  "mtime": 1797669276.8618395,
+  "yt": [],
+  "logs": [
+   "construir.log",
+   "fotos.log",
+   "montaje_final.log",
+   "render_final.log",
+   "render_parche.log"
+  ],
+  "dur": 31.5,
+  "w": 720,
+  "h": 1280,
+  "fps": 30.0,
+  "frames": 945,
+  "status": "programado"
+ }
+]

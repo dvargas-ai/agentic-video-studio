@@ -47,3 +47,5 @@ date_key,date,year,month,day,iso_week,weekday,weekday_name,is_weekend
 20261215,2026-12-15,2026,12,15,51,1,martes,False
 20261216,2026-12-16,2026,12,16,51,2,miércoles,False
 20261217,2026-12-17,2026,12,17,51,3,jueves,False
+20261218,2026-12-18,2026,12,18,51,4,viernes,False
+20261219,2026-12-19,2026,12,19,51,5,sábado,True

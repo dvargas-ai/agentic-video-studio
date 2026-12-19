@@ -2,7 +2,7 @@
 
 **Sistema multiagente de producción audiovisual con supervisión humana: de una idea a un video 3D publicado en tres redes, medido de punta a punta.**
 
-> *English abstract.* A human-in-the-loop, multi-agent production system for short-form 3D animated videos. Two AI coding agents split the work: **Codex** (GPT-6.2 Sol) develops the script and **Claude Code** (Opus 5.5) builds every scene in Blender **as Python code**. That code covers characters driven by a command-level director, a 360-entry action catalogue, rule-based Spanish lip-sync, automated QA audits, rendering and editing. A human director approves every episode at fixed checkpoints. The repo also ships a data pipeline: audience metrics from TikTok, YouTube Shorts and Instagram, production logs, and per-video cost computed from the agents' real token usage. Every number in it is traceable to its source. Results: 54 videos and ~700K views in under three weeks, at ~$0.70 of paid cost per video.
+> *English abstract.* A human-in-the-loop, multi-agent production system for short-form 3D animated videos. Two AI coding agents split the work: **Codex** (GPT-6.2 Sol) develops the script and **Claude Code** (Opus 5.5; Sonnet 5.5 for the last two batches) builds every scene in Blender **as Python code**. That code covers characters driven by a command-level director, a 360-entry action catalogue, rule-based Spanish lip-sync, automated QA audits, rendering and editing. A human director approves every episode at fixed checkpoints. The repo also ships a data pipeline: audience metrics from TikTok, YouTube Shorts and Instagram, production logs, and per-video cost computed from the agents' real token usage. Every number in it is traceable to its source. Results: 68 videos (53 published so far) and ~708K views in three weeks, at ~$0.53 of paid cost per video.
 
 <p align="center">
   <img src="production/example_episode/laminas/P01_00.70.jpg" width="190" alt="Lámina P01">
@@ -14,18 +14,18 @@
 
 El director humano soy yo, Damián Vargas: propongo las ideas, reviso cada episodio y decido qué se publica. Los agentes escriben el guion y el código.
 
-## Resultados (28-nov → 17-dic-2026)
+## Resultados (28-nov → 19-dic-2026)
 
 | | |
 |---|---|
-| Videos producidos | **54** (36,5 min de contenido), 45 de ellos con el sistema de personajes |
-| Publicaciones | **156** en TikTok, YouTube Shorts e Instagram |
-| Vistas | **~704 000** acumuladas · 410 suscriptores en YouTube en 28 días |
-| Render | 45 h de GPU registradas, 48 888 fotogramas · de ~105 min por video con Cycles a una media de 11–69 min por tanda con EEVEE |
-| Coste pagado por video | **~$0,70** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
-| Mismo trabajo pagando la API | **~$16 por video**: unas 22 veces más |
-| Supervisión humana | ~20 mensajes del director por video |
-| Calidad de datos | 2 808 lecturas de métricas con procedencia · 36 tests · validación en CI |
+| Videos producidos | **68** (42,2 min de contenido): 53 publicados, 13 programados y 2 sin publicar |
+| Publicaciones | **159** en TikTok, YouTube Shorts e Instagram |
+| Vistas | **~708 000** acumuladas · 410 suscriptores en YouTube en 28 días |
+| Render | 51 h de GPU registradas, 59 305 fotogramas · de ~105 min por video con Cycles a una media de 11–69 min por tanda con EEVEE |
+| Coste pagado por video | **~$0,53** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
+| Mismo trabajo pagando la API | **~$13 por video**: unas 25 veces más |
+| Supervisión humana | ~16 mensajes del director por video |
+| Calidad de datos | 4 731 lecturas de métricas con procedencia · 43 tests · validación en CI |
 
 ## Cómo funciona
 

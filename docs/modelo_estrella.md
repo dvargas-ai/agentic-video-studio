@@ -18,7 +18,7 @@
 
 | Tabla | Grano | Claves | Para qué |
 |---|---|---|---|
-| `dim_video` | un video | `video_id` | Atributos: universo, tanda, formato del gancho, tema, duración y su tramo, voz, fecha, hora y día de publicación, y las marcas `is_mature_7d` y `cost_covered` |
+| `dim_video` | un video | `video_id` | Atributos: universo, tanda, formato del gancho, tema, duración y su tramo, voz, fecha, hora y día de publicación, el título neutro `display_title` y las marcas `is_mature_7d` y `cost_covered` |
 | `dim_platform` | una red | `platform` | Familia (TikTok / YouTube / Instagram) y qué mide la retención en cada una |
 | `dim_date` | un día | `date_key` (AAAAMMDD) | Calendario con semana ISO, día de la semana y fin de semana |
 | `fact_publication` | una publicación en su última lectura | `publication_id` → `video_id`, `platform`, `publish_date_key` | Vistas, me gusta, comentarios, compartidos, guardados, seguidores, retención, tasas, `age_hours` y `is_mature_7d` |
@@ -49,6 +49,6 @@ Las medidas están en el modelo de Power BI: [`Medidas.tmdl`](../dashboard/Agent
 
 ## Limitaciones
 
-- Solo hay dos capturas completas de los paneles (8 y 17 de diciembre). Las ventanas fijas son pocas: 73 lecturas en total, la mayoría de YouTube a 1 h y 24 h.
+- Solo hay tres capturas completas de los paneles (8, 17 y 19 de diciembre). Las ventanas fijas son pocas: 78 lecturas en total, la mayoría de YouTube a 1 h y 24 h.
 - La curva horaria y la diaria solo existen para TikTok, en las publicaciones que se capturaron.
 - Los costes de diciembre son provisionales hasta que cierre cada periodo de facturación.

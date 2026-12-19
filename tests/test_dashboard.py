@@ -60,3 +60,11 @@ def test_sin_rutas_personales(project):
     for f in project.rglob("*"):
         if f.is_file():
             assert "Users" not in f.read_text(encoding="utf-8"), f
+
+
+def test_claves_traducidas_y_titulos_neutros():
+    """Toda clave de los datos tiene nombre legible, y ninguna grosería llega al título del dashboard."""
+    dv = generar.pd.read_csv(generar.MARTS / "dim_video.csv")
+    for col, names in (("format", generar.FORMATOS), ("theme", generar.TEMAS), ("status", generar.ESTADOS)):
+        assert set(dv[col].dropna()) <= set(names), col
+    assert not dv["display_title"].str.contains(r"\bput[oa]s?\b|cojones", case=False, regex=True).any()

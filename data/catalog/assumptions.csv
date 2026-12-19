@@ -11,6 +11,11 @@ claude_fable_5_2_cache_write_1h,16.00,USD/MTok,documento_publico,platform.claude
 claude_fable_5_2_cache_write_5m,10.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
 claude_fable_5_2_cache_read,0.20,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
 claude_fable_5_2_output,40.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-17),
+claude_sonnet_5_5_input,2.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-19),
+claude_sonnet_5_5_cache_write_1h,4.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-19),
+claude_sonnet_5_5_cache_write_5m,2.50,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-19),
+claude_sonnet_5_5_cache_read,0.10,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-19),
+claude_sonnet_5_5_output,10.00,USD/MTok,documento_publico,platform.claude.com/docs/en/about-claude/pricing (consultado 2026-12-19),
 gpt_6_2_sol_input,2.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),hasta 272 000 tokens de entrada por petición
 gpt_6_2_sol_cached_input,0.10,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),
 gpt_6_2_sol_output,10.00,USD/MTok,documento_publico,developers.openai.com/api/docs/pricing (Standard; consultado 2026-12-17),

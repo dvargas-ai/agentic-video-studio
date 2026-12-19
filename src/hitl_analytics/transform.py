@@ -66,6 +66,9 @@ def dim_video(con) -> pd.DataFrame:
         GROUP BY v.video_id ORDER BY v.video_id""")
     voices = pd.read_csv(DATA / "catalog" / "voices.csv", usecols=["episode_number", "voice_provider", "script_chars"])
     v = v.merge(voices, on="episode_number", how="left")
+    # Título para enseñar: neutro donde el original lleva groserías; `title` conserva siempre el original.
+    neutral = pd.read_csv(DATA / "catalog" / "display_titles.csv").set_index("video_id")["display_title"]
+    v.insert(3, "display_title", v["video_id"].map(neutral).fillna(v["title"]))
     first = _local(v["first_published_at"])
     v["first_published_at"] = first
     v["publish_date_key"] = _date_key(first)
