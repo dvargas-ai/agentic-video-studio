@@ -1,0 +1,52 @@
+table fact_window
+
+	column publication_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: publication_id
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column platform
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform
+
+	column target_window
+		dataType: string
+		summarizeBy: none
+		sourceColumn: target_window
+
+	column observed_at
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		summarizeBy: none
+		sourceColumn: observed_at
+
+	column source_metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source_metric
+
+	column views
+		dataType: double
+		summarizeBy: none
+		sourceColumn: views
+
+	column window_hours
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: window_hours
+
+	partition fact_window = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_window", {{"publication_id", type text}, {"video_id", type text}, {"platform", type text}, {"target_window", type text}, {"observed_at", type datetime}, {"source_metric", type text}, {"views", type number}, {"window_hours", Int64.Type}})
+				in
+					Datos

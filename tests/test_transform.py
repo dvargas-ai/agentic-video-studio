@@ -52,3 +52,14 @@ def test_curva_horaria_acumulada(marts):
     assert (h["hour_index"] >= 1).all()
     ultimo = h.sort_values("hour_index").groupby("publication_id").last()
     assert (ultimo["cumulative_views"] == h.groupby("publication_id")["views"].sum()).all()
+
+
+def test_resumen_por_video_cuadra(marts):
+    """El dashboard usa fact_video_summary y dim_video: deben decir lo mismo que video_analytics."""
+    va = marts["video_analytics"].set_index("video_id")
+    fs = marts["fact_video_summary"].set_index("video_id")
+    dv = marts["dim_video"].set_index("video_id")
+    assert fs.index.is_unique and set(fs.index) == set(dv.index)
+    assert fs["paid_total"].sum() == pytest.approx(va["paid_total"].sum())
+    assert (dv["cost_covered"] == va["cost_covered"].reindex(dv.index)).all()
+    assert (dv["is_mature_7d"] == va["is_mature_7d"].reindex(dv.index)).all()

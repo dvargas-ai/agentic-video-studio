@@ -1,0 +1,296 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "detalle",
+  "position": {
+    "x": 24,
+    "y": 84,
+    "z": 500,
+    "width": 1232,
+    "height": 616,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "episode_number"
+                }
+              },
+              "queryRef": "dim_video.episode_number",
+              "nativeQueryRef": "episode_number",
+              "displayName": "Episodio"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "title"
+                }
+              },
+              "queryRef": "dim_video.title",
+              "nativeQueryRef": "title",
+              "displayName": "Título"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "formato"
+                }
+              },
+              "queryRef": "dim_video.formato",
+              "nativeQueryRef": "formato",
+              "displayName": "Formato"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "tanda_nombre"
+                }
+              },
+              "queryRef": "dim_video.tanda_nombre",
+              "nativeQueryRef": "tanda_nombre",
+              "displayName": "Tanda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_video"
+                    }
+                  },
+                  "Property": "first_published_at"
+                }
+              },
+              "queryRef": "dim_video.first_published_at",
+              "nativeQueryRef": "first_published_at",
+              "displayName": "Publicado"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Vistas"
+                }
+              },
+              "queryRef": "Medidas.Vistas",
+              "nativeQueryRef": "Vistas",
+              "displayName": "Vistas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Interacción"
+                }
+              },
+              "queryRef": "Medidas.Interacción",
+              "nativeQueryRef": "Interacción",
+              "displayName": "Interacción"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Seguidores ganados"
+                }
+              },
+              "queryRef": "Medidas.Seguidores ganados",
+              "nativeQueryRef": "Seguidores ganados",
+              "displayName": "Seguidores"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "YouTube: se quedó a mirar %"
+                }
+              },
+              "queryRef": "Medidas.YouTube: se quedó a mirar %",
+              "nativeQueryRef": "YouTube: se quedó a mirar %",
+              "displayName": "YT se queda %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "TikTok: vio el video completo %"
+                }
+              },
+              "queryRef": "Medidas.TikTok: vio el video completo %",
+              "nativeQueryRef": "TikTok: vio el video completo %",
+              "displayName": "TT completo %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Coste medio por video"
+                }
+              },
+              "queryRef": "Medidas.Coste medio por video",
+              "nativeQueryRef": "Coste medio por video",
+              "displayName": "Coste (media)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Mensajes del director"
+                }
+              },
+              "queryRef": "Medidas.Mensajes del director",
+              "nativeQueryRef": "Mensajes del director",
+              "displayName": "Mensajes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Minutos de render final por video"
+                }
+              },
+              "queryRef": "Medidas.Minutos de render final por video",
+              "nativeQueryRef": "Minutos de render final por video",
+              "displayName": "Render (min, media)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Medidas"
+                  }
+                },
+                "Property": "Vistas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Todos los videos'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#191919'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Todos los videos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

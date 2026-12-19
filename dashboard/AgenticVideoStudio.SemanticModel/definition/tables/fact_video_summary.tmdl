@@ -1,0 +1,55 @@
+table fact_video_summary
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column paid_total
+		dataType: double
+		summarizeBy: none
+		sourceColumn: paid_total
+
+	column api_equivalent
+		dataType: double
+		summarizeBy: none
+		sourceColumn: api_equivalent
+
+	column electricity_est
+		dataType: double
+		summarizeBy: none
+		sourceColumn: electricity_est
+
+	column human_messages
+		dataType: double
+		summarizeBy: none
+		sourceColumn: human_messages
+
+	column logged_hours
+		dataType: double
+		summarizeBy: none
+		sourceColumn: logged_hours
+
+	column final_render_minutes
+		dataType: double
+		summarizeBy: none
+		sourceColumn: final_render_minutes
+
+	column final_s_per_frame_steady
+		dataType: double
+		summarizeBy: none
+		sourceColumn: final_s_per_frame_steady
+
+	column fix_runs
+		dataType: double
+		summarizeBy: none
+		sourceColumn: fix_runs
+
+	partition fact_video_summary = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_video_summary", {{"video_id", type text}, {"paid_total", type number}, {"api_equivalent", type number}, {"electricity_est", type number}, {"human_messages", type number}, {"logged_hours", type number}, {"final_render_minutes", type number}, {"final_s_per_frame_steady", type number}, {"fix_runs", type number}})
+				in
+					Datos

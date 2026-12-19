@@ -10,6 +10,7 @@ Lee data/hitl.sqlite (hay que correr `build-db` antes) y escribe CSV en data/mar
                 fact_cost             un importe por video, concepto y tipo de cifra
                 fact_production_run   una ejecución de Blender o de montaje
                 fact_agent_usage      uso diario de los agentes (solo contadores)
+                fact_video_summary    una fila por video: coste pagado con gastos generales y producción
   Analítica     video_analytics       una fila por video, todo junto, para análisis y modelos
 
 Reglas: no se inventan valores (NULL se queda NULL), las métricas que no significan lo mismo en
@@ -185,6 +186,18 @@ def fact_agent_usage(con) -> pd.DataFrame:
     return a.drop(columns=["usage_date"])
 
 
+def fact_video_summary(va: pd.DataFrame) -> pd.DataFrame:
+    """Una fila por video con las cifras que ya calculan las vistas SQL (coste con gastos generales, render final)."""
+    cols = ["video_id", "paid_total", "api_equivalent", "electricity_est", "human_messages", "logged_hours",
+            "final_render_minutes", "final_s_per_frame_steady", "fix_runs"]
+    return va[cols].sort_values("video_id").reset_index(drop=True)
+
+
+def add_video_flags(dv: pd.DataFrame, va: pd.DataFrame) -> pd.DataFrame:
+    """Lleva a dim_video las dos marcas que el dashboard necesita para no comparar lo incomparable."""
+    return dv.merge(va[["video_id", "is_mature_7d", "cost_covered"]], on="video_id", how="left")
+
+
 # ── tabla analítica ────────────────────────────────────────────────────────────────────────
 
 def video_analytics(dv: pd.DataFrame, fp: pd.DataFrame, fw: pd.DataFrame, con) -> pd.DataFrame:
@@ -230,8 +243,9 @@ def build(db: Path = DB_PATH, out_dir: Path = MARTS) -> dict[str, int]:
     dv = dim_video(con)
     fp = fact_publication(con)
     fw = fact_window(con)
+    va = video_analytics(dv, fp, fw, con)
     tables = {
-        "dim_video": dv,
+        "dim_video": add_video_flags(dv, va),
         "dim_platform": PLATFORMS,
         "fact_publication": fp,
         "fact_window": fw,
@@ -240,7 +254,8 @@ def build(db: Path = DB_PATH, out_dir: Path = MARTS) -> dict[str, int]:
         "fact_cost": fact_cost(con),
         "fact_production_run": fact_production_run(con),
         "fact_agent_usage": fact_agent_usage(con),
-        "video_analytics": video_analytics(dv, fp, fw, con),
+        "fact_video_summary": fact_video_summary(va),
+        "video_analytics": va,
     }
     keys = pd.concat([
         pd.to_datetime(tables["fact_agent_usage"]["date_key"].astype(str), format="%Y%m%d"),

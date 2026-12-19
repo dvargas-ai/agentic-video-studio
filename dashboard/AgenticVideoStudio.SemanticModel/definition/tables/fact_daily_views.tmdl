@@ -1,0 +1,37 @@
+table fact_daily_views
+
+	column publication_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: publication_id
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column platform
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform
+
+	column date_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column views
+		dataType: double
+		summarizeBy: none
+		sourceColumn: views
+
+	partition fact_daily_views = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_daily_views", {{"publication_id", type text}, {"video_id", type text}, {"platform", type text}, {"date_key", Int64.Type}, {"views", type number}})
+				in
+					Datos

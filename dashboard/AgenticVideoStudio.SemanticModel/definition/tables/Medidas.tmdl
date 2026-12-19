@@ -1,0 +1,129 @@
+table Medidas
+
+	/// Última lectura de cada publicación.
+	measure 'Vistas' = SUM ( fact_publication[views] )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	measure 'Vistas en YouTube' = CALCULATE ( [Vistas], KEEPFILTERS ( dim_platform[red] = "YouTube" ) )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Un video publicado en tres redes cuenta tres.
+	measure 'Publicaciones' = COUNTROWS ( fact_publication )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Videos con al menos una publicación.
+	measure 'Videos publicados' = DISTINCTCOUNT ( fact_publication[video_id] )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	measure 'Me gusta' = SUM ( fact_publication[likes] )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Seguidores que cada panel atribuye a la publicación.
+	measure 'Seguidores ganados' = SUM ( fact_publication[follows] )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// (me gusta + comentarios) / vistas: lo único que las tres redes miden igual.
+	measure 'Interacción' = DIVIDE ( SUM ( fact_publication[likes] ) + SUM ( fact_publication[comments] ), [Vistas] )
+		formatString: 0.0%
+		displayFolder: Audiencia
+
+	measure 'Mediana de vistas por publicación' = MEDIAN ( fact_publication[views] )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Videos cuyas publicaciones tienen todas 7 días o más.
+	measure 'Videos maduros' = CALCULATE ( DISTINCTCOUNT ( fact_publication[video_id] ), KEEPFILTERS ( dim_video[is_mature_7d] = TRUE () ) )
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Solo videos maduros: un video de dos días no compite con uno de veinte.
+	measure 'Mediana de vistas por video' =
+			MEDIANX (
+				FILTER (
+					VALUES ( dim_video[video_id] ),
+					CALCULATE ( SELECTEDVALUE ( dim_video[is_mature_7d] ) ) && NOT ISBLANK ( [Vistas] )
+				),
+				[Vistas]
+			)
+		formatString: #,0
+		displayFolder: Audiencia
+
+	/// Mediana. No es comparable con la retención de TikTok.
+	measure 'YouTube: se quedó a mirar %' = MEDIAN ( fact_publication[yt_stayed_pct] )
+		formatString: 0.0
+		displayFolder: Retención
+
+	/// Mediana. No es comparable con la retención de YouTube.
+	measure 'TikTok: vio el video completo %' = MEDIAN ( fact_publication[tt_full_watch_pct] )
+		formatString: 0.0
+		displayFolder: Retención
+
+	/// Suscripciones prorrateadas y pagos reales. Provisional hasta cerrar cada periodo.
+	measure 'Pagado' = CALCULATE ( SUM ( fact_cost[amount] ), fact_cost[amount_type] IN { "prorrateo_suscripcion", "pago_real" } )
+		formatString: "$"#,0.00
+		displayFolder: Coste
+
+	/// Lo que costarían los mismos tokens por API. Es una referencia: no se pagó.
+	measure 'Equivalente API' = CALCULATE ( SUM ( fact_cost[amount] ), fact_cost[amount_type] = "equivalente_api" )
+		formatString: "$"#,0
+		displayFolder: Coste
+
+	/// Estimación con supuestos, no medición.
+	measure 'Electricidad estimada' = CALCULATE ( SUM ( fact_cost[amount] ), fact_cost[amount_type] = "estimado_supuesto" )
+		formatString: "$"#,0.00
+		displayFolder: Coste
+
+	/// Incluye la parte de gastos generales. Excluye los videos sin registro de uso: su coste es desconocido, no cero.
+	measure 'Coste medio por video' = AVERAGE ( fact_video_summary[paid_total] )
+		formatString: "$"#,0.00
+		displayFolder: Coste
+
+	/// Solo videos maduros y con coste conocido. Vacío al filtrar por red: el coste no se reparte entre redes.
+	measure 'Pagado por 1.000 vistas' =
+			IF (
+				NOT ISCROSSFILTERED ( dim_platform ),
+				CALCULATE (
+					DIVIDE ( SUM ( fact_video_summary[paid_total] ), [Vistas] ) * 1000,
+					KEEPFILTERS ( dim_video[cost_covered] = TRUE () ),
+					KEEPFILTERS ( dim_video[is_mature_7d] = TRUE () )
+				)
+			)
+		formatString: "$"#,0.00
+		displayFolder: Coste
+
+	/// Mensajes de la persona que dirige, asignados a un video.
+	measure 'Mensajes del director' = SUM ( fact_video_summary[human_messages] )
+		formatString: #,0
+		displayFolder: Supervisión humana
+
+	measure 'Mensajes por video' = AVERAGE ( fact_video_summary[human_messages] )
+		formatString: 0.0
+		displayFolder: Supervisión humana
+
+	measure 'Horas de render final' = DIVIDE ( SUM ( fact_video_summary[final_render_minutes] ), 60 )
+		formatString: #,0.0
+		displayFolder: Producción
+
+	measure 'Minutos de render final por video' = AVERAGE ( fact_video_summary[final_render_minutes] )
+		formatString: 0.0
+		displayFolder: Producción
+
+	column vacia
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: vacia
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+					Tabla = #table(type table [vacia = text], {})
+				in
+					Tabla

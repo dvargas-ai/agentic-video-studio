@@ -1,0 +1,93 @@
+table fact_agent_usage
+
+	column agent_usage_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: agent_usage_id
+
+	column snapshot
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		summarizeBy: none
+		sourceColumn: snapshot
+
+	column agent
+		dataType: string
+		summarizeBy: none
+		sourceColumn: agent
+
+	column model
+		dataType: string
+		summarizeBy: none
+		sourceColumn: model
+
+	column scope
+		dataType: string
+		summarizeBy: none
+		sourceColumn: scope
+
+	column activity
+		dataType: string
+		summarizeBy: none
+		sourceColumn: activity
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column requests
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: requests
+
+	column input_tokens
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: input_tokens
+
+	column cache_write_tokens
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cache_write_tokens
+
+	column cache_read_tokens
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cache_read_tokens
+
+	column output_tokens
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: output_tokens
+
+	column human_messages
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: human_messages
+
+	column api_equivalent_usd
+		dataType: double
+		summarizeBy: none
+		sourceColumn: api_equivalent_usd
+
+	column date_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column processed_tokens
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: processed_tokens
+
+	partition fact_agent_usage = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_agent_usage", {{"agent_usage_id", Int64.Type}, {"snapshot", type date}, {"agent", type text}, {"model", type text}, {"scope", type text}, {"activity", type text}, {"video_id", type text}, {"requests", Int64.Type}, {"input_tokens", Int64.Type}, {"cache_write_tokens", Int64.Type}, {"cache_read_tokens", Int64.Type}, {"output_tokens", Int64.Type}, {"human_messages", Int64.Type}, {"api_equivalent_usd", type number}, {"date_key", Int64.Type}, {"processed_tokens", Int64.Type}})
+				in
+					Datos

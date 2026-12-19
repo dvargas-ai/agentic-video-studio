@@ -1,0 +1,40 @@
+table dim_platform
+
+	column platform
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform
+
+	column platform_family
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform_family
+
+	column platform_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform_name
+
+	column retention_metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: retention_metric
+
+	column retention_meaning
+		dataType: string
+		summarizeBy: none
+		sourceColumn: retention_meaning
+
+	column red
+		dataType: string
+		summarizeBy: none
+		sourceColumn: red
+
+	partition dim_platform = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("dim_platform", {{"platform", type text}, {"platform_family", type text}, {"platform_name", type text}, {"retention_metric", type text}, {"retention_meaning", type text}}),
+					Paso1 = Table.AddColumn(Datos, "red", each if [platform_family] = "tiktok" then "TikTok" else if [platform_family] = "youtube" then "YouTube" else "Instagram", type text)
+				in
+					Paso1

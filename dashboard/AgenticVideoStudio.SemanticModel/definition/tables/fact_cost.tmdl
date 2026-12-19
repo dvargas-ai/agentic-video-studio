@@ -1,0 +1,58 @@
+table fact_cost
+
+	column cost_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: cost_id
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column amount
+		dataType: double
+		summarizeBy: none
+		sourceColumn: amount
+
+	column currency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: currency
+
+	column amount_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: amount_type
+
+	column provisional
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: provisional
+
+	column proveedor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: proveedor
+
+	column destino
+		dataType: string
+		summarizeBy: none
+		sourceColumn: destino
+
+	partition fact_cost = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_cost", {{"cost_id", type text}, {"video_id", type text}, {"category", type text}, {"amount", type number}, {"currency", type text}, {"amount_type", type text}, {"provisional", type logical}}),
+					Paso1 = Table.AddColumn(Datos, "proveedor", each if Text.StartsWith([category], "agente_claude") then "Claude Code" else if Text.StartsWith([category], "agente_codex") then "Codex" else if [category] = "voz_elevenlabs" then "ElevenLabs" else if [category] = "voz_gemini" then "Gemini" else "Electricidad", type text),
+					Paso2 = Table.AddColumn(Paso1, "destino", each if [video_id] = null then "Gasto general" else "Un video concreto", type text)
+				in
+					Paso2

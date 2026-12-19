@@ -1,0 +1,59 @@
+relationship fact_publication_dim_video
+	fromColumn: fact_publication.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_window_dim_video
+	fromColumn: fact_window.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_hourly_views_dim_video
+	fromColumn: fact_hourly_views.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_daily_views_dim_video
+	fromColumn: fact_daily_views.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_cost_dim_video
+	fromColumn: fact_cost.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_production_run_dim_video
+	fromColumn: fact_production_run.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_agent_usage_dim_video
+	fromColumn: fact_agent_usage.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_video_summary_dim_video
+	fromColumn: fact_video_summary.video_id
+	toColumn: dim_video.video_id
+
+relationship fact_publication_dim_platform
+	fromColumn: fact_publication.platform
+	toColumn: dim_platform.platform
+
+relationship fact_window_dim_platform
+	fromColumn: fact_window.platform
+	toColumn: dim_platform.platform
+
+relationship fact_daily_views_dim_platform
+	fromColumn: fact_daily_views.platform
+	toColumn: dim_platform.platform
+
+relationship fact_publication_dim_date
+	fromColumn: fact_publication.publish_date_key
+	toColumn: dim_date.date_key
+
+relationship fact_daily_views_dim_date
+	fromColumn: fact_daily_views.date_key
+	toColumn: dim_date.date_key
+
+relationship fact_production_run_dim_date
+	fromColumn: fact_production_run.date_key
+	toColumn: dim_date.date_key
+
+relationship fact_agent_usage_dim_date
+	fromColumn: fact_agent_usage.date_key
+	toColumn: dim_date.date_key

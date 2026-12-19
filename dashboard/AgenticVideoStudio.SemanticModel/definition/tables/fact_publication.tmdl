@@ -1,0 +1,139 @@
+table fact_publication
+
+	column publication_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: publication_id
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column platform
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform
+
+	column published_at
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		summarizeBy: none
+		sourceColumn: published_at
+
+	column observed_at
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		summarizeBy: none
+		sourceColumn: observed_at
+
+	column age_hours
+		dataType: double
+		summarizeBy: none
+		sourceColumn: age_hours
+
+	column views
+		dataType: double
+		summarizeBy: none
+		sourceColumn: views
+
+	column likes
+		dataType: double
+		summarizeBy: none
+		sourceColumn: likes
+
+	column comments
+		dataType: double
+		summarizeBy: none
+		sourceColumn: comments
+
+	column shares
+		dataType: double
+		summarizeBy: none
+		sourceColumn: shares
+
+	column saves
+		dataType: double
+		summarizeBy: none
+		sourceColumn: saves
+
+	column follows
+		dataType: double
+		summarizeBy: none
+		sourceColumn: follows
+
+	column yt_stayed_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: yt_stayed_pct
+
+	column tt_full_watch_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: tt_full_watch_pct
+
+	column tt_avg_watch_s
+		dataType: double
+		summarizeBy: none
+		sourceColumn: tt_avg_watch_s
+
+	column platform_family
+		dataType: string
+		summarizeBy: none
+		sourceColumn: platform_family
+
+	column views_rounded
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: views_rounded
+
+	column publish_date_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: publish_date_key
+
+	column is_mature_7d
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_mature_7d
+
+	column like_comment_rate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: like_comment_rate
+
+	column share_rate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: share_rate
+
+	column save_rate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: save_rate
+
+	column follow_per_1k_views
+		dataType: double
+		summarizeBy: none
+		sourceColumn: follow_per_1k_views
+
+	column views_per_hour_alive
+		dataType: double
+		summarizeBy: none
+		sourceColumn: views_per_hour_alive
+
+	column retention_pct
+		dataType: double
+		summarizeBy: none
+		sourceColumn: retention_pct
+
+	partition fact_publication = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_publication", {{"publication_id", type text}, {"video_id", type text}, {"platform", type text}, {"published_at", type datetime}, {"observed_at", type datetime}, {"age_hours", type number}, {"views", type number}, {"likes", type number}, {"comments", type number}, {"shares", type number}, {"saves", type number}, {"follows", type number}, {"yt_stayed_pct", type number}, {"tt_full_watch_pct", type number}, {"tt_avg_watch_s", type number}, {"platform_family", type text}, {"views_rounded", type logical}, {"publish_date_key", Int64.Type}, {"is_mature_7d", type logical}, {"like_comment_rate", type number}, {"share_rate", type number}, {"save_rate", type number}, {"follow_per_1k_views", type number}, {"views_per_hour_alive", type number}, {"retention_pct", type number}})
+				in
+					Datos

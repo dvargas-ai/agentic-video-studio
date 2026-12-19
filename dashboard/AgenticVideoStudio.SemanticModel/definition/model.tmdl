@@ -1,0 +1,20 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-ES
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Medidas
+ref table dim_video
+ref table dim_platform
+ref table dim_date
+ref table fact_publication
+ref table fact_window
+ref table fact_hourly_views
+ref table fact_daily_views
+ref table fact_cost
+ref table fact_production_run
+ref table fact_agent_usage
+ref table fact_video_summary

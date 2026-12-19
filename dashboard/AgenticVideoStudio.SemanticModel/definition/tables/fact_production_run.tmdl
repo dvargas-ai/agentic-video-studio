@@ -1,0 +1,93 @@
+table fact_production_run
+
+	column run_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: run_id
+
+	column video_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: video_id
+
+	column stage
+		dataType: string
+		summarizeBy: none
+		sourceColumn: stage
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column engine
+		dataType: string
+		summarizeBy: none
+		sourceColumn: engine
+
+	column device
+		dataType: string
+		summarizeBy: none
+		sourceColumn: device
+
+	column res_x
+		dataType: double
+		summarizeBy: none
+		sourceColumn: res_x
+
+	column res_y
+		dataType: double
+		summarizeBy: none
+		sourceColumn: res_y
+
+	column started_at
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		summarizeBy: none
+		sourceColumn: started_at
+
+	column duration_seconds
+		dataType: double
+		summarizeBy: none
+		sourceColumn: duration_seconds
+
+	column frames_processed
+		dataType: double
+		summarizeBy: none
+		sourceColumn: frames_processed
+
+	column s_per_frame_total
+		dataType: double
+		summarizeBy: none
+		sourceColumn: s_per_frame_total
+
+	column s_per_frame_steady
+		dataType: double
+		summarizeBy: none
+		sourceColumn: s_per_frame_steady
+
+	column overlapping_runs
+		dataType: string
+		summarizeBy: none
+		sourceColumn: overlapping_runs
+
+	column date_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column is_render
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_render
+
+	partition fact_production_run = m
+		mode: import
+		source =
+				let
+					Datos = LeerTabla("fact_production_run", {{"run_id", type text}, {"video_id", type text}, {"stage", type text}, {"status", type text}, {"engine", type text}, {"device", type text}, {"res_x", type number}, {"res_y", type number}, {"started_at", type datetime}, {"duration_seconds", type number}, {"frames_processed", type number}, {"s_per_frame_total", type number}, {"s_per_frame_steady", type number}, {"overlapping_runs", type text}, {"date_key", Int64.Type}, {"is_render", type logical}})
+				in
+					Datos

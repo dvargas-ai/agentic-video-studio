@@ -1,55 +1,55 @@
-video_id,episode_number,title,universe,format,duration_seconds,status,render_engine,tanda,hook_format,theme,sabias_que,first_published_at,publications,voice_provider,script_chars,publish_date_key,publish_hour,publish_weekday,duration_bucket
-ING-001,EP002,El vecino de los cojones,Universo 1,comedia_absurda,102.29,exportado_sin_publicacion_encontrada,EEVEE,,,,,,0,,,,,,>45 s
-ING-002,EP003,La Fórmula Súper,Universo 1,comedia_absurda,70.08,publicado,EEVEE,,,,,2026-11-28 20:29:29,3,,,20261128,20,5,>45 s
-ING-003,EP004,El puto paraguas,Universo 1,comedia_absurda,70.44,publicado,EEVEE,,,,,2026-11-29 08:35:31,3,,,20261129,8,6,>45 s
-ING-004,EP005,El puto váter de expulsión automática,Universo 1,comedia_absurda,75.05,publicado,EEVEE,,,,,2026-11-30 19:27:31,3,,,20261130,19,0,>45 s
-ING-005,EP006,El puto Instagram presencial,Universo 1,comedia_absurda,,animatic_sin_master,,,,,,,0,,,,,,
-ING-006,EP007,La puta mesa electoral,Universo 1,comedia_absurda,81.39,publicado,EEVEE,,,,,2026-11-29 15:46:20,3,,,20261129,15,6,>45 s
-ING-007,EXP001,El pueblo de las 3:17 · Parte I,Terror,terror,109.0,publicado,EEVEE,,,,,2026-11-29 18:53:25,3,,,20261129,18,6,>45 s
-ING-008,EP008,El cuadro que se trituró y volvió a subasta,Universo 1,historia_real,52.5,publicado,EEVEE,,,,,2026-12-03 16:15:18,3,,,20261203,16,3,>45 s
-ING-009,EP009,El mensaje de Wuhan,Universo 1,historia_real,379.73,publicado,EEVEE,,,,,2026-12-06 18:17:42,8,,,20261206,18,6,>45 s
-ING-010,U2_EP001,La puta máquina del tiempo,Universo 2,comedia_absurda,45.17,publicado,CYCLES,,,,,2026-12-02 22:46:16,3,elevenlabs,735.0,20261202,22,2,>45 s
-ING-011,U2_EP002,El puto mando,Universo 2,comedia_absurda,41.8,publicado,CYCLES,,,,,2026-12-03 12:58:31,3,elevenlabs,642.0,20261203,12,3,30–45 s
-ING-012,U2_EP003,Cómo quitar una pelusa,Universo 2,comedia_absurda,29.8,publicado,CYCLES,,,,,2026-12-04 01:25:54,3,elevenlabs,510.0,20261204,1,4,20–30 s
-ING-013,U2_EP004,La puta cita,Universo 2,comedia_absurda,60.53,publicado,CYCLES,,,,,2026-12-05 14:17:41,3,elevenlabs,886.0,20261205,14,5,>45 s
-ING-014,U2_EP005,Las putas papas con arena,Universo 2,comedia_absurda,75.83,publicado,CYCLES,,,,,2026-12-06 02:48:13,3,elevenlabs,1256.0,20261206,2,6,>45 s
-ING-015,U2_EP006,El puto chicle,Universo 2,comedia_absurda,28.7,publicado,CYCLES,,,,,2026-12-07 01:13:47,3,elevenlabs,425.0,20261207,1,0,20–30 s
-ING-016,U2_EP007,El puto mosquito,Universo 2,falso_consejo,25.53,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 18:27:26,3,gemini_tts,323.0,20261207,18,0,20–30 s
-ING-017,U2_EP008,La puta tostada,Universo 2,falso_consejo,25.03,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 18:48:52,3,gemini_tts,305.0,20261207,18,0,20–30 s
-ING-018,U2_EP009,Si te deja en visto,Universo 2,falso_consejo,30.63,publicado,EEVEE,1,falso_consejo,relaciones,0,2026-12-07 21:03:59,3,elevenlabs,342.0,20261207,21,0,30–45 s
-ING-019,U2_EP010,El puto audio de siete minutos,Universo 2,falso_consejo,22.63,publicado,EEVEE,1,falso_consejo,amigos,1,2026-12-07 19:56:13,3,gemini_tts,287.0,20261207,19,0,20–30 s
-ING-020,U2_EP011,El puto frasco,Universo 2,falso_consejo,23.43,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 20:35:55,3,gemini_tts,309.0,20261207,20,0,20–30 s
-ING-021,U2_EP012,Así inventas el ascensor,Universo 2,falso_consejo,33.03,publicado,EEVEE,2,invento,invento,0,2026-12-08 07:30:28,3,elevenlabs,605.0,20261208,7,1,30–45 s
-ING-022,U2_EP013,Danilo se come tu yogur,Universo 2,falso_consejo,32.03,publicado,EEVEE,2,falso_consejo,amigos,0,2026-12-08 07:37:20,2,elevenlabs,564.0,20261208,7,1,30–45 s
-ING-023,U2_EP014,Si contestas «ok» a tu madre,Universo 2,falso_consejo,27.13,publicado,EEVEE,2,si_situacion,familia,0,2026-12-08 07:39:01,3,elevenlabs,469.0,20261208,7,1,20–30 s
-ING-024,U2_EP015,Para que el wifi llegue a tu cuarto,Universo 2,falso_consejo,24.93,publicado,EEVEE,2,falso_consejo,objeto,0,2026-12-08 07:40:48,2,elevenlabs,428.0,20261208,7,1,20–30 s
-ING-025,U2_EP016,Deja de enfriar así la sopa,Universo 2,falso_consejo,30.43,publicado,EEVEE,2,falso_consejo,objeto,0,2026-12-08 07:42:30,2,elevenlabs,553.0,20261208,7,1,30–45 s
-ING-026,U2_EP017,Deja de apagar así el despertador,Universo 2,falso_consejo,29.43,publicado,EEVEE,3,falso_consejo,objeto,0,2026-12-09 11:07:48,2,elevenlabs,516.0,20261209,11,2,20–30 s
-ING-027,U2_EP018,Así inventas el aire acondicionado,Universo 2,invento,40.53,publicado,EEVEE,3,invento,invento,0,2026-12-08 17:35:01,3,elevenlabs,757.0,20261208,17,1,30–45 s
-ING-028,U2_EP019,Si le dices a tu abuela que no tienes hambre,Universo 2,si_situacion,25.03,publicado,EEVEE,3,si_situacion,familia,0,2026-12-09 09:20:40,2,elevenlabs,422.0,20261209,9,2,20–30 s
-ING-029,U2_EP020,Cómo echar a Danilo de tu casa,Universo 2,falso_consejo,27.63,publicado,EEVEE,3,falso_consejo,amigos,0,2026-12-08 15:19:38,3,elevenlabs,469.0,20261208,15,1,20–30 s
-ING-030,U2_EP021,Deja de buscar aparcamiento así,Universo 2,falso_consejo,29.03,publicado,EEVEE,3,falso_consejo,objeto,0,2026-12-08 19:09:55,3,elevenlabs,514.0,20261208,19,1,20–30 s
-ING-031,U2_EP022,Si alguien te saluda y no era a ti,Universo 2,si_situacion,23.93,publicado,EEVEE,4,si_situacion,verguenza,0,2026-12-09 23:47:15,3,elevenlabs,415.0,20261209,23,2,20–30 s
-ING-032,U2_EP023,Supongamos que el estornudo no te sale,Universo 2,falso_consejo,27.83,publicado,EEVEE,4,falso_consejo,cotidiano,0,2026-12-09 23:48:00,3,elevenlabs,432.0,20261209,23,2,20–30 s
-ING-033,U2_EP024,Si tu madre te dice «ahora hablamos»,Universo 2,si_situacion,21.43,publicado,EEVEE,4,si_situacion,familia,1,2026-12-10 20:00:00,3,elevenlabs,398.0,20261210,20,3,20–30 s
-ING-034,U2_EP025,Si se te olvida regar tu planta,Universo 2,si_situacion,18.73,publicado,EEVEE,4,si_situacion,cotidiano,0,2026-12-11 08:00:00,3,elevenlabs,319.0,20261211,8,4,<20 s
-ING-035,U2_EP026,Así inventas la lavadora,Universo 2,invento,29.63,publicado,EEVEE,4,invento,invento,0,2026-12-10 17:29:00,3,elevenlabs,513.0,20261210,17,3,20–30 s
-ING-036,U2_EP027,Si se te cae una tostada,Universo 2,micro_sketch,7.63,publicado,EEVEE,4,micro_sketch,cotidiano,0,2026-12-10 11:00:00,3,elevenlabs,92.0,20261210,11,3,<20 s
-ING-037,U2_EP028,Cinco minutitos más,Universo 2,micro_sketch,2.93,publicado,EEVEE,4,micro_sketch,cotidiano,0,2026-12-10 08:20:11,3,elevenlabs,27.0,20261210,8,3,<20 s
-ING-038,U2_EP029,Sabías que si te llamas Josué,Universo 2,sabias_que,20.43,publicado,EEVEE,5,sabias_que,dato,1,2026-12-11 14:00:00,3,elevenlabs,351.0,20261211,14,4,20–30 s
-ING-039,U2_EP030,Si te despides de alguien y vais en la misma dirección,Universo 2,si_situacion,21.63,publicado,EEVEE,5,si_situacion,verguenza,0,2026-12-11 11:00:00,3,elevenlabs,386.0,20261211,11,4,20–30 s
-ING-040,U2_EP031,Si el camarero te dice «que aproveche»,Universo 2,si_situacion,20.03,publicado,EEVEE,5,si_situacion,verguenza,0,2026-12-11 17:00:00,3,elevenlabs,332.0,20261211,17,4,20–30 s
-ING-041,U2_EP032,Si Danilo te pide «una cosita rápida»,Universo 2,si_situacion,21.63,publicado,EEVEE,5,si_situacion,amigos,0,2026-12-11 18:00:00,3,elevenlabs,370.0,20261211,18,4,20–30 s
-ING-042,U2_EP033,Sabías que si naciste en febrero,Universo 2,sabias_que,19.23,publicado,EEVEE,5,sabias_que,dato,1,2026-12-11 22:00:00,3,elevenlabs,346.0,20261211,22,4,<20 s
-ING-043,U2_EP034,Si tu tía te pregunta «y la novia»,Universo 2,si_situacion,27.1,publicado,EEVEE,6,si_situacion,familia,1,2026-12-12 10:00:00,3,elevenlabs,436.0,20261212,10,5,20–30 s
-ING-044,U2_EP035,Si pierdes un táper de tu madre,Universo 2,si_situacion,20.33,publicado,EEVEE,6,si_situacion,familia,0,2026-12-12 17:00:00,3,elevenlabs,341.0,20261212,17,5,20–30 s
-ING-045,U2_EP036,Si tu pareja te dice «haz lo que quieras»,Universo 2,si_situacion,22.33,publicado,EEVEE,6,si_situacion,relaciones,0,2026-12-13 08:00:00,3,elevenlabs,345.0,20261213,8,6,20–30 s
-ING-046,U2_EP037,Si se te escapa un «me gusta» en una foto de tu ex,Universo 2,si_situacion,32.3,publicado,EEVEE,6,si_situacion,verguenza,0,2026-12-13 10:00:00,3,elevenlabs,521.0,20261213,10,6,30–45 s
-ING-047,U2_EP038,Si en el amigo secreto te toca alguien que no conoces,Universo 2,si_situacion,28.33,publicado,EEVEE,6,si_situacion,verguenza,0,2026-12-12 20:00:00,3,elevenlabs,460.0,20261212,20,5,20–30 s
-ING-048,U2_EP039,Sabías que si eres de Escorpio,Universo 2,sabias_que,24.13,publicado,EEVEE,6,sabias_que,dato,1,2026-12-12 12:00:00,3,elevenlabs,399.0,20261212,12,5,20–30 s
-ING-049,U2_EP040,Cuando tu abuela te da un billete a escondidas,Universo 2,cuando_situacion,25.63,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-13 17:00:00,3,elevenlabs,399.0,20261213,17,6,20–30 s
-ING-050,U2_EP041,Si tu mamá te deja en la fila del súper y te dice «ahorita vengo»,Universo 2,si_situacion,28.43,publicado,EEVEE,7,si_situacion,familia,0,2026-12-13 20:00:00,3,elevenlabs,442.0,20261213,20,6,20–30 s
-ING-051,U2_EP042,Cuando no encuentras algo y tu mamá te dice «¿y si voy yo y lo encuentro»,Universo 2,cuando_situacion,25.33,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-14 14:00:00,3,elevenlabs,388.0,20261214,14,0,20–30 s
-ING-052,U2_EP043,Cuando te cantan el cumpleaños y no sabes qué hacer con la cara,Universo 2,cuando_situacion,24.13,publicado,EEVEE,7,cuando_situacion,verguenza,0,2026-12-14 08:00:00,3,elevenlabs,357.0,20261214,8,0,20–30 s
-ING-053,U2_EP044,Cuando le preguntas a tu papá cuánto falta,Universo 2,cuando_situacion,25.33,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-14 11:00:00,3,elevenlabs,360.0,20261214,11,0,20–30 s
-ING-054,U2_EP045,¿Sabías que si eres el hermano del medio…,Universo 2,sabias_que,23.43,publicado,EEVEE,7,sabias_que,familia,1,2026-12-14 17:00:00,3,elevenlabs,386.0,20261214,17,0,20–30 s
+video_id,episode_number,title,universe,format,duration_seconds,status,render_engine,tanda,hook_format,theme,sabias_que,first_published_at,publications,voice_provider,script_chars,publish_date_key,publish_hour,publish_weekday,duration_bucket,is_mature_7d,cost_covered
+ING-001,EP002,El vecino de los cojones,Universo 1,comedia_absurda,102.29,exportado_sin_publicacion_encontrada,EEVEE,,,,,,0,,,,,,>45 s,False,False
+ING-002,EP003,La Fórmula Súper,Universo 1,comedia_absurda,70.08,publicado,EEVEE,,,,,2026-11-28 20:29:29,3,,,20261128,20,5,>45 s,True,False
+ING-003,EP004,El puto paraguas,Universo 1,comedia_absurda,70.44,publicado,EEVEE,,,,,2026-11-29 08:35:31,3,,,20261129,8,6,>45 s,True,False
+ING-004,EP005,El puto váter de expulsión automática,Universo 1,comedia_absurda,75.05,publicado,EEVEE,,,,,2026-11-30 19:27:31,3,,,20261130,19,0,>45 s,True,False
+ING-005,EP006,El puto Instagram presencial,Universo 1,comedia_absurda,,animatic_sin_master,,,,,,,0,,,,,,,False,False
+ING-006,EP007,La puta mesa electoral,Universo 1,comedia_absurda,81.39,publicado,EEVEE,,,,,2026-11-29 15:46:20,3,,,20261129,15,6,>45 s,True,False
+ING-007,EXP001,El pueblo de las 3:17 · Parte I,Terror,terror,109.0,publicado,EEVEE,,,,,2026-11-29 18:53:25,3,,,20261129,18,6,>45 s,True,False
+ING-008,EP008,El cuadro que se trituró y volvió a subasta,Universo 1,historia_real,52.5,publicado,EEVEE,,,,,2026-12-03 16:15:18,3,,,20261203,16,3,>45 s,True,False
+ING-009,EP009,El mensaje de Wuhan,Universo 1,historia_real,379.73,publicado,EEVEE,,,,,2026-12-06 18:17:42,8,,,20261206,18,6,>45 s,False,False
+ING-010,U2_EP001,La puta máquina del tiempo,Universo 2,comedia_absurda,45.17,publicado,CYCLES,,,,,2026-12-02 22:46:16,3,elevenlabs,735.0,20261202,22,2,>45 s,True,True
+ING-011,U2_EP002,El puto mando,Universo 2,comedia_absurda,41.8,publicado,CYCLES,,,,,2026-12-03 12:58:31,3,elevenlabs,642.0,20261203,12,3,30–45 s,True,True
+ING-012,U2_EP003,Cómo quitar una pelusa,Universo 2,comedia_absurda,29.8,publicado,CYCLES,,,,,2026-12-04 01:25:54,3,elevenlabs,510.0,20261204,1,4,20–30 s,True,True
+ING-013,U2_EP004,La puta cita,Universo 2,comedia_absurda,60.53,publicado,CYCLES,,,,,2026-12-05 14:17:41,3,elevenlabs,886.0,20261205,14,5,>45 s,True,True
+ING-014,U2_EP005,Las putas papas con arena,Universo 2,comedia_absurda,75.83,publicado,CYCLES,,,,,2026-12-06 02:48:13,3,elevenlabs,1256.0,20261206,2,6,>45 s,True,True
+ING-015,U2_EP006,El puto chicle,Universo 2,comedia_absurda,28.7,publicado,CYCLES,,,,,2026-12-07 01:13:47,3,elevenlabs,425.0,20261207,1,0,20–30 s,True,True
+ING-016,U2_EP007,El puto mosquito,Universo 2,falso_consejo,25.53,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 18:27:26,3,gemini_tts,323.0,20261207,18,0,20–30 s,True,True
+ING-017,U2_EP008,La puta tostada,Universo 2,falso_consejo,25.03,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 18:48:52,3,gemini_tts,305.0,20261207,18,0,20–30 s,True,True
+ING-018,U2_EP009,Si te deja en visto,Universo 2,falso_consejo,30.63,publicado,EEVEE,1,falso_consejo,relaciones,0,2026-12-07 21:03:59,3,elevenlabs,342.0,20261207,21,0,30–45 s,True,True
+ING-019,U2_EP010,El puto audio de siete minutos,Universo 2,falso_consejo,22.63,publicado,EEVEE,1,falso_consejo,amigos,1,2026-12-07 19:56:13,3,gemini_tts,287.0,20261207,19,0,20–30 s,True,True
+ING-020,U2_EP011,El puto frasco,Universo 2,falso_consejo,23.43,publicado,EEVEE,1,falso_consejo,objeto,1,2026-12-07 20:35:55,3,gemini_tts,309.0,20261207,20,0,20–30 s,True,True
+ING-021,U2_EP012,Así inventas el ascensor,Universo 2,falso_consejo,33.03,publicado,EEVEE,2,invento,invento,0,2026-12-08 07:30:28,3,elevenlabs,605.0,20261208,7,1,30–45 s,True,True
+ING-022,U2_EP013,Danilo se come tu yogur,Universo 2,falso_consejo,32.03,publicado,EEVEE,2,falso_consejo,amigos,0,2026-12-08 07:37:20,2,elevenlabs,564.0,20261208,7,1,30–45 s,True,True
+ING-023,U2_EP014,Si contestas «ok» a tu madre,Universo 2,falso_consejo,27.13,publicado,EEVEE,2,si_situacion,familia,0,2026-12-08 07:39:01,3,elevenlabs,469.0,20261208,7,1,20–30 s,True,True
+ING-024,U2_EP015,Para que el wifi llegue a tu cuarto,Universo 2,falso_consejo,24.93,publicado,EEVEE,2,falso_consejo,objeto,0,2026-12-08 07:40:48,2,elevenlabs,428.0,20261208,7,1,20–30 s,True,True
+ING-025,U2_EP016,Deja de enfriar así la sopa,Universo 2,falso_consejo,30.43,publicado,EEVEE,2,falso_consejo,objeto,0,2026-12-08 07:42:30,2,elevenlabs,553.0,20261208,7,1,30–45 s,True,True
+ING-026,U2_EP017,Deja de apagar así el despertador,Universo 2,falso_consejo,29.43,publicado,EEVEE,3,falso_consejo,objeto,0,2026-12-09 11:07:48,2,elevenlabs,516.0,20261209,11,2,20–30 s,True,True
+ING-027,U2_EP018,Así inventas el aire acondicionado,Universo 2,invento,40.53,publicado,EEVEE,3,invento,invento,0,2026-12-08 17:35:01,3,elevenlabs,757.0,20261208,17,1,30–45 s,True,True
+ING-028,U2_EP019,Si le dices a tu abuela que no tienes hambre,Universo 2,si_situacion,25.03,publicado,EEVEE,3,si_situacion,familia,0,2026-12-09 09:20:40,2,elevenlabs,422.0,20261209,9,2,20–30 s,True,True
+ING-029,U2_EP020,Cómo echar a Danilo de tu casa,Universo 2,falso_consejo,27.63,publicado,EEVEE,3,falso_consejo,amigos,0,2026-12-08 15:19:38,3,elevenlabs,469.0,20261208,15,1,20–30 s,True,True
+ING-030,U2_EP021,Deja de buscar aparcamiento así,Universo 2,falso_consejo,29.03,publicado,EEVEE,3,falso_consejo,objeto,0,2026-12-08 19:09:55,3,elevenlabs,514.0,20261208,19,1,20–30 s,True,True
+ING-031,U2_EP022,Si alguien te saluda y no era a ti,Universo 2,si_situacion,23.93,publicado,EEVEE,4,si_situacion,verguenza,0,2026-12-09 23:47:15,3,elevenlabs,415.0,20261209,23,2,20–30 s,True,True
+ING-032,U2_EP023,Supongamos que el estornudo no te sale,Universo 2,falso_consejo,27.83,publicado,EEVEE,4,falso_consejo,cotidiano,0,2026-12-09 23:48:00,3,elevenlabs,432.0,20261209,23,2,20–30 s,False,True
+ING-033,U2_EP024,Si tu madre te dice «ahora hablamos»,Universo 2,si_situacion,21.43,publicado,EEVEE,4,si_situacion,familia,1,2026-12-10 20:00:00,3,elevenlabs,398.0,20261210,20,3,20–30 s,False,True
+ING-034,U2_EP025,Si se te olvida regar tu planta,Universo 2,si_situacion,18.73,publicado,EEVEE,4,si_situacion,cotidiano,0,2026-12-11 08:00:00,3,elevenlabs,319.0,20261211,8,4,<20 s,False,True
+ING-035,U2_EP026,Así inventas la lavadora,Universo 2,invento,29.63,publicado,EEVEE,4,invento,invento,0,2026-12-10 17:29:00,3,elevenlabs,513.0,20261210,17,3,20–30 s,False,True
+ING-036,U2_EP027,Si se te cae una tostada,Universo 2,micro_sketch,7.63,publicado,EEVEE,4,micro_sketch,cotidiano,0,2026-12-10 11:00:00,3,elevenlabs,92.0,20261210,11,3,<20 s,False,True
+ING-037,U2_EP028,Cinco minutitos más,Universo 2,micro_sketch,2.93,publicado,EEVEE,4,micro_sketch,cotidiano,0,2026-12-10 08:20:11,3,elevenlabs,27.0,20261210,8,3,<20 s,False,True
+ING-038,U2_EP029,Sabías que si te llamas Josué,Universo 2,sabias_que,20.43,publicado,EEVEE,5,sabias_que,dato,1,2026-12-11 14:00:00,3,elevenlabs,351.0,20261211,14,4,20–30 s,False,True
+ING-039,U2_EP030,Si te despides de alguien y vais en la misma dirección,Universo 2,si_situacion,21.63,publicado,EEVEE,5,si_situacion,verguenza,0,2026-12-11 11:00:00,3,elevenlabs,386.0,20261211,11,4,20–30 s,False,True
+ING-040,U2_EP031,Si el camarero te dice «que aproveche»,Universo 2,si_situacion,20.03,publicado,EEVEE,5,si_situacion,verguenza,0,2026-12-11 17:00:00,3,elevenlabs,332.0,20261211,17,4,20–30 s,False,True
+ING-041,U2_EP032,Si Danilo te pide «una cosita rápida»,Universo 2,si_situacion,21.63,publicado,EEVEE,5,si_situacion,amigos,0,2026-12-11 18:00:00,3,elevenlabs,370.0,20261211,18,4,20–30 s,False,True
+ING-042,U2_EP033,Sabías que si naciste en febrero,Universo 2,sabias_que,19.23,publicado,EEVEE,5,sabias_que,dato,1,2026-12-11 22:00:00,3,elevenlabs,346.0,20261211,22,4,<20 s,False,True
+ING-043,U2_EP034,Si tu tía te pregunta «y la novia»,Universo 2,si_situacion,27.1,publicado,EEVEE,6,si_situacion,familia,1,2026-12-12 10:00:00,3,elevenlabs,436.0,20261212,10,5,20–30 s,False,True
+ING-044,U2_EP035,Si pierdes un táper de tu madre,Universo 2,si_situacion,20.33,publicado,EEVEE,6,si_situacion,familia,0,2026-12-12 17:00:00,3,elevenlabs,341.0,20261212,17,5,20–30 s,False,True
+ING-045,U2_EP036,Si tu pareja te dice «haz lo que quieras»,Universo 2,si_situacion,22.33,publicado,EEVEE,6,si_situacion,relaciones,0,2026-12-13 08:00:00,3,elevenlabs,345.0,20261213,8,6,20–30 s,False,True
+ING-046,U2_EP037,Si se te escapa un «me gusta» en una foto de tu ex,Universo 2,si_situacion,32.3,publicado,EEVEE,6,si_situacion,verguenza,0,2026-12-13 10:00:00,3,elevenlabs,521.0,20261213,10,6,30–45 s,False,True
+ING-047,U2_EP038,Si en el amigo secreto te toca alguien que no conoces,Universo 2,si_situacion,28.33,publicado,EEVEE,6,si_situacion,verguenza,0,2026-12-12 20:00:00,3,elevenlabs,460.0,20261212,20,5,20–30 s,False,True
+ING-048,U2_EP039,Sabías que si eres de Escorpio,Universo 2,sabias_que,24.13,publicado,EEVEE,6,sabias_que,dato,1,2026-12-12 12:00:00,3,elevenlabs,399.0,20261212,12,5,20–30 s,False,True
+ING-049,U2_EP040,Cuando tu abuela te da un billete a escondidas,Universo 2,cuando_situacion,25.63,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-13 17:00:00,3,elevenlabs,399.0,20261213,17,6,20–30 s,False,True
+ING-050,U2_EP041,Si tu mamá te deja en la fila del súper y te dice «ahorita vengo»,Universo 2,si_situacion,28.43,publicado,EEVEE,7,si_situacion,familia,0,2026-12-13 20:00:00,3,elevenlabs,442.0,20261213,20,6,20–30 s,False,True
+ING-051,U2_EP042,Cuando no encuentras algo y tu mamá te dice «¿y si voy yo y lo encuentro»,Universo 2,cuando_situacion,25.33,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-14 14:00:00,3,elevenlabs,388.0,20261214,14,0,20–30 s,False,True
+ING-052,U2_EP043,Cuando te cantan el cumpleaños y no sabes qué hacer con la cara,Universo 2,cuando_situacion,24.13,publicado,EEVEE,7,cuando_situacion,verguenza,0,2026-12-14 08:00:00,3,elevenlabs,357.0,20261214,8,0,20–30 s,False,True
+ING-053,U2_EP044,Cuando le preguntas a tu papá cuánto falta,Universo 2,cuando_situacion,25.33,publicado,EEVEE,7,cuando_situacion,familia,0,2026-12-14 11:00:00,3,elevenlabs,360.0,20261214,11,0,20–30 s,False,True
+ING-054,U2_EP045,¿Sabías que si eres el hermano del medio…,Universo 2,sabias_que,23.43,publicado,EEVEE,7,sabias_que,familia,1,2026-12-14 17:00:00,3,elevenlabs,386.0,20261214,17,0,20–30 s,False,True

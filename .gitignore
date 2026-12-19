@@ -13,3 +13,5 @@ data/raw/**/private_*
 *.mp4
 *.wav
 *.mp3
+# Archivos locales de Power BI Desktop (caché de datos y preferencias de cada equipo)
+**/.pbi/
