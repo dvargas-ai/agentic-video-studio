@@ -18,7 +18,7 @@
 
 | Tabla | Grano | Claves | Para qué |
 |---|---|---|---|
-| `dim_video` | un video | `video_id` | Atributos: universo, tanda, formato del gancho, tema, duración y su tramo, voz, fecha, hora y día de publicación |
+| `dim_video` | un video | `video_id` | Atributos: universo, tanda, formato del gancho, tema, duración y su tramo, voz, fecha, hora y día de publicación, y las marcas `is_mature_7d` y `cost_covered` |
 | `dim_platform` | una red | `platform` | Familia (TikTok / YouTube / Instagram) y qué mide la retención en cada una |
 | `dim_date` | un día | `date_key` (AAAAMMDD) | Calendario con semana ISO, día de la semana y fin de semana |
 | `fact_publication` | una publicación en su última lectura | `publication_id` → `video_id`, `platform`, `publish_date_key` | Vistas, me gusta, comentarios, compartidos, guardados, seguidores, retención, tasas, `age_hours` y `is_mature_7d` |
@@ -28,6 +28,7 @@
 | `fact_cost` | un importe | `cost_id` → `video_id` | Coste por concepto; `amount_type` separa pagado, estimado y equivalente API |
 | `fact_production_run` | una ejecución | `run_id` → `video_id`, `date_key` | Duración, fotogramas, segundos por fotograma, `is_render` |
 | `fact_agent_usage` | agente × día × actividad × video | → `video_id`, `date_key` | Peticiones, tokens, mensajes del director, equivalente API |
+| `fact_video_summary` | un video | `video_id` | Coste pagado con su parte de gastos generales, mensajes del director y tiempo de render final |
 | `video_analytics` | un video (tabla ancha) | `video_id` | Todo junto para análisis estadístico y para el modelo de predicción |
 
 En Power BI: relaciones de uno a muchos desde cada dimensión, con filtro en una sola dirección. `video_analytics` no entra en el modelo estrella: es para pandas y scikit-learn.
@@ -42,19 +43,9 @@ En Power BI: relaciones de uno a muchos desde cada dimensión, con filtro en una
 - **Cifras redondeadas marcadas:** `views_rounded` indica si el panel mostraba «27,6 k».
 - **Una sola fuente por ventana.** Si una ventana tiene dos lecturas de vistas, gana la de analítica sobre la de la lista de contenido.
 
-## Medidas DAX sugeridas (fase 5)
+## Medidas DAX
 
-```DAX
-Vistas = SUM ( fact_publication[views] )
-Vistas maduras = CALCULATE ( [Vistas], fact_publication[is_mature_7d] = TRUE () )
-Tasa me gusta + comentarios =
-    DIVIDE ( SUM ( fact_publication[likes] ) + SUM ( fact_publication[comments] ), [Vistas] )
-Pagado = CALCULATE ( SUM ( fact_cost[amount] ),
-             fact_cost[amount_type] IN { "prorrateo_suscripcion", "pago_real" } )
-Equivalente API = CALCULATE ( SUM ( fact_cost[amount] ), fact_cost[amount_type] = "equivalente_api" )
-Pagado por 1 000 vistas = DIVIDE ( [Pagado], [Vistas] ) * 1000
-Mensajes del director = SUM ( fact_agent_usage[human_messages] )
-```
+Las medidas están en el modelo de Power BI: [`Medidas.tmdl`](../dashboard/AgenticVideoStudio.SemanticModel/definition/tables/Medidas.tmdl). Cómo abrirlo y qué reglas siguen, en [dashboard.md](dashboard.md).
 
 ## Limitaciones
 

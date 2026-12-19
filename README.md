@@ -110,6 +110,12 @@ pytest -q
 
 `inventory` y `usage` leen el equipo de producción (proyecto de Blender y registros de los agentes). El resto funciona solo con este repositorio.
 
+## Dashboard
+
+[![Página Contenido del dashboard de Power BI](docs/img/dashboard_contenido.jpg)](docs/dashboard.md)
+
+Cuatro páginas en Power BI, guardadas como código (TMDL y PBIR) y conectadas a los datos de este repositorio. Para abrirlo: [`dashboard/AgenticVideoStudio.pbip`](dashboard/) y [guía](docs/dashboard.md).
+
 ## Hoja de ruta
 
 | Fase | Contenido | Herramientas | Estado |
@@ -117,8 +123,8 @@ pytest -q
 | 1. Auditoría y recuperación | Historial reconstruido desde logs, MP4 y paneles | Python, CSV | ✅ |
 | 2. Automatización de la recolección | Parsers por red, catálogo, ingesta idempotente, uso de los agentes | Python | 🟡 la captura de paneles sigue siendo semimanual |
 | 3. Base de datos | Esquema, restricciones, vistas y consultas | SQL, SQLite | ✅ base · 🟡 más consultas |
-| 4. Limpieza y transformación | [Modelo estrella](docs/modelo_estrella.md) (3 dimensiones, 7 hechos) y tabla analítica por video | pandas | ✅ |
-| 5. Dashboard | Audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX | ⏳ |
+| 4. Limpieza y transformación | [Modelo estrella](docs/modelo_estrella.md) (3 dimensiones, 8 hechos) y tabla analítica por video | pandas | ✅ |
+| 5. Dashboard | [Informe como código](docs/dashboard.md): audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX, TMDL | ✅ |
 | 6. Análisis de rendimiento | Retención por formato, efecto plataforma, coste frente a resultado | estadística | ⏳ |
 | 7. Predicción experimental | Vistas a 7 días desde las primeras horas y los atributos del video | scikit-learn | ⏳ |
 | 8. Portafolio | Caso de estudio, documentación, CI | GitHub | 🟡 |
@@ -133,6 +139,7 @@ gpu/             protocolo de GPU compartida y progreso de render
 src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform
 data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI)
 sql/             schema.sql + consultas
+dashboard/       proyecto de Power BI (modelo TMDL + informe PBIR) y su generador
 tests/           pruebas con textos reales de los paneles
 docs/            orquestación, decisiones, costes, metodología, diccionario, ética y licencias
 legacy/          script de recuperación original (2026-12-08)
