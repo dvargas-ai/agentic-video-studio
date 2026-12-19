@@ -10,7 +10,7 @@ Formato breve: contexto → decisión → consecuencia.
 ### D2 · Puntos de control humanos obligatorios
 **Contexto:** los agentes cometen errores que una persona ve al instante: manos dentro de cuerpos, chistes que no se entienden.
 **Decisión:** láminas → final, con aprobación explícita en cada paso, y nada se publica sin el visto bueno del director.
-**Consecuencia:** ~20 mensajes del director por video. Se ahorra en renders tirados.
+**Consecuencia:** ~16 mensajes del director por video. Se ahorra en renders tirados.
 
 ### D3 · EEVEE con perfil en vez de Cycles
 **Contexto:** con Cycles, el render final tardaba ~105 min por video (4,7–9 s por fotograma). Era inviable producir varios videos al día.

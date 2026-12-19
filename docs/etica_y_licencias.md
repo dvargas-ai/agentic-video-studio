@@ -19,6 +19,6 @@
 |---|---|
 | Modelos maestros de los personajes (`.blend`) y modelos de origen | Parten de modelos externos cuya licencia de redistribución no está verificada. Las mallas base de MakeHuman tienen licencia CC0, pero los rostros y la ropa de origen no se han verificado. |
 | Locuciones completas | Generadas con servicios de voz bajo sus propios términos. |
-| MP4 completos | Ya están publicados en las redes del canal. Aquí solo hay láminas de ejemplo. |
+| MP4 completos | Ya están publicados en las redes del canal. Aquí solo hay láminas y un clip mudo de cinco segundos. |
 
-El código de este repositorio es mío. Las láminas de ejemplo son renders propios del proyecto, incluidas a modo de ilustración.
+El código de este repositorio es mío. Las láminas y el clip de ejemplo son renders propios del proyecto, incluidos a modo de ilustración.

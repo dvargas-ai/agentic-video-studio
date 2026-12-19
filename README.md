@@ -1,18 +1,31 @@
 # agentic-video-studio
 
+[![ci](https://github.com/dvargas-ai/agentic-video-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/dvargas-ai/agentic-video-studio/actions/workflows/ci.yml)
+
 **Sistema multiagente de producción audiovisual con supervisión humana: de una idea a un video 3D publicado en tres redes, medido de punta a punta.**
 
 > *English abstract.* A human-in-the-loop, multi-agent production system for short-form 3D animated videos. Two AI coding agents split the work: **Codex** (GPT-6.2 Sol) develops the script and **Claude Code** (Opus 5.5; Sonnet 5.5 for the last two batches) builds every scene in Blender **as Python code**. That code covers characters driven by a command-level director, a 360-entry action catalogue, rule-based Spanish lip-sync, automated QA audits, rendering and editing. A human director approves every episode at fixed checkpoints. The repo also ships a data pipeline: audience metrics from TikTok, YouTube Shorts and Instagram, production logs, and per-video cost computed from the agents' real token usage. Every number in it is traceable to its source. Results: 68 videos (53 published so far) and ~708K views in three weeks, at ~$0.53 of paid cost per video.
 
 <p align="center">
+  <img src="docs/img/ejemplo_ep045.gif" width="190" alt="Cinco segundos de un episodio: un satélite cae, atraviesa el techo y aterriza en una cena">
   <img src="production/example_episode/laminas/P01_00.70.jpg" width="190" alt="Lámina P01">
   <img src="production/example_episode/laminas/P04_04.40.jpg" width="190" alt="Lámina P04">
   <img src="production/example_episode/laminas/P07_08.30.jpg" width="190" alt="Lámina P07">
-  <img src="production/example_episode/laminas/P10_13.70.jpg" width="190" alt="Lámina P10">
 </p>
-<p align="center"><sub>Cuatro planos de un episodio: escenas, personajes y luz generados por código en Blender.</sub></p>
+<p align="center"><sub>Cinco segundos de un episodio (sin sonido) y tres de sus láminas: escenas, personajes y luz generados por código en Blender.</sub></p>
 
 El director humano soy yo, Damián Vargas: propongo las ideas, reviso cada episodio y decido qué se publica. Los agentes escriben el guion y el código.
+
+**¿Tienes cinco minutos?** Lee el [caso de estudio](docs/caso_de_estudio.md): el problema, las decisiones, los resultados y lo que no salió bien.
+
+| Área | Dónde verlo |
+|---|---|
+| Ingeniería de datos (Python, pandas) | [pipeline](src/hitl_analytics/), [metodología](docs/metodologia.md) y [tests](tests/) |
+| SQL y modelado | [esquema](sql/schema.sql), [consultas](sql/queries/) y [modelo estrella](docs/modelo_estrella.md) |
+| BI (Power BI, DAX) | [dashboard como código](docs/dashboard.md) |
+| Estadística | [contrastes, controles y límites](docs/analisis.md) |
+| Machine learning (scikit-learn) | [modelo con validación temporal](docs/prediccion.md) |
+| Agentes de IA | [orquestación](docs/orquestacion.md), [coste por uso real](docs/costes.md) y [control de calidad](quality/) |
 
 ## Resultados (28-nov → 19-dic-2026)
 
@@ -140,7 +153,7 @@ Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escri
 | 5. Dashboard | [Informe como código](docs/dashboard.md): audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX, TMDL | ✅ |
 | 6. Análisis de rendimiento | [Contrastes](docs/analisis.md) de retención, formato, tema, plataforma y coste | NumPy, permutación, bootstrap | ✅ primer corte · 🟡 predicciones por evaluar |
 | 7. Predicción experimental | [Vistas en YouTube](docs/prediccion.md) desde los atributos del video, con validación temporal y pronóstico congelado | scikit-learn | ✅ primer modelo · 🟡 pronóstico por evaluar |
-| 8. Portafolio | Caso de estudio, documentación, CI | GitHub | 🟡 |
+| 8. Portafolio | [Caso de estudio](docs/caso_de_estudio.md), documentación, CI | GitHub | ✅ · se actualiza con cada corte |
 | — Producción | Exclusión automática de la GPU, telemetría de energía con `nvidia-smi` | PowerShell, Windows API | ⏳ diseñado |
 
 ## Estructura
@@ -154,7 +167,7 @@ data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidenc
 sql/             schema.sql + consultas
 dashboard/       proyecto de Power BI (modelo TMDL + informe PBIR) y su generador
 tests/           pruebas con textos reales de los paneles
-docs/            orquestación, decisiones, costes, análisis, predicción, metodología, diccionario, ética y licencias
+docs/            caso de estudio, orquestación, decisiones, costes, análisis, predicción, metodología, diccionario, ética y licencias
 legacy/          script de recuperación original (2026-12-08)
 ```
 
