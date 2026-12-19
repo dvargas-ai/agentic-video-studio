@@ -328,7 +328,8 @@ def platform_colors() -> list:
 
 
 def chart(name, kind, box, category, value, title, series=None, sort=None, fill=BLUE, labels=True, by_platform=False):
-    objects = {"categoryAxis": props(showAxisTitle=False),
+    # Más margen para que no se corten las etiquetas largas en las barras horizontales.
+    objects = {"categoryAxis": props(showAxisTitle=False, **({"maxMarginFactor": 45} if "Bar" in kind or "bar" in kind else {})),
                "valueAxis": props(show=not labels, showAxisTitle=False, gridlineShow=not labels),
                "labels": props(show=labels, labelDisplayUnits=1),
                "legend": props(show=bool(series), position="Top", showTitle=False)}
@@ -397,9 +398,9 @@ def pages(cut: str) -> list[tuple[str, str, list]]:
             header("Qué contenido funciona", "Vistas: solo videos con 7 días o más. Con pocos videos por grupo son pistas, "
                    "no conclusiones: el número entre paréntesis dice cuántos hay."), net,
             chart("por_formato", "clusteredBarChart", (24, 84, 404, 300), "dim_video.formato_n", median,
-                  "Mediana de vistas por video, según formato (n.º de videos)", sort=(median, desc)),
+                  "Mediana de vistas, según formato (n.º de videos)", sort=(median, desc)),
             chart("por_tema", "clusteredBarChart", (440, 84, 404, 300), "dim_video.tema_n", median,
-                  "Mediana de vistas por video, según tema (n.º de videos)", sort=(median, desc)),
+                  "Mediana de vistas, según tema (n.º de videos)", sort=(median, desc)),
             table("muestra", (856, 84, 400, 300), [
                 ("dim_video.formato", "Formato"), ("[Videos maduros]", "Videos"), (median, "Mediana")],
                 "Cuántos videos hay detrás de cada formato", ("[Videos maduros]", desc)),
@@ -431,18 +432,18 @@ def pages(cut: str) -> list[tuple[str, str, list]]:
                   "Supervisión humana: mensajes del director por video", sort=("dim_video.tanda_nombre", "Ascending")),
         ]),
         ("detalle", "Detalle por video", [
-            header("Detalle por video", "Vacío = aún sin dato, no cero. Algunos títulos van en versión neutra.", 560),
+            header("Detalle por video", "Vacío = sin dato, no cero. Algunos títulos, en versión neutra. Total de coste y render = media.", 560),
             slicer("filtro_universo", (596, 12, 156, 62), "dim_video.universe", "Universo"),
             slicer("filtro_tanda", (764, 12, 156, 62), "dim_video.tanda_nombre", "Tanda"),
             slicer("filtro_formato", (932, 12, 156, 62), "dim_video.formato", "Formato"),
             slicer("filtro_red", (1100, 12, 156, 62), "dim_platform.red", "Red"),
             table("detalle", (24, 84, 1232, 616), [
                 ("dim_video.episode_number", "Episodio"), ("dim_video.display_title", "Título"), ("dim_video.formato", "Formato"),
-                ("dim_video.tanda_nombre", "Tanda"), ("dim_video.estado", "Estado"), ("dim_video.first_published_at", "Publicado"), ("[Vistas]", "Vistas"),
-                ("[Interacción]", "Interacción"), ("[Seguidores ganados]", "Seguidores"),
-                ("[YouTube: se quedó a mirar %]", "YT se queda %"), ("[TikTok: vio el video completo %]", "TT completo %"),
-                ("[Coste medio por video]", "Coste (media)"), ("[Mensajes del director]", "Mensajes"),
-                ("[Minutos de render final por video]", "Render (min, media)")], "Todos los videos", ("[Vistas]", desc)),
+                ("dim_video.tanda_nombre", "Tanda"), ("dim_video.estado", "Estado actual"), ("dim_video.first_published_at", "Publicado"), ("[Vistas]", "Vistas"),
+                ("[Interacción]", "Interac."), ("[Seguidores ganados]", "Seguid."),
+                ("[YouTube: se quedó a mirar %]", "YT se queda %"), ("[TikTok: vio el video completo %]", "TT entero %"),
+                ("[Coste medio por video]", "Coste"), ("[Mensajes del director]", "Mensajes"),
+                ("[Minutos de render final por video]", "Render min")], "Todos los videos", ("[Vistas]", desc)),
         ]),
     ]
 

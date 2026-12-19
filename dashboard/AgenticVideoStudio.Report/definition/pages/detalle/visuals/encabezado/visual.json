@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Vacío = aún sin dato, no cero. Algunos títulos van en versión neutra.",
+                    "value": "Vacío = sin dato, no cero. Algunos títulos, en versión neutra. Total de coste y render = media.",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#666666"

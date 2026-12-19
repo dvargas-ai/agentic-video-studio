@@ -79,6 +79,13 @@
                   "Value": "false"
                 }
               }
+            },
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45D"
+                }
+              }
             }
           }
         }
@@ -189,7 +196,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mediana de vistas por video, según tema (n.º de videos)'"
+                  "Value": "'Mediana de vistas, según tema (n.º de videos)'"
                 }
               }
             },
@@ -227,7 +234,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Mediana de vistas por video, según tema (n.º de videos)'"
+                  "Value": "'Mediana de vistas, según tema (n.º de videos)'"
                 }
               }
             }

@@ -88,7 +88,7 @@
               },
               "queryRef": "dim_video.estado",
               "nativeQueryRef": "estado",
-              "displayName": "Estado"
+              "displayName": "Estado actual"
             },
             {
               "field": {
@@ -133,7 +133,7 @@
               },
               "queryRef": "Medidas.Interacción",
               "nativeQueryRef": "Interacción",
-              "displayName": "Interacción"
+              "displayName": "Interac."
             },
             {
               "field": {
@@ -148,7 +148,7 @@
               },
               "queryRef": "Medidas.Seguidores ganados",
               "nativeQueryRef": "Seguidores ganados",
-              "displayName": "Seguidores"
+              "displayName": "Seguid."
             },
             {
               "field": {
@@ -178,7 +178,7 @@
               },
               "queryRef": "Medidas.TikTok: vio el video completo %",
               "nativeQueryRef": "TikTok: vio el video completo %",
-              "displayName": "TT completo %"
+              "displayName": "TT entero %"
             },
             {
               "field": {
@@ -193,7 +193,7 @@
               },
               "queryRef": "Medidas.Coste medio por video",
               "nativeQueryRef": "Coste medio por video",
-              "displayName": "Coste (media)"
+              "displayName": "Coste"
             },
             {
               "field": {
@@ -223,7 +223,7 @@
               },
               "queryRef": "Medidas.Minutos de render final por video",
               "nativeQueryRef": "Minutos de render final por video",
-              "displayName": "Render (min, media)"
+              "displayName": "Render min"
             }
           ]
         }
