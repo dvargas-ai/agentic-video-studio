@@ -1,0 +1,13 @@
+platform,age_band,n,median_pct_per_day,max_pct_per_day
+youtube_shorts,<4 d,5,0.0599,1.3372
+youtube_shorts,4–7 d,14,0.0129,0.1177
+youtube_shorts,7–14 d,27,0.0,2.1576
+youtube_shorts,>14 d,8,0.1417,1.5141
+tiktok,<4 d,8,0.0,33.0214
+tiktok,4–7 d,15,0.0,0.0815
+tiktok,7–14 d,16,0.0,1.1056
+tiktok,>14 d,8,0.0,0.1478
+instagram,<4 d,6,0.0662,0.2623
+instagram,4–7 d,15,0.0,0.6264
+instagram,7–14 d,25,0.0,0.2511
+instagram,>14 d,8,0.0,0.0503

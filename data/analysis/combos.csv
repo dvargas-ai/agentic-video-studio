@@ -1,0 +1,5 @@
+situation,social,n,median_views,median_stayed
+False,False,20,3006.0,62.55
+False,True,1,28178.0,80.9
+True,False,3,6810.0,73.5
+True,True,15,18972.0,77.0

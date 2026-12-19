@@ -25,7 +25,7 @@ El director humano soy yo, Damián Vargas: propongo las ideas, reviso cada episo
 | Coste pagado por video | **~$0,53** (planes de tarifa fija repartidos por uso real; provisional hasta cerrar diciembre) |
 | Mismo trabajo pagando la API | **~$13 por video**: unas 25 veces más |
 | Supervisión humana | ~16 mensajes del director por video |
-| Calidad de datos | 4 731 lecturas de métricas con procedencia · 43 tests · validación en CI |
+| Calidad de datos | 4 731 lecturas de métricas con procedencia · 50 tests · validación en CI |
 
 ## Cómo funciona
 
@@ -104,6 +104,7 @@ python -m hitl_analytics costs 2026-12-17      # → agent_usage.csv y costs.csv
 python -m hitl_analytics validate              # reglas de calidad
 python -m hitl_analytics build-db              # → data/hitl.sqlite
 python -m hitl_analytics transform             # → data/marts/ (modelo estrella para Power BI)
+python -m hitl_analytics stats                 # → data/analysis/ (contrastes; pide .[analysis])
 python -m hitl_analytics report                # top 10 videos
 pytest -q
 ```
@@ -116,6 +117,16 @@ pytest -q
 
 Cuatro páginas en Power BI, guardadas como código (TMDL y PBIR) y conectadas a los datos de este repositorio. Para abrirlo: [`dashboard/AgenticVideoStudio.pbip`](dashboard/) y [guía](docs/dashboard.md).
 
+## Qué dicen los datos
+
+[![Retención y vistas en YouTube](docs/img/fase6_retencion.png)](docs/analisis.md)
+
+- En YouTube, lo que más va con las vistas es **la gente que se queda a mirar** (Spearman 0,82, IC 95 % 0,60 a 0,92).
+- «Si te pasa…/Cuando…» y los temas de familia tienen muchas más vistas **en YouTube**. En Instagram y TikTok no se detecta diferencia.
+- No se detecta relación entre gastar más y tener más vistas.
+
+Son datos observacionales y muestras pequeñas. Por eso hay **predicciones escritas de antemano** para las dos tandas siguientes. Método, controles y límites en el [análisis](docs/analisis.md).
+
 ## Hoja de ruta
 
 | Fase | Contenido | Herramientas | Estado |
@@ -125,7 +136,7 @@ Cuatro páginas en Power BI, guardadas como código (TMDL y PBIR) y conectadas a
 | 3. Base de datos | Esquema, restricciones, vistas y consultas | SQL, SQLite | ✅ base · 🟡 más consultas |
 | 4. Limpieza y transformación | [Modelo estrella](docs/modelo_estrella.md) (3 dimensiones, 8 hechos) y tabla analítica por video | pandas | ✅ |
 | 5. Dashboard | [Informe como código](docs/dashboard.md): audiencia por red, formato y tema; coste y supervisión por video | Power BI, DAX, TMDL | ✅ |
-| 6. Análisis de rendimiento | Retención por formato, efecto plataforma, coste frente a resultado | estadística | ⏳ |
+| 6. Análisis de rendimiento | [Contrastes](docs/analisis.md) de retención, formato, tema, plataforma y coste | NumPy, permutación, bootstrap | ✅ primer corte · 🟡 predicciones por evaluar |
 | 7. Predicción experimental | Vistas a 7 días desde las primeras horas y los atributos del video | scikit-learn | ⏳ |
 | 8. Portafolio | Caso de estudio, documentación, CI | GitHub | 🟡 |
 | — Producción | Exclusión automática de la GPU, telemetría de energía con `nvidia-smi` | PowerShell, Windows API | ⏳ diseñado |
@@ -136,12 +147,12 @@ Cuatro páginas en Power BI, guardadas como código (TMDL y PBIR) y conectadas a
 production/      personajes (director, acciones, caras, agarres), pipeline (ASR, lip-sync, render, montaje), episodio de ejemplo
 quality/         auditorías automáticas
 gpu/             protocolo de GPU compartida y progreso de render
-src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform
-data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI)
+src/hitl_analytics/  parsers, ingest, inventory, usage, costs, validate, build_db, transform, stats, figures
+data/            raw/ (capturas inmutables) · catalog/ (anotaciones con evidencia) · processed/ (modelo) · marts/ (estrella para BI) · analysis/ (contrastes)
 sql/             schema.sql + consultas
 dashboard/       proyecto de Power BI (modelo TMDL + informe PBIR) y su generador
 tests/           pruebas con textos reales de los paneles
-docs/            orquestación, decisiones, costes, metodología, diccionario, ética y licencias
+docs/            orquestación, decisiones, costes, análisis, metodología, diccionario, ética y licencias
 legacy/          script de recuperación original (2026-12-08)
 ```
 

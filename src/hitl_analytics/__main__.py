@@ -7,6 +7,7 @@
   validate            comprueba las reglas de calidad de los CSV
   build-db            crea data/hitl.sqlite con el esquema y las vistas
   transform           fase 4: modelo estrella y tabla analítica → data/marts/ (necesita build-db)
+  stats               fase 6: contrastes estadísticos → data/analysis/ (necesita transform)
   report              resumen rápido desde SQLite
 """
 from __future__ import annotations
@@ -59,6 +60,11 @@ def main(argv: list[str]) -> int:
     if cmd == "transform":
         from .transform import build as build_marts
         for t, n in build_marts().items():
+            print(f"{t:24s} {n:6d}")
+        return 0
+    if cmd == "stats":
+        from .stats import build as build_stats
+        for t, n in build_stats().items():
             print(f"{t:24s} {n:6d}")
         return 0
     if cmd == "report":

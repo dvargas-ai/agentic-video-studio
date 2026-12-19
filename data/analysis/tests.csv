@@ -1,0 +1,20 @@
+key,question,effect_kind,primary,n,effect,loo_min,loo_max,ci_low,ci_high,p,n_a,n_b,median_a,median_b,superiority,p_holm,n_wide,effect_wide,p_wide
+yt_retencion,YouTube: ¿más gente que se queda a mirar va con más vistas?,Spearman,True,28,0.8173,0.7974,0.8512,0.603,0.9229,0.0,,,,,,0.0003,39,0.8175,0.0
+yt_situacion,YouTube: ¿«Si te pasa…/Cuando…» rinde más que los otros formatos?,veces la mediana,True,28,8.9576,7.8606,9.6633,2.1981,13.804,0.0001,9.0,19.0,25126.0,2805.0,0.9532,0.0005,39,4.3601,0.0001
+yt_social,YouTube: ¿familia y vergüenza rinden más que los otros temas?,veces la mediana,True,28,9.0692,8.452,9.6756,4.2653,13.804,0.0002,7.0,21.0,29085.0,3207.0,0.9864,0.0008,39,5.803,0.0
+yt_duracion,YouTube: ¿los videos más largos retienen menos?,Spearman,True,28,-0.3463,-0.4492,-0.2788,-0.6249,0.0256,0.0708,,,,,,0.0708,39,-0.2211,0.1747
+tt_duracion,TikTok: ¿los videos más largos se ven menos veces enteros?,Spearman,True,24,-0.4593,-0.5526,-0.3856,-0.7479,-0.0546,0.025,,,,,,0.0501,29,-0.3415,0.074
+yt_ig,¿Lo que funciona en YouTube funciona también en Instagram?,Spearman,True,26,0.4878,0.4237,0.568,0.0788,0.7937,0.0123,,,,,,0.037,39,0.4889,0.0015
+situacion_retencion,YouTube: ¿«Si te pasa…/Cuando…» retiene más? (efecto = razón de medianas del %),veces la mediana,False,28,1.3072,1.2568,1.3361,1.1216,1.4855,0.002,9.0,19.0,81.7,62.5,0.8538,,39,1.2101,0.0005
+yt_situacion_sin_ret,"…el formato, descontando la retención",Spearman,False,28,0.5625,0.4406,0.6139,0.2464,0.7693,0.0017,,,,,,,39,0.4447,0.0052
+yt_retencion_dentro,"…la retención, solo entre los formatos que no son «Si te pasa…/Cuando…»",Spearman,False,19,0.6731,0.6195,0.7785,0.2742,0.8882,0.0016,,,,,,,21,0.7502,0.0002
+yt_retencion_ctrl,"…la retención, descontando la fecha y la duración",Spearman,False,28,0.7903,0.7442,0.8576,0.4845,0.9273,0.0,,,,,,,39,0.7633,0.0
+yt_situacion_ctrl,"…el formato, comparando solo dentro de la misma tanda",veces la mediana,False,22,6.8882,5.9269,7.8606,1.8999,12.9139,0.0014,8.0,14.0,22049.0,3201.0,0.9286,,34,3.4762,0.0112
+yt_social_ctrl,"…el tema, comparando solo dentro de la misma tanda",veces la mediana,False,22,6.7643,6.1172,7.5645,3.19,12.5127,0.0035,6.0,16.0,27209.5,4022.5,0.9792,,28,4.5964,0.0039
+yt_fecha,YouTube: ¿los videos más recientes tienen más vistas?,Spearman,False,28,0.4724,0.4347,0.5538,0.122,0.7391,0.0129,,,,,,,39,0.5265,0.0005
+yt_tt,¿Lo que funciona en YouTube funciona también en TikTok?,Spearman,False,23,-0.0366,-0.1849,0.0334,-0.5996,0.4683,0.87,,,,,,,29,0.0311,0.8697
+ig_situacion,Instagram: ¿«Si te pasa…/Cuando…» rinde más?,veces la mediana,False,26,1.0695,1.0581,1.081,1.0101,1.3073,0.3156,8.0,18.0,1822.5,1704.0,0.8021,,39,1.0637,0.0779
+tt_situacion,TikTok: ¿«Si te pasa…/Cuando…» rinde más?,veces la mediana,False,24,0.5175,0.146,0.8889,0.0889,7.6667,0.9945,8.0,16.0,81.5,157.5,0.4766,,29,0.8889,0.4546
+yt_paid_total,YouTube: ¿gastar más va con más vistas?,Spearman,False,28,0.2272,0.1515,0.3093,-0.1716,0.5868,0.2445,,,,,,,39,0.1774,0.281
+yt_human_messages,YouTube: ¿más mensajes del director va con más vistas?,Spearman,False,28,0.31,0.2551,0.3915,-0.0292,0.5962,0.1095,,,,,,,39,0.3664,0.0217
+yt_final_render_minutes,YouTube: ¿más minutos de render va con más vistas?,Spearman,False,28,-0.0616,-0.1841,0.015,-0.4933,0.3554,0.75,,,,,,,39,0.0699,0.6706

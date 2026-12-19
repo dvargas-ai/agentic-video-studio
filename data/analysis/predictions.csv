@@ -1,0 +1,4 @@
+key,prediction,rule,written_on,videos_planned,videos_mature,result,hit
+retencion,"Entre los videos nuevos, más retención irá con más vistas en YouTube","Spearman > 0,4",2026-12-19,14,0,,
+situacion,La mediana de «Si te pasa…/Cuando…» superará a la de los otros formatos,"razón de medianas > 1,5",2026-12-19,14,0,,
+social,La mediana de familia y vergüenza superará a la de los otros temas,"razón de medianas > 1,5",2026-12-19,14,0,,
